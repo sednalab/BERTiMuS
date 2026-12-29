@@ -11,8 +11,6 @@
 > ```
 >
 > `raw_data_1.zip` to `raw_data_5.zip` hold the Simulink models used for pre-training, `processed_data.zip` the XML files extracted from them, and `pytorch_model.bin.part0` to `part5` the trained model (SHA-256 `f748102d0271f672bf10a57831c0a6943ee156cc331cedb2e37fd4c6c7e22629`).
->
-> **Google Drive link below:** it leads to an earlier version of this package (SimuBERT, May 2024). Its models and data are all included here. The 64 small files that differ, mostly result tables and scripts, are kept in the branch [`earlier-version`](https://github.com/sednalab/BERTiMuS/tree/earlier-version).
 
 ## Simulink Mutation Testing using Large Language Models
 
@@ -68,7 +66,7 @@ We present BERTiMuS, an approach that uses a  large language model, CodeBERT, to
 
 ## All data and results
 
-Due to size limit, we put all data, models and outputs  in [this link](https://drive.google.com/file/d/179SQPOguBYUbkRM76NkgXqVqBQp5-KKI/view).
+All data, models and outputs are in this repository. The note at the top explains how to unpack the large files.
 
 ## Getting Started
 
@@ -87,10 +85,11 @@ To reproduce the results in the paper, follow these steps:
 If you use this code or the datasets in your research, please cite the following paper:
 
 ```
-@inproceedings{paper,
-title = {Mutation Testing of Simulink Models using Large Language Models},
-author = {Anonymous},
-booktitle = {???},
-year = {2024},
+@inproceedings{ZhangGSN25,
+  author    = {Jingfan Zhang and Delaram Ghobari and Mehrdad Sabetzadeh and Shiva Nejati},
+  title     = {Simulink Mutation Testing Using {CodeBERT}},
+  booktitle = {ACM/IEEE International Conference on Automation of Software Test (AST 2025)},
+  pages     = {24--28},
+  year      = {2025}
 }
 ```
