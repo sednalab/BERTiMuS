@@ -1,16 +1,9 @@
 > [!NOTE]
-> **Origin:** copied from the authors' [Dropbox folder](https://bit.ly/BERTiMuS-Anonym) (`BERTiMuS.zip`, last modified December 2, 2024), downloaded on December 28, 2026, at 20:00:59 EST (01:00:59 UTC on December 29).
+> **Origin:** copied from the paper's [Dropbox folder](https://bit.ly/BERTiMuS-Anonym) on December 28, 2026.
 >
 > **Paper:** Jingfan Zhang, Delaram Ghobari, Mehrdad Sabetzadeh, Shiva Nejati. "Simulink Mutation Testing Using CodeBERT". ACM/IEEE International Conference on Automation of Software Test (AST 2025): 24–28.
 >
-> **Large files:** the package is complete. Three items are stored as archives, because GitHub does not accept files above 100 MB. To unpack them, run from the top folder of the repository:
->
-> ```bash
-> (cd pre-training/data && for f in raw_data_*.zip processed_data.zip; do unzip -q "$f"; done)
-> (cd experiments/data/saved_model && cat pytorch_model.bin.part* > pytorch_model.bin)
-> ```
->
-> `raw_data_1.zip` to `raw_data_5.zip` hold the Simulink models used for pre-training, `processed_data.zip` the XML files extracted from them, and `pytorch_model.bin.part0` to `part5` the trained model (SHA-256 `f748102d0271f672bf10a57831c0a6943ee156cc331cedb2e37fd4c6c7e22629`).
+> **Large files:** please note the [instructions for unpacking the large files](#unpacking-the-large-files).
 
 ## Simulink Mutation Testing using Large Language Models
 
@@ -66,7 +59,18 @@ We present BERTiMuS, an approach that uses a  large language model, CodeBERT, to
 
 ## All data and results
 
-All data, models and outputs are in this repository. The note at the top explains how to unpack the large files.
+All data, models and outputs are in this repository.
+
+### Unpacking the Large Files
+
+Three items are stored as archives, because GitHub does not accept files above 100 MB. To unpack them, run from the top folder of the repository:
+
+```bash
+(cd pre-training/data && for f in raw_data_*.zip processed_data.zip; do unzip -q "$f"; done)
+(cd experiments/data/saved_model && cat pytorch_model.bin.part* > pytorch_model.bin)
+```
+
+The files `raw_data_1.zip` to `raw_data_5.zip` hold the Simulink models used for pre-training, `processed_data.zip` the XML files extracted from them, and `pytorch_model.bin.part0` to `part5` the trained model.
 
 ## Getting Started
 
