@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "Inport", "Name": "take", "SID": 1384}, {"BlockType": "Inport", "Name": "network&#xA;output", "SID": 1289}, {"BlockType": "Inport", "Name": "stereo", "SID": 1290}, {"BlockType": "AsynchronousTaskSpecification", "Name": "Asynchronous", "SID": 1475}]}

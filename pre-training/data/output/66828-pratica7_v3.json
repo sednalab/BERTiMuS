@@ -1,0 +1,6 @@
+{"graph0": [{"BlockType": "Reference", "Name": "Acionamento", "SID": 14}]}
+{"graph1": [{"BlockType": "Inport", "Name": "In2", "SID": 5}, {"BlockType": "Constant", "Name": "Constant", "SID": 6, "property": {"Value": "sqrt(2)"}}, {"BlockType": "Constant", "Name": "Constant3", "SID": 7, "property": {"Value": "2*pi*60"}}, {"BlockType": "Product", "Name": "Divide", "SID": 8, "property": {"SaturateOnIntegerOverflow": "off"}}, {"BlockType": "Display", "Name": "Eaf_LN", "SID": 9}, {"BlockType": "Constant", "Name": "Laf_NSAT", "SID": 10, "property": {"Value": "0.4584"}}, {"BlockType": "Product", "Name": "Product", "SID": 11, "property": {"SaturateOnIntegerOverflow": "off"}}, {"BlockType": "Product", "Name": "Product1", "SID": 12, "property": {"SaturateOnIntegerOverflow": "off"}}, {"BlockType": "Outport", "Name": "Out1", "SID": 13}]}
+{"graph2": [{"BlockType": "Reference", "Name": "180", "SID": 29}]}
+{"graph3": [{"BlockType": "Inport", "Name": "In1", "SID": 62}, {"BlockType": "BusSelector", "Name": "Bus&#xA;Selector", "SID": 63}, {"BlockType": "Scope", "Name": "Scope1", "SID": 64}]}
+{"graph4": [{"BlockType": "Reference", "Name": "Amper\u00edmetro1", "SID": 75}]}
+{"graph5": [{"BlockType": "Reference", "Name": "Amper\u00edmetro1", "SID": 84}]}

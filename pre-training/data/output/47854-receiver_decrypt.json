@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "Selector", "Name": "Blue", "SID": 39}, {"BlockType": "Display", "Name": "Display1", "SID": 19}, {"BlockType": "Selector", "Name": "Green", "SID": 34}, {"BlockType": "Selector", "Name": "Red", "SID": 26}, {"BlockType": "Reshape", "Name": "Reshape", "SID": 29}]}

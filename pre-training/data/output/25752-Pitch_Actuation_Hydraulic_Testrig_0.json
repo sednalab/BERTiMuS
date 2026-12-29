@@ -1,0 +1,7 @@
+{"graph0": [{"BlockType": "Reference", "Name": "Actuator_1", "SID": 180}]}
+{"graph1": [{"BlockType": "Reference", "Name": "Blade1", "SID": 19}]}
+{"graph3": [{"BlockType": "Reference", "Name": "Solid", "SID": 36}, {"BlockType": "Reference", "Name": "Transform&#xA;ActCylCG", "SID": 37}, {"BlockType": "Reference", "Name": "Transform&#xA;ActCylCG1", "SID": 38}, {"BlockType": "PMIOPort", "Name": "Rod", "SID": 39}, {"BlockType": "PMIOPort", "Name": "Rotor", "SID": 40}]}
+{"graph4": [{"BlockType": "Reference", "Name": "Solid", "SID": 44}, {"BlockType": "Reference", "Name": "Transform&#xA;ActCylCG", "SID": 45}, {"BlockType": "Reference", "Name": "Transform&#xA;ActCylCG1", "SID": 46}, {"BlockType": "PMIOPort", "Name": "Blade", "SID": 47}, {"BlockType": "PMIOPort", "Name": "Cyl", "SID": 48}]}
+{"graph5": [{"BlockType": "Reference", "Name": "Ideal", "SID": 52}, {"BlockType": "Reference", "Name": "Ideal", "SID": 53}, {"BlockType": "PMIOPort", "Name": "V", "SID": 54}, {"BlockType": "PMIOPort", "Name": "F", "SID": 55}, {"BlockType": "PMIOPort", "Name": "R", "SID": 56}, {"BlockType": "PMIOPort", "Name": "C", "SID": 57}]}
+{"graph6": [{"BlockType": "Inport", "Name": "In1", "SID": 184}, {"BlockType": "Reference", "Name": "Scope", "SID": 185}]}
+{"graph7": [{"BlockType": "Demux", "Name": "Demux"}, {"BlockType": "FromWorkspace", "Name": "FromWs"}, {"BlockType": "Outport", "Name": "Power"}, {"BlockType": "Outport", "Name": "Valve"}]}

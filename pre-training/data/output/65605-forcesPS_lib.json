@@ -1,0 +1,3 @@
+{"graph1": [{"BlockType": "SimscapeBlock", "Name": "Translational&#xA;Hydraulic", "SID": 3}, {"BlockType": "SimscapeBlock", "Name": "Translational&#xA;Hydraulic", "SID": 4}]}
+{"graph2": [{"BlockType": "SimscapeBlock", "Name": "PS", "SID": 6}]}
+{"graph3": [{"BlockType": "SimscapeBlock", "Name": "Rotational", "SID": 8}, {"BlockType": "SimscapeBlock", "Name": "Rotational", "SID": 10}, {"BlockType": "SimscapeBlock", "Name": "Translational&#xA;Friction", "SID": 9}, {"BlockType": "SimscapeBlock", "Name": "Translational", "SID": 11}]}

@@ -1,0 +1,2 @@
+{"graph0": [{"BlockType": "FromWorkspace", "Name": "&#xA;", "SID": 88}, {"BlockType": "BusSelector", "Name": "Bus&#xA;Selector", "SID": 153}]}
+{"graph1": [{"BlockType": "Inport", "Name": "DriveCycleSpeed[mph]", "SID": 2}, {"BlockType": "Inport", "Name": "VehicleSpeed[mph]", "SID": 4}, {"BlockType": "Reference", "Name": "PID", "SID": 118}, {"BlockType": "Sum", "Name": "Sum", "SID": 6, "property": {"Inputs": "+-", "SaturateOnIntegerOverflow": "off"}}, {"BlockType": "Outport", "Name": "TractiveForce[N]", "SID": 3}]}

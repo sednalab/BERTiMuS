@@ -1,0 +1,2 @@
+{"graph0": [{"BlockType": "Inport", "Name": "In1", "SID": 1}]}
+{"graph1": [{"BlockType": "Inport", "Name": "In1", "SID": 3}, {"BlockType": "Constant", "Name": "Constant", "SID": 4}, {"BlockType": "Constant", "Name": "Constant1", "SID": 5, "property": {"Value": "1.6"}}, {"BlockType": "Math", "Name": "Math&#xA;Function", "SID": 6}, {"BlockType": "Saturate", "Name": "Saturation", "SID": 7, "property": {"UpperLimit": "4", "LowerLimit": "1"}}, {"BlockType": "Sum", "Name": "Sum", "SID": 8, "property": {"Inputs": "+-"}}, {"BlockType": "Outport", "Name": "Out1", "SID": 9}]}

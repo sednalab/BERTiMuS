@@ -1,0 +1,4 @@
+{"graph0": [{"BlockType": "Reference", "Name": "Arm", "SID": 1}]}
+{"graph1": [{"BlockType": "Reference", "Name": "Solid", "SID": 35}, {"BlockType": "Reference", "Name": "Transform", "SID": 36}, {"BlockType": "Reference", "Name": "Transform", "SID": 37}, {"BlockType": "Reference", "Name": "Transform", "SID": 38}, {"BlockType": "PMIOPort", "Name": "CS1", "SID": 39}, {"BlockType": "PMIOPort", "Name": "CS2", "SID": 40}]}
+{"graph2": [{"BlockType": "Reference", "Name": "Solid", "SID": 43}, {"BlockType": "Reference", "Name": "Transform", "SID": 44}, {"BlockType": "Reference", "Name": "Transform", "SID": 45}, {"BlockType": "Reference", "Name": "Transform", "SID": 46}, {"BlockType": "PMIOPort", "Name": "CG", "SID": 47}, {"BlockType": "PMIOPort", "Name": "CS1", "SID": 48}]}
+{"graph3": [{"BlockType": "Reference", "Name": "Mechanism", "SID": 31}, {"BlockType": "Reference", "Name": "World", "SID": 32}, {"BlockType": "PMIOPort", "Name": "W", "SID": 33}]}

@@ -1,0 +1,2 @@
+{"graph0": [{"BlockType": "Inport", "Name": "In1", "SID": 2}, {"BlockType": "Constant", "Name": "Constante", "SID": 35, "property": {"Value": "0"}}, {"BlockType": "Reference", "Name": "Encodeur", "SID": 5}]}
+{"graph1": [{"BlockType": "Inport", "Name": "Um"}, {"BlockType": "Inport", "Name": "Cr"}, {"BlockType": "Reference", "Name": "Mod\u00e8le"}, {"BlockType": "Outport", "Name": "Wm"}]}

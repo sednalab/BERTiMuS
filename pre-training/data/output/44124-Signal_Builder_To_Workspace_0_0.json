@@ -1,0 +1,2 @@
+{"graph1": [{"BlockType": "BusCreator", "Name": "Bus"}, {"BlockType": "FromWorkspace", "Name": "FromWs"}]}
+{"graph2": [{"BlockType": "Inport", "Name": "In1"}, {"BlockType": "Demux", "Name": "Demux"}, {"BlockType": "Outport", "Name": "DC_Lamp_B"}, {"BlockType": "Outport", "Name": "DC_Heater_B"}, {"BlockType": "Outport", "Name": "DC_Pump_B"}, {"BlockType": "Outport", "Name": "TRU_B"}, {"BlockType": "Outport", "Name": "AC_Pump_B"}, {"BlockType": "Outport", "Name": "AC_Lamp_B"}, {"BlockType": "Outport", "Name": "AC_BLDC_B"}, {"BlockType": "Outport", "Name": "AC_BLDC_Spd"}]}

@@ -1,0 +1,4 @@
+{"graph0": [{"BlockType": "Inport", "Name": "In1", "SID": 2}, {"BlockType": "Inport", "Name": "In2", "SID": 17}]}
+{"graph1": [{"BlockType": "Inport", "Name": "In1", "SID": 32}, {"BlockType": "Inport", "Name": "In2", "SID": 33}, {"BlockType": "Inport", "Name": "In3", "SID": 34}]}
+{"graph2": [{"BlockType": "Inport", "Name": "u1"}, {"BlockType": "Inport", "Name": "u2"}, {"BlockType": "Demux", "Name": ""}, {"BlockType": "S-Function", "Name": ""}, {"BlockType": "Terminator", "Name": ""}, {"BlockType": "Outport", "Name": "y"}]}
+{"graph3": [{"BlockType": "Inport", "Name": "In1", "SID": 15}, {"BlockType": "Inport", "Name": "In2", "SID": 18}, {"BlockType": "Ground", "Name": "Ground", "SID": 21}, {"BlockType": "Terminator", "Name": "Terminator", "SID": 19}, {"BlockType": "Terminator", "Name": "Terminator1", "SID": 20}, {"BlockType": "Outport", "Name": "Out1", "SID": 16}]}

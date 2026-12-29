@@ -1,0 +1,2 @@
+{"graph0": [{"BlockType": "Reference", "Name": "0.4kV", "SID": 41}, {"BlockType": "Reference", "Name": "0.4kV", "SID": 54}]}
+{"graph2": [{"BlockType": "Inport", "Name": "t"}, {"BlockType": "Inport", "Name": "t1"}, {"BlockType": "Inport", "Name": "A"}, {"BlockType": "Inport", "Name": "u"}, {"BlockType": "Demux", "Name": ""}, {"BlockType": "S-Function", "Name": ""}, {"BlockType": "Terminator", "Name": ""}, {"BlockType": "Outport", "Name": "v"}]}

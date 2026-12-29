@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "Lookup_n-D", "Name": "1-D", "SID": 25}, {"BlockType": "Gain", "Name": "Gain4", "SID": 64, "property": {"Gain": "255", "SaturateOnIntegerOverflow": "off"}}, {"BlockType": "Scope", "Name": "Scope", "SID": 67}, {"BlockType": "Sin", "Name": "Sine", "SID": 69, "property": {"Amplitude": "6000", "SampleTime": "Ts"}}]}

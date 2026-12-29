@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "Mux", "Name": "Mux2", "SID": 23}, {"BlockType": "RelationalOperator", "Name": "Relational&#xA;Operator2", "SID": 24}, {"BlockType": "Scope", "Name": "Scope2", "SID": 25}, {"BlockType": "Sin", "Name": "Sine", "SID": 26}, {"BlockType": "Sin", "Name": "Sine", "SID": 27}]}

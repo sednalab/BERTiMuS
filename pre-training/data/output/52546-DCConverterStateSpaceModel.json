@@ -1,0 +1,2 @@
+{"graph0": [{"BlockType": "Constant", "Name": "DC", "SID": 3, "property": {"Value": "12"}}]}
+{"graph1": [{"BlockType": "Inport", "Name": "In1", "SID": 41}, {"BlockType": "Demux", "Name": "Demux", "SID": 26}, {"BlockType": "StateSpace", "Name": "State-Space&#xA;Model", "SID": 22}, {"BlockType": "Gain", "Name": "Switching&#xA;Efficiency", "SID": 38, "property": {"Gain": "SE", "SaturateOnIntegerOverflow": "off"}}, {"BlockType": "Outport", "Name": "Out1", "SID": 42}, {"BlockType": "Outport", "Name": "Out2", "SID": 43}]}

@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "Inport", "Name": "filterInput", "SID": 3}, {"BlockType": "DiscreteFir", "Name": "Discrete", "SID": 1}, {"BlockType": "Outport", "Name": "filterOutput", "SID": 2}]}

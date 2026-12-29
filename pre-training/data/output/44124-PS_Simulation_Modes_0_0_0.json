@@ -1,0 +1,3 @@
+{"graph0": [{"BlockType": "Reference", "Name": "AC", "SID": 1}]}
+{"graph1": [{"BlockType": "Goto", "Name": "Goto", "SID": 22, "property": {"GotoTag": "Line_Voltage"}}, {"BlockType": "Reference", "Name": "Line", "SID": 7}]}
+{"graph2": [{"BlockType": "Goto", "Name": "Goto", "SID": 25, "property": {"GotoTag": "Load_Current"}}, {"BlockType": "Reference", "Name": "Load", "SID": 8}]}

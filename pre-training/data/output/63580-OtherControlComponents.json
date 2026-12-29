@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "Inport", "Name": "Enable_Control", "SID": 1}, {"BlockType": "Inport", "Name": "Pitch_Ref", "SID": 2}, {"BlockType": "Inport", "Name": "Roll_Ref", "SID": 3}, {"BlockType": "Inport", "Name": "VerticalPosition_Ref", "SID": 4}, {"BlockType": "Inport", "Name": "Vertical_States", "SID": 5}]}

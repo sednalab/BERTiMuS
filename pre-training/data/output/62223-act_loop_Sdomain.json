@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "ModelReference", "Name": "Actuator", "SID": 129}, {"BlockType": "Scope", "Name": "Actuator&#xA;response", "SID": 110}, {"BlockType": "Reference", "Name": "PID", "SID": 154}, {"BlockType": "Sum", "Name": "Sum3", "SID": 117, "property": {"Inputs": "|+-", "SaturateOnIntegerOverflow": "off"}}, {"BlockType": "Step", "Name": "act-ref", "SID": 113}]}

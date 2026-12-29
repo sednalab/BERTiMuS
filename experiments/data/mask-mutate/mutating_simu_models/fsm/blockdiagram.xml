@@ -1,0 +1,3669 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModelInformation Version="1.0">
+  <Model>
+    <P Name="MdlSubVersion">1</P>
+    <P Name="SavedCharacterEncoding">US-ASCII</P>
+    <Object PropName="HDLParams" ObjectID="1" ClassName="slprops.hdlmdlprops">
+      <Array PropName="mdlProps" Type="Cell" Dimension="1*2">
+        <Cell Class="char">HDLSubsystem</Cell>
+        <Cell Class="char">bscfsm</Cell>
+      </Array>
+    </Object>
+    <P Name="ScopeRefreshTime">0.035000</P>
+    <P Name="OverrideScopeRefreshTime">on</P>
+    <P Name="DisableAllScopes">off</P>
+    <P Name="DataTypeOverride">UseLocalSettings</P>
+    <P Name="DataTypeOverrideAppliesTo">AllNumericTypes</P>
+    <P Name="MinMaxOverflowLogging">UseLocalSettings</P>
+    <P Name="MinMaxOverflowArchiveMode">Overwrite</P>
+    <P Name="FPTRunName">Run 1</P>
+    <P Name="MaxMDLFileLineLength">120</P>
+    <P Name="LastSavedArchitecture">maci64</P>
+    <Object PropName="BdWindowsInfo" ObjectID="2" ClassName="Simulink.BDWindowsInfo">
+      <Object PropName="WindowsInfo" ObjectID="3" ClassName="Simulink.WindowInfo">
+        <P Name="IsActive" Class="logical">1</P>
+        <P Name="Location" Class="double">[-1.0, 24.0, 1440.0, 793.0]</P>
+        <Object PropName="ModelBrowserInfo" ObjectID="4" ClassName="Simulink.ModelBrowserInfo">
+          <P Name="Visible" Class="logical">0</P>
+          <P Name="DockPosition" Class="char">Left</P>
+          <P Name="Width" Class="int32">50</P>
+          <P Name="Height" Class="int32">50</P>
+          <P Name="Filter" Class="int32">9</P>
+        </Object>
+        <Object PropName="ExplorerBarInfo" ObjectID="5" ClassName="Simulink.ExplorerBarInfo">
+          <P Name="Visible" Class="logical">0</P>
+        </Object>
+        <Object PropName="EditorsInfo" ObjectID="6" ClassName="Simulink.EditorInfo">
+          <P Name="IsActive" Class="logical">1</P>
+          <P Name="ViewObjType" Class="char">SimulinkTopLevel</P>
+          <P Name="LoadSaveID" Class="char">0</P>
+          <P Name="Extents" Class="double">[1406.0, 650.0]</P>
+          <P Name="ZoomFactor" Class="double">1.47</P>
+          <P Name="Offset" Class="double">[0.0, 0.0]</P>
+        </Object>
+      </Object>
+    </Object>
+    <ConfigManagerSettings>
+      <P Name="UpdateHistory">UpdateHistoryNever</P>
+      <P Name="ModifiedByFormat">%&lt;Auto&gt;</P>
+      <P Name="ModifiedDateFormat">%&lt;Auto&gt;</P>
+      <P Name="RTWModifiedTimeStamp">445030997</P>
+      <P Name="ModelVersionFormat">1.%&lt;AutoIncrement:102&gt;</P>
+    </ConfigManagerSettings>
+    <EditorSettings>
+      <P Name="SampleTimeColors">off</P>
+      <P Name="SampleTimeAnnotations">off</P>
+      <P Name="LibraryLinkDisplay">disabled</P>
+      <P Name="WideLines">off</P>
+      <P Name="ShowLineDimensions">off</P>
+      <P Name="ShowPortDataTypes">on</P>
+      <P Name="ShowEditTimeErrors">on</P>
+      <P Name="ShowEditTimeWarnings">off</P>
+      <P Name="ShowEditTimeAdvisorChecks">off</P>
+      <P Name="ShowPortUnits">off</P>
+      <P Name="ShowDesignRanges">off</P>
+      <P Name="ShowLoopsOnError">on</P>
+      <P Name="IgnoreBidirectionalLines">off</P>
+      <P Name="ShowStorageClass">off</P>
+      <P Name="ShowTestPointIcons">on</P>
+      <P Name="ShowSignalResolutionIcons">on</P>
+      <P Name="ShowViewerIcons">on</P>
+      <P Name="SortedOrder">off</P>
+      <P Name="VariantCondition">off</P>
+      <P Name="ExecutionContextIcon">off</P>
+      <P Name="ShowLinearizationAnnotations">on</P>
+      <P Name="ShowVisualizeInsertedRTB">on</P>
+      <P Name="ShowMarkup">on</P>
+      <P Name="BlockNameDataTip">off</P>
+      <P Name="BlockParametersDataTip">off</P>
+      <P Name="BlockDescriptionStringDataTip">off</P>
+      <P Name="ToolBar">on</P>
+      <P Name="StatusBar">on</P>
+      <P Name="BrowserShowLibraryLinks">off</P>
+      <P Name="FunctionConnectors">off</P>
+      <P Name="BrowserLookUnderMasks">off</P>
+    </EditorSettings>
+    <SimulationSettings>
+      <P Name="SimulationMode">normal</P>
+      <P Name="PauseTimes">5</P>
+      <P Name="NumberOfSteps">1</P>
+      <P Name="SnapshotBufferSize">10</P>
+      <P Name="SnapshotInterval">10</P>
+      <P Name="NumberOfLastSnapshots">0</P>
+      <P Name="LinearizationMsg">none</P>
+      <P Name="Profile">off</P>
+      <P Name="ParamWorkspaceSource">MATLABWorkspace</P>
+      <P Name="AccelSystemTargetFile">accel.tlc</P>
+      <P Name="AccelTemplateMakefile">accel_default_tmf</P>
+      <P Name="AccelMakeCommand">make_rtw</P>
+      <P Name="TryForcingSFcnDF">off</P>
+      <Object PropName="DataLoggingOverride" ObjectID="7" ClassName="Simulink.SimulationData.ModelLoggingInfo">
+        <P Name="model_" Class="char">bscfsm</P>
+        <P Name="overrideMode_" Class="double">0.0</P>
+        <Array PropName="logAsSpecifiedByModels_" Type="Cell" Dimension="1*1">
+          <Cell Class="char">bscfsm</Cell>
+        </Array>
+        <Array PropName="logAsSpecifiedByModelsSSIDs_" Type="Cell" Dimension="1*1">
+          <Cell Class="double">[]</Cell>
+        </Array>
+      </Object>
+    </SimulationSettings>
+    <ExternalMode>
+      <P Name="ExtModeBatchMode">off</P>
+      <P Name="ExtModeEnableFloating">on</P>
+      <P Name="ExtModeTrigType">manual</P>
+      <P Name="ExtModeTrigMode">normal</P>
+      <P Name="ExtModeTrigPort">1</P>
+      <P Name="ExtModeTrigElement">any</P>
+      <P Name="ExtModeTrigDuration">1000</P>
+      <P Name="ExtModeTrigDurationFloating">auto</P>
+      <P Name="ExtModeTrigHoldOff">0</P>
+      <P Name="ExtModeTrigDelay">0</P>
+      <P Name="ExtModeTrigDirection">rising</P>
+      <P Name="ExtModeTrigLevel">0</P>
+      <P Name="ExtModeArchiveMode">off</P>
+      <P Name="ExtModeAutoIncOneShot">off</P>
+      <P Name="ExtModeIncDirWhenArm">off</P>
+      <P Name="ExtModeAddSuffixToVar">off</P>
+      <P Name="ExtModeWriteAllDataToWs">off</P>
+      <P Name="ExtModeArmWhenConnect">on</P>
+      <P Name="ExtModeSkipDownloadWhenConnect">off</P>
+      <P Name="ExtModeLogAll">on</P>
+      <P Name="ExtModeAutoUpdateStatusClock">on</P>
+    </ExternalMode>
+    <ModelReferenceSettings>
+      <P Name="ShowModelReferenceBlockVersion">off</P>
+      <P Name="ShowModelReferenceBlockIO">off</P>
+    </ModelReferenceSettings>
+    <ConcurrentExecutionSettings>
+      <Object PropName="DataTransfer" ObjectID="8" ClassName="Simulink.GlobalDataTransfer">
+        <P Name="DefaultTransitionBetweenSyncTasks" Class="char">Ensure deterministic transfer (maximum delay)</P>
+        <P Name="DefaultTransitionBetweenAsyncTasks" Class="char">Ensure data integrity only</P>
+        <P Name="DefaultTransitionBetweenContTasks" Class="char">Ensure deterministic transfer (minimum delay)</P>
+        <P Name="DefaultExtrapolationMethodBetweenContTasks" Class="char">None</P>
+        <P Name="AutoInsertRateTranBlk" Class="logical">0</P>
+      </Object>
+      <P Name="ExplicitPartitioning">off</P>
+    </ConcurrentExecutionSettings>
+    <SystemDefaults>
+      <P Name="PaperOrientation">landscape</P>
+      <P Name="PaperPositionMode">auto</P>
+      <P Name="PaperType">usletter</P>
+      <P Name="PaperUnits">inches</P>
+      <P Name="TiledPaperMargins">[0.500000, 0.500000, 0.500000, 0.500000]</P>
+      <P Name="TiledPageScale">1</P>
+      <P Name="ShowPageBoundaries">off</P>
+      <P Name="ModelBrowserVisibility">off</P>
+      <P Name="ModelBrowserWidth">200</P>
+      <P Name="ScreenColor">white</P>
+    </SystemDefaults>
+    <BlockDefaults>
+      <P Name="ForegroundColor">black</P>
+      <P Name="BackgroundColor">white</P>
+      <P Name="DropShadow">off</P>
+      <P Name="NamePlacement">normal</P>
+      <P Name="FontName">Helvetica</P>
+      <P Name="FontSize">10</P>
+      <P Name="FontWeight">normal</P>
+      <P Name="FontAngle">normal</P>
+      <P Name="ShowName">on</P>
+      <P Name="BlockRotation">0</P>
+      <P Name="BlockMirror">off</P>
+    </BlockDefaults>
+    <AnnotationDefaults>
+      <P Name="HorizontalAlignment">center</P>
+      <P Name="VerticalAlignment">middle</P>
+      <P Name="ForegroundColor">black</P>
+      <P Name="BackgroundColor">white</P>
+      <P Name="DropShadow">off</P>
+      <P Name="FontName">Helvetica</P>
+      <P Name="FontSize">10</P>
+      <P Name="FontWeight">normal</P>
+      <P Name="FontAngle">normal</P>
+      <P Name="UseDisplayTextAsClickCallback">off</P>
+    </AnnotationDefaults>
+    <LineDefaults>
+      <P Name="FontName">Helvetica</P>
+      <P Name="FontSize">9</P>
+      <P Name="FontWeight">normal</P>
+      <P Name="FontAngle">normal</P>
+    </LineDefaults>
+    <MaskDefaults>
+      <P Name="SelfModifiable">off</P>
+      <P Name="IconFrame">on</P>
+      <P Name="IconOpaque">opaque</P>
+      <P Name="RunInitForIconRedraw">off</P>
+      <P Name="IconRotate">none</P>
+      <P Name="PortRotate">default</P>
+      <P Name="IconUnits">autoscale</P>
+    </MaskDefaults>
+    <MaskParameterDefaults>
+      <P Name="Evaluate">on</P>
+      <P Name="Tunable">on</P>
+      <P Name="NeverSave">off</P>
+      <P Name="Internal">off</P>
+      <P Name="ReadOnly">off</P>
+      <P Name="Enabled">on</P>
+      <P Name="Visible">on</P>
+      <P Name="ToolTip">on</P>
+    </MaskParameterDefaults>
+    <BlockParameterDefaults>
+      <Block BlockType="ActionPort">
+        <P Name="InitializeStates">held</P>
+        <P Name="PropagateVarSize">Only when execution is resumed</P>
+        <P Name="DisallowConstTsAndPrmTs">off</P>
+        <P Name="ActionType">unset</P>
+      </Block>
+      <Block BlockType="Constant">
+        <P Name="Value">1</P>
+        <P Name="VectorParams1D">on</P>
+        <P Name="SamplingMode">Sample based</P>
+        <P Name="OutMin">[]</P>
+        <P Name="OutMax">[]</P>
+        <P Name="OutDataTypeStr">Inherit: Inherit from &apos;Constant value&apos;</P>
+        <P Name="LockScale">off</P>
+        <P Name="SampleTime">inf</P>
+        <P Name="FramePeriod">inf</P>
+        <P Name="PreserveConstantTs">off</P>
+      </Block>
+      <Block BlockType="DataTypeConversion">
+        <P Name="OutMin">[]</P>
+        <P Name="OutMax">[]</P>
+        <P Name="OutDataTypeStr">Inherit: Inherit via back propagation</P>
+        <P Name="LockScale">off</P>
+        <P Name="ConvertRealWorld">Real World Value (RWV)</P>
+        <P Name="RndMeth">Zero</P>
+        <P Name="SaturateOnIntegerOverflow">on</P>
+        <P Name="SampleTime">-1</P>
+      </Block>
+      <Block BlockType="Demux">
+        <P Name="Outputs">4</P>
+        <P Name="DisplayOption">none</P>
+        <P Name="BusSelectionMode">off</P>
+      </Block>
+      <Block BlockType="From">
+        <P Name="GotoTag">A</P>
+        <P Name="IconDisplay">Tag</P>
+        <P Name="TagVisibility">local</P>
+      </Block>
+      <Block BlockType="Goto">
+        <P Name="GotoTag">A</P>
+        <P Name="IconDisplay">Tag</P>
+        <P Name="TagVisibility">local</P>
+      </Block>
+      <Block BlockType="If">
+        <P Name="NumInputs">1</P>
+        <P Name="IfExpression">u1 &gt; 0</P>
+        <P Name="ShowElse">on</P>
+        <P Name="ZeroCross">on</P>
+        <P Name="SampleTime">-1</P>
+      </Block>
+      <Block BlockType="Inport">
+        <P Name="Port">1</P>
+        <P Name="OutputFunctionCall">off</P>
+        <P Name="OutMin">[]</P>
+        <P Name="OutMax">[]</P>
+        <P Name="OutDataTypeStr">Inherit: auto</P>
+        <P Name="LockScale">off</P>
+        <P Name="BusOutputAsStruct">off</P>
+        <P Name="Unit">inherit</P>
+        <P Name="PortDimensions">-1</P>
+        <P Name="VarSizeSig">Inherit</P>
+        <P Name="SampleTime">-1</P>
+        <P Name="SignalType">auto</P>
+        <P Name="SamplingMode">auto</P>
+        <P Name="LatchByDelayingOutsideSignal">off</P>
+        <P Name="LatchInputForFeedbackSignals">off</P>
+        <P Name="Interpolate">on</P>
+      </Block>
+      <Block BlockType="Logic">
+        <P Name="Operator">AND</P>
+        <P Name="Inputs">2</P>
+        <P Name="IconShape">rectangular</P>
+        <P Name="AllPortsSameDT">on</P>
+        <P Name="OutDataTypeStr">Inherit: Logical (see Configuration Parameters: Optimization)</P>
+        <P Name="SampleTime">-1</P>
+      </Block>
+      <Block BlockType="Merge">
+        <P Name="Inputs">2</P>
+        <P Name="InitialOutput">[]</P>
+        <P Name="AllowUnequalInputPortWidths">off</P>
+        <P Name="InputPortOffsets">[]</P>
+      </Block>
+      <Block BlockType="Mux">
+        <P Name="Inputs">4</P>
+        <P Name="DisplayOption">none</P>
+        <P Name="UseBusObject">off</P>
+        <P Name="BusObject">BusObject</P>
+        <P Name="NonVirtualBus">off</P>
+      </Block>
+      <Block BlockType="Outport">
+        <P Name="Port">1</P>
+        <P Name="OutMin">[]</P>
+        <P Name="OutMax">[]</P>
+        <P Name="OutDataTypeStr">Inherit: auto</P>
+        <P Name="LockScale">off</P>
+        <P Name="BusOutputAsStruct">off</P>
+        <P Name="Unit">inherit</P>
+        <P Name="PortDimensions">-1</P>
+        <P Name="VarSizeSig">Inherit</P>
+        <P Name="SampleTime">-1</P>
+        <P Name="SignalType">auto</P>
+        <P Name="SamplingMode">auto</P>
+        <P Name="SourceOfInitialOutputValue">Dialog</P>
+        <P Name="OutputWhenDisabled">held</P>
+        <P Name="InitialOutput">[]</P>
+      </Block>
+      <Block BlockType="RelationalOperator">
+        <P Name="Operator">&gt;=</P>
+        <P Name="InputSameDT">on</P>
+        <P Name="OutDataTypeStr">Inherit: Logical (see Configuration Parameters: Optimization)</P>
+        <P Name="ZeroCross">on</P>
+        <P Name="SampleTime">-1</P>
+      </Block>
+      <Block BlockType="Scope">
+        <P Name="DefaultConfigurationName">Simulink.scopes.TimeScopeBlockCfg</P>
+        <P Name="NumInputPorts">1</P>
+        <P Name="Floating">off</P>
+      </Block>
+      <Block BlockType="SignalConversion">
+        <P Name="ConversionOutput">Signal copy</P>
+        <P Name="OutDataTypeStr">Inherit: auto</P>
+      </Block>
+      <Block BlockType="SubSystem">
+        <P Name="ShowPortLabels">FromPortIcon</P>
+        <P Name="Permissions">ReadWrite</P>
+        <P Name="PermitHierarchicalResolution">All</P>
+        <P Name="TreatAsAtomicUnit">off</P>
+        <P Name="MinAlgLoopOccurrences">off</P>
+        <P Name="PropExecContextOutsideSubsystem">off</P>
+        <P Name="CheckFcnCallInpInsideContextMsg">off</P>
+        <P Name="SystemSampleTime">-1</P>
+        <P Name="RTWSystemCode">Auto</P>
+        <P Name="RTWFcnNameOpts">Auto</P>
+        <P Name="RTWFileNameOpts">Auto</P>
+        <P Name="FunctionInterfaceSpec">void_void</P>
+        <P Name="FunctionWithSeparateData">off</P>
+        <P Name="RTWMemSecFuncInitTerm">Inherit from model</P>
+        <P Name="RTWMemSecFuncExecute">Inherit from model</P>
+        <P Name="RTWMemSecDataConstants">Inherit from model</P>
+        <P Name="RTWMemSecDataInternal">Inherit from model</P>
+        <P Name="RTWMemSecDataParameters">Inherit from model</P>
+        <P Name="SimViewingDevice">off</P>
+        <P Name="DataTypeOverride">UseLocalSettings</P>
+        <P Name="DataTypeOverrideAppliesTo">AllNumericTypes</P>
+        <P Name="MinMaxOverflowLogging">UseLocalSettings</P>
+        <P Name="Opaque">off</P>
+        <P Name="MaskHideContents">off</P>
+        <P Name="SFBlockType">NONE</P>
+        <P Name="GeneratePreprocessorConditionals">off</P>
+        <P Name="TreatAsGroupedWhenPropagatingVariantConditions">on</P>
+        <P Name="ContentPreviewEnabled">off</P>
+        <P Name="IsWebBlock">off</P>
+      </Block>
+      <Block BlockType="Switch">
+        <P Name="Criteria">u2 &gt;= Threshold</P>
+        <P Name="Threshold">0</P>
+        <P Name="InputSameDT">on</P>
+        <P Name="OutMin">[]</P>
+        <P Name="OutMax">[]</P>
+        <P Name="OutDataTypeStr">Inherit: Inherit via internal rule</P>
+        <P Name="LockScale">off</P>
+        <P Name="RndMeth">Floor</P>
+        <P Name="SaturateOnIntegerOverflow">on</P>
+        <P Name="ZeroCross">on</P>
+        <P Name="SampleTime">-1</P>
+        <P Name="AllowDiffInputSizes">off</P>
+      </Block>
+      <Block BlockType="UnitDelay">
+        <P Name="InitialCondition">0</P>
+        <P Name="InputProcessing">Inherited</P>
+        <P Name="SampleTime">1</P>
+        <P Name="StateMustResolveToSignalObject">off</P>
+        <P Name="CodeGenStateStorageClass">Auto</P>
+        <P Name="HasFrameUpgradeWarning">on</P>
+      </Block>
+    </BlockParameterDefaults>
+    <System>
+      <P Name="Location">[-1, 24, 1439, 817]</P>
+      <P Name="Open">on</P>
+      <P Name="TiledPaperMargins">[0.500000, 0.500000, 0.500000, 0.500000]</P>
+      <P Name="ZoomFactor">147</P>
+      <P Name="ReportName">simulink-default.rpt</P>
+      <P Name="SIDHighWatermark">914</P>
+      <Block BlockType="Inport" Name="standby" SID="875">
+        <P Name="Position">[55, 143, 85, 157]</P>
+        <P Name="ZOrder">129</P>
+        <P Name="IconDisplay">Port number</P>
+        <P Name="OutDataTypeStr">double</P>
+      </Block>
+      <Block BlockType="Inport" Name="apfail" SID="876">
+        <P Name="Position">[35, 188, 65, 202]</P>
+        <P Name="ZOrder">130</P>
+        <P Name="Port">2</P>
+        <P Name="IconDisplay">Port number</P>
+        <P Name="OutDataTypeStr">double</P>
+      </Block>
+      <Block BlockType="Inport" Name="supported" SID="877">
+        <P Name="Position">[35, 233, 65, 247]</P>
+        <P Name="ZOrder">131</P>
+        <P Name="Port">3</P>
+        <P Name="IconDisplay">Port number</P>
+        <P Name="OutDataTypeStr">double</P>
+      </Block>
+      <Block BlockType="Inport" Name="limits" SID="878">
+        <P Name="Position">[35, 278, 65, 292]</P>
+        <P Name="ZOrder">132</P>
+        <P Name="Port">4</P>
+        <P Name="IconDisplay">Port number</P>
+        <P Name="OutDataTypeStr">double</P>
+      </Block>
+      <Block BlockType="DataTypeConversion" Name="Data Type Conversion" SID="911">
+        <P Name="Position">[115, 123, 190, 157]</P>
+        <P Name="ZOrder">151</P>
+        <P Name="OutDataTypeStr">boolean</P>
+        <P Name="RndMeth">Round</P>
+        <P Name="SaturateOnIntegerOverflow">off</P>
+      </Block>
+      <Block BlockType="DataTypeConversion" Name="Data Type Conversion1" SID="912">
+        <P Name="Position">[115, 178, 190, 212]</P>
+        <P Name="ZOrder">152</P>
+        <P Name="OutDataTypeStr">boolean</P>
+        <P Name="RndMeth">Round</P>
+        <P Name="SaturateOnIntegerOverflow">off</P>
+      </Block>
+      <Block BlockType="DataTypeConversion" Name="Data Type Conversion2" SID="913">
+        <P Name="Position">[135, 238, 210, 272]</P>
+        <P Name="ZOrder">153</P>
+        <P Name="OutDataTypeStr">boolean</P>
+        <P Name="RndMeth">Round</P>
+        <P Name="SaturateOnIntegerOverflow">off</P>
+      </Block>
+      <Block BlockType="DataTypeConversion" Name="Data Type Conversion3" SID="914">
+        <P Name="Position">[150, 308, 225, 342]</P>
+        <P Name="ZOrder">154</P>
+        <P Name="OutDataTypeStr">boolean</P>
+        <P Name="RndMeth">Round</P>
+        <P Name="SaturateOnIntegerOverflow">off</P>
+      </Block>
+      <Block BlockType="SubSystem" Name="FiniteStateMachine" SID="857">
+        <P Name="Ports">[4, 6]</P>
+        <P Name="Position">[250, 139, 350, 321]</P>
+        <P Name="ZOrder">120</P>
+        <P Name="RequestExecContextInheritance">off</P>
+        <P Name="Variant">off</P>
+        <System>
+          <P Name="Location">[0, 23, 1440, 816]</P>
+          <P Name="Open">off</P>
+          <P Name="TiledPaperMargins">[0.500000, 0.500000, 0.500000, 0.500000]</P>
+          <P Name="ZoomFactor">93</P>
+          <Block BlockType="Inport" Name="standby" SID="858">
+            <P Name="Position">[20, 53, 50, 67]</P>
+            <P Name="ZOrder">103</P>
+            <P Name="IconDisplay">Port number</P>
+          </Block>
+          <Block BlockType="Inport" Name="apfail" SID="859">
+            <P Name="Position">[20, 118, 50, 132]</P>
+            <P Name="ZOrder">104</P>
+            <P Name="Port">2</P>
+            <P Name="IconDisplay">Port number</P>
+          </Block>
+          <Block BlockType="Inport" Name="supported" SID="860">
+            <P Name="Position">[20, 183, 50, 197]</P>
+            <P Name="ZOrder">105</P>
+            <P Name="Port">3</P>
+            <P Name="IconDisplay">Port number</P>
+          </Block>
+          <Block BlockType="Inport" Name="limits" SID="861">
+            <P Name="Position">[425, 228, 455, 242]</P>
+            <P Name="ZOrder">106</P>
+            <P Name="Port">4</P>
+            <P Name="IconDisplay">Port number</P>
+          </Block>
+          <Block BlockType="SubSystem" Name="Manager" SID="96">
+            <P Name="Ports">[5, 4]</P>
+            <P Name="Position">[170, 22, 335, 358]</P>
+            <P Name="ZOrder">85</P>
+            <P Name="RequestExecContextInheritance">off</P>
+            <P Name="Variant">off</P>
+            <System>
+              <P Name="Location">[-1671, 451, -231, 1328]</P>
+              <P Name="Open">off</P>
+              <P Name="TiledPaperMargins">[0.500000, 0.500000, 0.500000, 0.500000]</P>
+              <P Name="ZoomFactor">113</P>
+              <Block BlockType="Inport" Name="standby" SID="97">
+                <P Name="Position">[330, 68, 360, 82]</P>
+                <P Name="ZOrder">85</P>
+                <P Name="IconDisplay">Port number</P>
+              </Block>
+              <Block BlockType="Inport" Name="apfail" SID="98">
+                <P Name="Position">[330, 113, 360, 127]</P>
+                <P Name="ZOrder">86</P>
+                <P Name="Port">2</P>
+                <P Name="IconDisplay">Port number</P>
+              </Block>
+              <Block BlockType="Inport" Name="supported" SID="99">
+                <P Name="Position">[330, 158, 360, 172]</P>
+                <P Name="ZOrder">87</P>
+                <P Name="Port">3</P>
+                <P Name="IconDisplay">Port number</P>
+              </Block>
+              <Block BlockType="Inport" Name="good" SID="261">
+                <P Name="Position">[330, 318, 360, 332]</P>
+                <P Name="ZOrder">134</P>
+                <P Name="Port">4</P>
+                <P Name="IconDisplay">Port number</P>
+              </Block>
+              <Block BlockType="Inport" Name="state" SID="157">
+                <P Name="Position">[330, 268, 360, 282]</P>
+                <P Name="ZOrder">133</P>
+                <P Name="Port">5</P>
+                <P Name="IconDisplay">Port number</P>
+              </Block>
+              <Block BlockType="SubSystem" Name="Actions" SID="548">
+                <P Name="Ports">[5, 1]</P>
+                <P Name="Position">[730, 71, 825, 289]</P>
+                <P Name="ZOrder">287</P>
+                <P Name="RequestExecContextInheritance">off</P>
+                <P Name="Variant">off</P>
+                <System>
+                  <P Name="Location">[-1671, 451, -231, 1328]</P>
+                  <P Name="Open">off</P>
+                  <P Name="TiledPaperMargins">[0.500000, 0.500000, 0.500000, 0.500000]</P>
+                  <P Name="ZoomFactor">75</P>
+                  <Block BlockType="Inport" Name="standby" SID="550">
+                    <P Name="Position">[20, 288, 50, 302]</P>
+                    <P Name="ZOrder">292</P>
+                    <P Name="IconDisplay">Port number</P>
+                  </Block>
+                  <Block BlockType="Inport" Name="apfail" SID="551">
+                    <P Name="Position">[20, 333, 50, 347]</P>
+                    <P Name="ZOrder">293</P>
+                    <P Name="Port">2</P>
+                    <P Name="IconDisplay">Port number</P>
+                  </Block>
+                  <Block BlockType="Inport" Name="supported" SID="552">
+                    <P Name="Position">[20, 378, 50, 392]</P>
+                    <P Name="ZOrder">294</P>
+                    <P Name="Port">3</P>
+                    <P Name="IconDisplay">Port number</P>
+                  </Block>
+                  <Block BlockType="Inport" Name="good" SID="554">
+                    <P Name="Position">[20, 428, 50, 442]</P>
+                    <P Name="ZOrder">298</P>
+                    <P Name="Port">4</P>
+                    <P Name="IconDisplay">Port number</P>
+                  </Block>
+                  <Block BlockType="Inport" Name="state" SID="555">
+                    <P Name="Position">[20, 483, 50, 497]</P>
+                    <P Name="ZOrder">297</P>
+                    <P Name="Port">5</P>
+                    <P Name="IconDisplay">Port number</P>
+                  </Block>
+                  <Block BlockType="From" Name="From25" SID="436">
+                    <P Name="Position">[295, 500, 360, 520]</P>
+                    <P Name="ZOrder">263</P>
+                    <P Name="GotoTag">state</P>
+                  </Block>
+                  <Block BlockType="From" Name="From26" SID="447">
+                    <P Name="Position">[605, 180, 670, 200]</P>
+                    <P Name="ZOrder">264</P>
+                    <P Name="GotoTag">state</P>
+                  </Block>
+                  <Block BlockType="From" Name="From27" SID="448">
+                    <P Name="Position">[605, 225, 670, 245]</P>
+                    <P Name="ZOrder">265</P>
+                    <P Name="GotoTag">good</P>
+                  </Block>
+                  <Block BlockType="From" Name="From28" SID="449">
+                    <P Name="Position">[605, 270, 670, 290]</P>
+                    <P Name="ZOrder">266</P>
+                    <P Name="GotoTag">supported</P>
+                  </Block>
+                  <Block BlockType="From" Name="From29" SID="460">
+                    <P Name="Position">[605, 315, 670, 335]</P>
+                    <P Name="ZOrder">271</P>
+                    <P Name="GotoTag">stby</P>
+                  </Block>
+                  <Block BlockType="From" Name="From30" SID="484">
+                    <P Name="Position">[605, 425, 670, 445]</P>
+                    <P Name="ZOrder">274</P>
+                    <P Name="GotoTag">state</P>
+                  </Block>
+                  <Block BlockType="From" Name="From31" SID="485">
+                    <P Name="Position">[605, 490, 670, 510]</P>
+                    <P Name="ZOrder">275</P>
+                    <P Name="GotoTag">good</P>
+                  </Block>
+                  <Block BlockType="From" Name="From32" SID="486">
+                    <P Name="Position">[605, 555, 670, 575]</P>
+                    <P Name="ZOrder">276</P>
+                    <P Name="GotoTag">stby</P>
+                  </Block>
+                  <Block BlockType="From" Name="From33" SID="516">
+                    <P Name="Position">[605, 665, 670, 685]</P>
+                    <P Name="ZOrder">278</P>
+                    <P Name="GotoTag">state</P>
+                  </Block>
+                  <Block BlockType="From" Name="From34" SID="517">
+                    <P Name="Position">[605, 705, 670, 725]</P>
+                    <P Name="ZOrder">279</P>
+                    <P Name="GotoTag">good</P>
+                  </Block>
+                  <Block BlockType="From" Name="From35" SID="518">
+                    <P Name="Position">[605, 745, 670, 765]</P>
+                    <P Name="ZOrder">280</P>
+                    <P Name="GotoTag">supported</P>
+                  </Block>
+                  <Block BlockType="From" Name="From36" SID="519">
+                    <P Name="Position">[605, 785, 670, 805]</P>
+                    <P Name="ZOrder">281</P>
+                    <P Name="GotoTag">stby</P>
+                  </Block>
+                  <Block BlockType="From" Name="From37" SID="520">
+                    <P Name="Position">[605, 825, 670, 845]</P>
+                    <P Name="ZOrder">282</P>
+                    <P Name="GotoTag">apfail</P>
+                  </Block>
+                  <Block BlockType="From" Name="From38" SID="525">
+                    <P Name="Position">[605, 925, 670, 945]</P>
+                    <P Name="ZOrder">284</P>
+                    <P Name="GotoTag">state</P>
+                  </Block>
+                  <Block BlockType="From" Name="From39" SID="526">
+                    <P Name="Position">[605, 990, 670, 1010]</P>
+                    <P Name="ZOrder">285</P>
+                    <P Name="GotoTag">stby</P>
+                  </Block>
+                  <Block BlockType="From" Name="From40" SID="527">
+                    <P Name="Position">[605, 1055, 670, 1075]</P>
+                    <P Name="ZOrder">286</P>
+                    <P Name="GotoTag">apfail</P>
+                  </Block>
+                  <Block BlockType="Goto" Name="Goto" SID="556">
+                    <P Name="Position">[95, 285, 160, 305]</P>
+                    <P Name="ZOrder">288</P>
+                    <P Name="GotoTag">stby</P>
+                  </Block>
+                  <Block BlockType="Goto" Name="Goto1" SID="557">
+                    <P Name="Position">[95, 330, 160, 350]</P>
+                    <P Name="ZOrder">289</P>
+                    <P Name="GotoTag">apfail</P>
+                  </Block>
+                  <Block BlockType="Goto" Name="Goto2" SID="558">
+                    <P Name="Position">[95, 375, 160, 395]</P>
+                    <P Name="ZOrder">290</P>
+                    <P Name="GotoTag">supported</P>
+                  </Block>
+                  <Block BlockType="Goto" Name="Goto4" SID="560">
+                    <P Name="Position">[95, 480, 160, 500]</P>
+                    <P Name="ZOrder">296</P>
+                    <P Name="GotoTag">state</P>
+                  </Block>
+                  <Block BlockType="Goto" Name="Goto5" SID="561">
+                    <P Name="Position">[95, 425, 160, 445]</P>
+                    <P Name="ZOrder">299</P>
+                    <P Name="GotoTag">good</P>
+                  </Block>
+                  <Block BlockType="If" Name="If" SID="434">
+                    <P Name="Ports">[1, 4]</P>
+                    <P Name="Position">[400, 20, 515, 995]</P>
+                    <P Name="ZOrder">260</P>
+                    <P Name="BackgroundColor">green</P>
+                    <P Name="IfExpression">u1==0.0</P>
+                    <P Name="ElseIfExpressions">u1==1.0, u1==2.0, u1==3.0</P>
+                    <P Name="ShowElse">off</P>
+                  </Block>
+                  <Block BlockType="SubSystem" Name="Maneuver" SID="487">
+                    <P Name="Ports">[5, 1, 0, 0, 0, 0, 0, 1]</P>
+                    <P Name="Position">[700, 659, 790, 851]</P>
+                    <P Name="ZOrder">277</P>
+                    <P Name="BackgroundColor">green</P>
+                    <P Name="RequestExecContextInheritance">off</P>
+                    <P Name="Variant">off</P>
+                    <System>
+                      <P Name="Location">[-1670, 451, -230, 1328]</P>
+                      <P Name="Open">off</P>
+                      <P Name="TiledPaperMargins">[0.500000, 0.500000, 0.500000, 0.500000]</P>
+                      <P Name="ZoomFactor">174</P>
+                      <Block BlockType="Inport" Name="state" SID="510">
+                        <P Name="Position">[20, 18, 50, 32]</P>
+                        <P Name="ZOrder">280</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Block BlockType="Inport" Name="good" SID="509">
+                        <P Name="Position">[20, 58, 50, 72]</P>
+                        <P Name="ZOrder">281</P>
+                        <P Name="Port">2</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Block BlockType="Inport" Name="supported" SID="508">
+                        <P Name="Position">[20, 103, 50, 117]</P>
+                        <P Name="ZOrder">278</P>
+                        <P Name="Port">3</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Block BlockType="Inport" Name="standby" SID="506">
+                        <P Name="Position">[20, 148, 50, 162]</P>
+                        <P Name="ZOrder">276</P>
+                        <P Name="Port">4</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Block BlockType="Inport" Name="apfail" SID="507">
+                        <P Name="Position">[20, 193, 50, 207]</P>
+                        <P Name="ZOrder">277</P>
+                        <P Name="Port">5</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Block BlockType="ActionPort" Name="Action Port" SID="491">
+                        <P Name="Position">[375, 15, 434, 43]</P>
+                        <P Name="ZOrder">223</P>
+                        <P Name="ActionType">elseif</P>
+                      </Block>
+                      <Block BlockType="Constant" Name="Constant1" SID="492">
+                        <P Name="Position">[735, 35, 765, 65]</P>
+                        <P Name="ZOrder">272</P>
+                        <P Name="Value">3.0</P>
+                      </Block>
+                      <Block BlockType="Constant" Name="Constant7" SID="493">
+                        <P Name="Position">[475, 120, 505, 150]</P>
+                        <P Name="ZOrder">267</P>
+                        <P Name="Value">0.0</P>
+                      </Block>
+                      <Block BlockType="From" Name="From1" SID="521">
+                        <P Name="Position">[285, 171, 350, 189]</P>
+                        <P Name="ZOrder">283</P>
+                        <P Name="GotoTag">good</P>
+                      </Block>
+                      <Block BlockType="From" Name="From2" SID="494">
+                        <P Name="Position">[460, 206, 525, 224]</P>
+                        <P Name="ZOrder">266</P>
+                        <P Name="GotoTag">state</P>
+                      </Block>
+                      <Block BlockType="From" Name="From21" SID="495">
+                        <P Name="Position">[225, 146, 290, 164]</P>
+                        <P Name="ZOrder">235</P>
+                        <P Name="GotoTag">supported</P>
+                      </Block>
+                      <Block BlockType="From" Name="From4" SID="522">
+                        <P Name="Position">[585, 96, 650, 114]</P>
+                        <P Name="ZOrder">286</P>
+                        <P Name="GotoTag">good</P>
+                      </Block>
+                      <Block BlockType="From" Name="From5" SID="523">
+                        <P Name="Position">[525, 71, 590, 89]</P>
+                        <P Name="ZOrder">284</P>
+                        <P Name="GotoTag">stby</P>
+                      </Block>
+                      <Block BlockType="Goto" Name="Goto" SID="511">
+                        <P Name="Position">[95, 145, 160, 165]</P>
+                        <P Name="ZOrder">273</P>
+                        <P Name="GotoTag">stby</P>
+                      </Block>
+                      <Block BlockType="Goto" Name="Goto1" SID="512">
+                        <P Name="Position">[95, 190, 160, 210]</P>
+                        <P Name="ZOrder">274</P>
+                        <P Name="GotoTag">apfail</P>
+                      </Block>
+                      <Block BlockType="Goto" Name="Goto2" SID="513">
+                        <P Name="Position">[95, 100, 160, 120]</P>
+                        <P Name="ZOrder">275</P>
+                        <P Name="GotoTag">supported</P>
+                      </Block>
+                      <Block BlockType="Goto" Name="Goto4" SID="514">
+                        <P Name="Position">[95, 15, 160, 35]</P>
+                        <P Name="ZOrder">279</P>
+                        <P Name="GotoTag">state</P>
+                      </Block>
+                      <Block BlockType="Goto" Name="Goto5" SID="515">
+                        <P Name="Position">[95, 55, 160, 75]</P>
+                        <P Name="ZOrder">282</P>
+                        <P Name="GotoTag">good</P>
+                      </Block>
+                      <Block BlockType="Logic" Name="Logical Operator1" SID="524">
+                        <P Name="Ports">[2, 1]</P>
+                        <P Name="Position">[690, 58, 720, 132]</P>
+                        <P Name="ZOrder">285</P>
+                        <P Name="IconShape">distinctive</P>
+                        <P Name="AllPortsSameDT">off</P>
+                        <P Name="OutDataTypeStr">boolean</P>
+                      </Block>
+                      <Block BlockType="Logic" Name="Logical Operator12" SID="500">
+                        <P Name="Ports">[2, 1]</P>
+                        <P Name="Position">[390, 133, 420, 207]</P>
+                        <P Name="ZOrder">263</P>
+                        <P Name="IconShape">distinctive</P>
+                        <P Name="AllPortsSameDT">off</P>
+                        <P Name="OutDataTypeStr">boolean</P>
+                      </Block>
+                      <Block BlockType="SignalConversion" Name="Signal Conversion" SID="501">
+                        <P Name="Position">[900, 74, 940, 116]</P>
+                        <P Name="ZOrder">250</P>
+                        <P Name="OverrideOpt">off</P>
+                      </Block>
+                      <Block BlockType="Switch" Name="Switch1" SID="502">
+                        <P Name="Position">[565, 150, 615, 190]</P>
+                        <P Name="ZOrder">265</P>
+                        <P Name="Criteria">u2 ~= 0</P>
+                        <P Name="InputSameDT">off</P>
+                        <P Name="SaturateOnIntegerOverflow">off</P>
+                      </Block>
+                      <Block BlockType="Switch" Name="Switch2" SID="503">
+                        <P Name="Position">[800, 75, 850, 115]</P>
+                        <P Name="ZOrder">268</P>
+                        <P Name="Criteria">u2 ~= 0</P>
+                        <P Name="InputSameDT">off</P>
+                        <P Name="SaturateOnIntegerOverflow">off</P>
+                      </Block>
+                      <Block BlockType="Outport" Name="NextState" SID="504">
+                        <P Name="Position">[970, 88, 1000, 102]</P>
+                        <P Name="ZOrder">222</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Line>
+                        <P Name="ZOrder">1</P>
+                        <P Name="Src">495#out:1</P>
+                        <P Name="Dst">500#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">2</P>
+                        <P Name="Src">500#out:1</P>
+                        <P Name="Dst">502#in:2</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">3</P>
+                        <P Name="Src">494#out:1</P>
+                        <P Name="Points">[15, 0; 0, -30]</P>
+                        <P Name="Dst">502#in:3</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">4</P>
+                        <P Name="Src">493#out:1</P>
+                        <P Name="Points">[27, 0; 0, 20]</P>
+                        <P Name="Dst">502#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">5</P>
+                        <P Name="Src">524#out:1</P>
+                        <P Name="Dst">503#in:2</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">6</P>
+                        <P Name="Src">492#out:1</P>
+                        <P Name="Points">[14, 0; 0, 30]</P>
+                        <P Name="Dst">503#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">7</P>
+                        <P Name="Src">503#out:1</P>
+                        <P Name="Dst">501#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">8</P>
+                        <P Name="Src">501#out:1</P>
+                        <P Name="Dst">504#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">9</P>
+                        <P Name="Src">506#out:1</P>
+                        <P Name="Dst">511#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">10</P>
+                        <P Name="Src">508#out:1</P>
+                        <P Name="Dst">513#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">11</P>
+                        <P Name="Src">507#out:1</P>
+                        <P Name="Dst">512#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">12</P>
+                        <P Name="Src">510#out:1</P>
+                        <P Name="Dst">514#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">13</P>
+                        <P Name="Src">509#out:1</P>
+                        <P Name="Dst">515#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">14</P>
+                        <P Name="Src">521#out:1</P>
+                        <P Name="Dst">500#in:2</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">15</P>
+                        <P Name="Src">523#out:1</P>
+                        <P Name="Dst">524#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">16</P>
+                        <P Name="Src">522#out:1</P>
+                        <P Name="Dst">524#in:2</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">17</P>
+                        <P Name="Src">502#out:1</P>
+                        <P Name="Points">[165, 0]</P>
+                        <P Name="Dst">503#in:3</P>
+                      </Line>
+                      <Annotation SID="505">
+                        <P Name="Name">// Maneuver</P>
+                        <P Name="Position">[374, 62, 439, 76]</P>
+                        <P Name="InternalMargins">[0, 0, 0, 0]</P>
+                        <P Name="FixedHeight">off</P>
+                        <P Name="FixedWidth">off</P>
+                        <P Name="ForegroundColor">green</P>
+                        <P Name="ZOrder">-1</P>
+                        <P Name="FontSize">12</P>
+                      </Annotation>
+                    </System>
+                  </Block>
+                  <Block BlockType="Merge" Name="Merge" SID="435">
+                    <P Name="Ports">[4, 1]</P>
+                    <P Name="Position">[890, 263, 940, 892]</P>
+                    <P Name="ZOrder">262</P>
+                    <P Name="BackgroundColor">green</P>
+                    <P Name="Inputs">4</P>
+                  </Block>
+                  <Block BlockType="SubSystem" Name="Nominal" SID="461">
+                    <P Name="Ports">[3, 1, 0, 0, 0, 0, 0, 1]</P>
+                    <P Name="Position">[700, 405, 790, 595]</P>
+                    <P Name="ZOrder">272</P>
+                    <P Name="BackgroundColor">green</P>
+                    <P Name="RequestExecContextInheritance">off</P>
+                    <P Name="Variant">off</P>
+                    <System>
+                      <P Name="Location">[-1670, 451, -230, 1328]</P>
+                      <P Name="Open">off</P>
+                      <P Name="TiledPaperMargins">[0.500000, 0.500000, 0.500000, 0.500000]</P>
+                      <P Name="ZoomFactor">154</P>
+                      <Block BlockType="Inport" Name="state" SID="462">
+                        <P Name="Position">[20, 83, 50, 97]</P>
+                        <P Name="ZOrder">232</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Block BlockType="Inport" Name="good" SID="463">
+                        <P Name="Position">[20, 128, 50, 142]</P>
+                        <P Name="ZOrder">259</P>
+                        <P Name="Port">2</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Block BlockType="Inport" Name="standby" SID="465">
+                        <P Name="Position">[20, 173, 50, 187]</P>
+                        <P Name="ZOrder">270</P>
+                        <P Name="Port">3</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Block BlockType="ActionPort" Name="Action Port" SID="466">
+                        <P Name="Position">[435, 25, 494, 53]</P>
+                        <P Name="ZOrder">223</P>
+                        <P Name="ActionType">elseif</P>
+                      </Block>
+                      <Block BlockType="Constant" Name="Constant1" SID="467">
+                        <P Name="Position">[670, 80, 700, 110]</P>
+                        <P Name="ZOrder">272</P>
+                        <P Name="Value">3.0</P>
+                      </Block>
+                      <Block BlockType="Constant" Name="Constant7" SID="468">
+                        <P Name="Position">[470, 120, 500, 150]</P>
+                        <P Name="ZOrder">267</P>
+                        <P Name="Value">2.0</P>
+                      </Block>
+                      <Block BlockType="From" Name="From2" SID="470">
+                        <P Name="Position">[455, 206, 520, 224]</P>
+                        <P Name="ZOrder">266</P>
+                        <P Name="GotoTag">state</P>
+                      </Block>
+                      <Block BlockType="From" Name="From21" SID="471">
+                        <P Name="Position">[295, 161, 360, 179]</P>
+                        <P Name="ZOrder">235</P>
+                        <P Name="GotoTag">good</P>
+                      </Block>
+                      <Block BlockType="From" Name="From3" SID="472">
+                        <P Name="Position">[635, 131, 700, 149]</P>
+                        <P Name="ZOrder">271</P>
+                        <P Name="GotoTag">stby</P>
+                      </Block>
+                      <Block BlockType="Goto" Name="Goto" SID="473">
+                        <P Name="Position">[95, 170, 160, 190]</P>
+                        <P Name="ZOrder">269</P>
+                        <P Name="GotoTag">stby</P>
+                      </Block>
+                      <Block BlockType="Goto" Name="Goto5" SID="475">
+                        <P Name="Position">[95, 125, 160, 145]</P>
+                        <P Name="ZOrder">260</P>
+                        <P Name="GotoTag">good</P>
+                      </Block>
+                      <Block BlockType="Goto" Name="Goto9" SID="476">
+                        <P Name="Position">[95, 80, 160, 100]</P>
+                        <P Name="ZOrder">231</P>
+                        <P Name="GotoTag">state</P>
+                      </Block>
+                      <Block BlockType="Logic" Name="Logical Operator12" SID="477">
+                        <P Name="Ports">[1, 1]</P>
+                        <P Name="Position">[385, 133, 415, 207]</P>
+                        <P Name="ZOrder">263</P>
+                        <P Name="Operator">NOT</P>
+                        <P Name="IconShape">distinctive</P>
+                        <P Name="AllPortsSameDT">off</P>
+                        <P Name="OutDataTypeStr">boolean</P>
+                      </Block>
+                      <Block BlockType="SignalConversion" Name="Signal Conversion" SID="478">
+                        <P Name="Position">[825, 119, 865, 161]</P>
+                        <P Name="ZOrder">250</P>
+                        <P Name="OverrideOpt">off</P>
+                      </Block>
+                      <Block BlockType="Switch" Name="Switch1" SID="479">
+                        <P Name="Position">[560, 150, 610, 190]</P>
+                        <P Name="ZOrder">265</P>
+                        <P Name="Criteria">u2 ~= 0</P>
+                        <P Name="InputSameDT">off</P>
+                        <P Name="SaturateOnIntegerOverflow">off</P>
+                      </Block>
+                      <Block BlockType="Switch" Name="Switch2" SID="480">
+                        <P Name="Position">[735, 120, 785, 160]</P>
+                        <P Name="ZOrder">268</P>
+                        <P Name="Criteria">u2 ~= 0</P>
+                        <P Name="InputSameDT">off</P>
+                        <P Name="SaturateOnIntegerOverflow">off</P>
+                      </Block>
+                      <Block BlockType="Outport" Name="NextState" SID="481">
+                        <P Name="Position">[900, 133, 930, 147]</P>
+                        <P Name="ZOrder">222</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Line>
+                        <P Name="ZOrder">1</P>
+                        <P Name="Src">478#out:1</P>
+                        <P Name="Dst">481#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">2</P>
+                        <P Name="Src">480#out:1</P>
+                        <P Name="Dst">478#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">3</P>
+                        <P Name="Src">479#out:1</P>
+                        <P Name="Points">[91, 0; 0, -15]</P>
+                        <P Name="Dst">480#in:3</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">4</P>
+                        <P Name="Src">467#out:1</P>
+                        <P Name="Points">[14, 0; 0, 30]</P>
+                        <P Name="Dst">480#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">5</P>
+                        <P Name="Src">472#out:1</P>
+                        <P Name="Dst">480#in:2</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">6</P>
+                        <P Name="Src">465#out:1</P>
+                        <P Name="Dst">473#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">7</P>
+                        <P Name="Src">468#out:1</P>
+                        <P Name="Points">[27, 0; 0, 20]</P>
+                        <P Name="Dst">479#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">8</P>
+                        <P Name="Src">470#out:1</P>
+                        <P Name="Points">[15, 0; 0, -30]</P>
+                        <P Name="Dst">479#in:3</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">9</P>
+                        <P Name="Src">477#out:1</P>
+                        <P Name="Dst">479#in:2</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">10</P>
+                        <P Name="Src">471#out:1</P>
+                        <P Name="Dst">477#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">11</P>
+                        <P Name="Src">463#out:1</P>
+                        <P Name="Dst">475#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">12</P>
+                        <P Name="Src">462#out:1</P>
+                        <P Name="Dst">476#in:1</P>
+                      </Line>
+                      <Annotation SID="482">
+                        <P Name="Name">// Nominal</P>
+                        <P Name="Position">[439, 72, 494, 86]</P>
+                        <P Name="InternalMargins">[0, 0, 0, 0]</P>
+                        <P Name="FixedHeight">off</P>
+                        <P Name="FixedWidth">off</P>
+                        <P Name="ForegroundColor">green</P>
+                        <P Name="ZOrder">-1</P>
+                        <P Name="FontSize">12</P>
+                      </Annotation>
+                    </System>
+                  </Block>
+                  <Block BlockType="SubSystem" Name="Standby" SID="528">
+                    <P Name="Ports">[3, 1, 0, 0, 0, 0, 0, 1]</P>
+                    <P Name="Position">[700, 905, 790, 1095]</P>
+                    <P Name="ZOrder">283</P>
+                    <P Name="BackgroundColor">green</P>
+                    <P Name="RequestExecContextInheritance">off</P>
+                    <P Name="Variant">off</P>
+                    <System>
+                      <P Name="Location">[-1670, 451, -230, 1328]</P>
+                      <P Name="Open">off</P>
+                      <P Name="TiledPaperMargins">[0.500000, 0.500000, 0.500000, 0.500000]</P>
+                      <P Name="ZoomFactor">155</P>
+                      <Block BlockType="Inport" Name="state" SID="529">
+                        <P Name="Position">[20, 83, 50, 97]</P>
+                        <P Name="ZOrder">232</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Block BlockType="Inport" Name="stby" SID="530">
+                        <P Name="Position">[20, 128, 50, 142]</P>
+                        <P Name="ZOrder">259</P>
+                        <P Name="Port">2</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Block BlockType="Inport" Name="apfail" SID="531">
+                        <P Name="Position">[20, 173, 50, 187]</P>
+                        <P Name="ZOrder">270</P>
+                        <P Name="Port">3</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Block BlockType="ActionPort" Name="Action Port" SID="532">
+                        <P Name="Position">[435, 25, 494, 53]</P>
+                        <P Name="ZOrder">223</P>
+                        <P Name="ActionType">elseif</P>
+                      </Block>
+                      <Block BlockType="Constant" Name="Constant1" SID="533">
+                        <P Name="Position">[670, 80, 700, 110]</P>
+                        <P Name="ZOrder">272</P>
+                        <P Name="Value">2.0</P>
+                      </Block>
+                      <Block BlockType="Constant" Name="Constant7" SID="534">
+                        <P Name="Position">[470, 120, 500, 150]</P>
+                        <P Name="ZOrder">267</P>
+                        <P Name="Value">0.0</P>
+                      </Block>
+                      <Block BlockType="From" Name="From2" SID="535">
+                        <P Name="Position">[455, 206, 520, 224]</P>
+                        <P Name="ZOrder">266</P>
+                        <P Name="GotoTag">state</P>
+                      </Block>
+                      <Block BlockType="From" Name="From21" SID="536">
+                        <P Name="Position">[245, 161, 310, 179]</P>
+                        <P Name="ZOrder">235</P>
+                        <P Name="GotoTag">stby</P>
+                      </Block>
+                      <Block BlockType="From" Name="From3" SID="537">
+                        <P Name="Position">[635, 131, 700, 149]</P>
+                        <P Name="ZOrder">271</P>
+                        <P Name="GotoTag">apfail</P>
+                      </Block>
+                      <Block BlockType="Goto" Name="Goto" SID="538">
+                        <P Name="Position">[95, 170, 160, 190]</P>
+                        <P Name="ZOrder">269</P>
+                        <P Name="GotoTag">apfail</P>
+                      </Block>
+                      <Block BlockType="Goto" Name="Goto5" SID="539">
+                        <P Name="Position">[95, 125, 160, 145]</P>
+                        <P Name="ZOrder">260</P>
+                        <P Name="GotoTag">stby</P>
+                      </Block>
+                      <Block BlockType="Goto" Name="Goto9" SID="540">
+                        <P Name="Position">[95, 80, 160, 100]</P>
+                        <P Name="ZOrder">231</P>
+                        <P Name="GotoTag">state</P>
+                      </Block>
+                      <Block BlockType="Logic" Name="Logical Operator12" SID="541">
+                        <P Name="Ports">[1, 1]</P>
+                        <P Name="Position">[385, 133, 415, 207]</P>
+                        <P Name="ZOrder">263</P>
+                        <P Name="Operator">NOT</P>
+                        <P Name="IconShape">distinctive</P>
+                        <P Name="AllPortsSameDT">off</P>
+                        <P Name="OutDataTypeStr">boolean</P>
+                      </Block>
+                      <Block BlockType="SignalConversion" Name="Signal Conversion" SID="542">
+                        <P Name="Position">[825, 119, 865, 161]</P>
+                        <P Name="ZOrder">250</P>
+                        <P Name="OverrideOpt">off</P>
+                      </Block>
+                      <Block BlockType="Switch" Name="Switch1" SID="543">
+                        <P Name="Position">[560, 150, 610, 190]</P>
+                        <P Name="ZOrder">265</P>
+                        <P Name="Criteria">u2 ~= 0</P>
+                        <P Name="InputSameDT">off</P>
+                        <P Name="SaturateOnIntegerOverflow">off</P>
+                      </Block>
+                      <Block BlockType="Switch" Name="Switch2" SID="544">
+                        <P Name="Position">[735, 120, 785, 160]</P>
+                        <P Name="ZOrder">268</P>
+                        <P Name="Criteria">u2 ~= 0</P>
+                        <P Name="InputSameDT">off</P>
+                        <P Name="SaturateOnIntegerOverflow">off</P>
+                      </Block>
+                      <Block BlockType="Outport" Name="NextState" SID="545">
+                        <P Name="Position">[900, 133, 930, 147]</P>
+                        <P Name="ZOrder">222</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Line>
+                        <P Name="ZOrder">1</P>
+                        <P Name="Src">542#out:1</P>
+                        <P Name="Dst">545#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">2</P>
+                        <P Name="Src">544#out:1</P>
+                        <P Name="Dst">542#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">3</P>
+                        <P Name="Src">543#out:1</P>
+                        <P Name="Points">[91, 0; 0, -15]</P>
+                        <P Name="Dst">544#in:3</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">4</P>
+                        <P Name="Src">533#out:1</P>
+                        <P Name="Points">[14, 0; 0, 30]</P>
+                        <P Name="Dst">544#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">5</P>
+                        <P Name="Src">537#out:1</P>
+                        <P Name="Dst">544#in:2</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">6</P>
+                        <P Name="Src">531#out:1</P>
+                        <P Name="Dst">538#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">7</P>
+                        <P Name="Src">534#out:1</P>
+                        <P Name="Points">[27, 0; 0, 20]</P>
+                        <P Name="Dst">543#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">8</P>
+                        <P Name="Src">535#out:1</P>
+                        <P Name="Points">[15, 0; 0, -30]</P>
+                        <P Name="Dst">543#in:3</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">9</P>
+                        <P Name="Src">541#out:1</P>
+                        <P Name="Dst">543#in:2</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">10</P>
+                        <P Name="Src">536#out:1</P>
+                        <P Name="Dst">541#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">11</P>
+                        <P Name="Src">530#out:1</P>
+                        <P Name="Dst">539#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">12</P>
+                        <P Name="Src">529#out:1</P>
+                        <P Name="Dst">540#in:1</P>
+                      </Line>
+                      <Annotation SID="546">
+                        <P Name="Name">// Standby</P>
+                        <P Name="Position">[438, 72, 494, 86]</P>
+                        <P Name="InternalMargins">[0, 0, 0, 0]</P>
+                        <P Name="FixedHeight">off</P>
+                        <P Name="FixedWidth">off</P>
+                        <P Name="ForegroundColor">green</P>
+                        <P Name="ZOrder">-1</P>
+                        <P Name="FontSize">12</P>
+                      </Annotation>
+                    </System>
+                  </Block>
+                  <Block BlockType="SubSystem" Name="Transition" SID="422">
+                    <P Name="Ports">[4, 1, 0, 0, 0, 0, 0, 1]</P>
+                    <P Name="Position">[700, 163, 790, 352]</P>
+                    <P Name="ZOrder">261</P>
+                    <P Name="BackgroundColor">green</P>
+                    <P Name="RequestExecContextInheritance">off</P>
+                    <P Name="Variant">off</P>
+                    <System>
+                      <P Name="Location">[-1670, 451, -230, 1328]</P>
+                      <P Name="Open">off</P>
+                      <P Name="TiledPaperMargins">[0.500000, 0.500000, 0.500000, 0.500000]</P>
+                      <P Name="ZoomFactor">153</P>
+                      <Block BlockType="Inport" Name="state" SID="423">
+                        <P Name="Position">[20, 83, 50, 97]</P>
+                        <P Name="ZOrder">232</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Block BlockType="Inport" Name="good" SID="443">
+                        <P Name="Position">[20, 128, 50, 142]</P>
+                        <P Name="ZOrder">259</P>
+                        <P Name="Port">2</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Block BlockType="Inport" Name="supported" SID="445">
+                        <P Name="Position">[20, 173, 50, 187]</P>
+                        <P Name="ZOrder">262</P>
+                        <P Name="Port">3</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Block BlockType="Inport" Name="standby" SID="456">
+                        <P Name="Position">[20, 223, 50, 237]</P>
+                        <P Name="ZOrder">270</P>
+                        <P Name="Port">4</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Block BlockType="ActionPort" Name="Action Port" SID="424">
+                        <P Name="Position">[435, 25, 494, 53]</P>
+                        <P Name="ZOrder">223</P>
+                        <P Name="ActionType">then</P>
+                      </Block>
+                      <Block BlockType="Constant" Name="Constant1" SID="459">
+                        <P Name="Position">[670, 80, 700, 110]</P>
+                        <P Name="ZOrder">272</P>
+                        <P Name="Value">3.0</P>
+                      </Block>
+                      <Block BlockType="Constant" Name="Constant7" SID="454">
+                        <P Name="Position">[470, 120, 500, 150]</P>
+                        <P Name="ZOrder">267</P>
+                        <P Name="Value">1.0</P>
+                      </Block>
+                      <Block BlockType="From" Name="From1" SID="451">
+                        <P Name="Position">[295, 171, 360, 189]</P>
+                        <P Name="ZOrder">264</P>
+                        <P Name="GotoTag">good</P>
+                      </Block>
+                      <Block BlockType="From" Name="From2" SID="453">
+                        <P Name="Position">[455, 206, 520, 224]</P>
+                        <P Name="ZOrder">266</P>
+                        <P Name="GotoTag">state</P>
+                      </Block>
+                      <Block BlockType="From" Name="From21" SID="427">
+                        <P Name="Position">[240, 146, 305, 164]</P>
+                        <P Name="ZOrder">235</P>
+                        <P Name="GotoTag">supported</P>
+                      </Block>
+                      <Block BlockType="From" Name="From3" SID="458">
+                        <P Name="Position">[635, 131, 700, 149]</P>
+                        <P Name="ZOrder">271</P>
+                        <P Name="GotoTag">stby</P>
+                      </Block>
+                      <Block BlockType="Goto" Name="Goto" SID="457">
+                        <P Name="Position">[95, 220, 160, 240]</P>
+                        <P Name="ZOrder">269</P>
+                        <P Name="GotoTag">stby</P>
+                      </Block>
+                      <Block BlockType="Goto" Name="Goto2" SID="446">
+                        <P Name="Position">[95, 170, 160, 190]</P>
+                        <P Name="ZOrder">261</P>
+                        <P Name="GotoTag">supported</P>
+                      </Block>
+                      <Block BlockType="Goto" Name="Goto5" SID="444">
+                        <P Name="Position">[95, 125, 160, 145]</P>
+                        <P Name="ZOrder">260</P>
+                        <P Name="GotoTag">good</P>
+                      </Block>
+                      <Block BlockType="Goto" Name="Goto9" SID="428">
+                        <P Name="Position">[95, 80, 160, 100]</P>
+                        <P Name="ZOrder">231</P>
+                        <P Name="GotoTag">state</P>
+                      </Block>
+                      <Block BlockType="Logic" Name="Logical Operator12" SID="450">
+                        <P Name="Ports">[2, 1]</P>
+                        <P Name="Position">[380, 133, 410, 207]</P>
+                        <P Name="ZOrder">263</P>
+                        <P Name="IconShape">distinctive</P>
+                        <P Name="AllPortsSameDT">off</P>
+                        <P Name="OutDataTypeStr">boolean</P>
+                      </Block>
+                      <Block BlockType="SignalConversion" Name="Signal Conversion" SID="430">
+                        <P Name="Position">[825, 119, 865, 161]</P>
+                        <P Name="ZOrder">250</P>
+                        <P Name="OverrideOpt">off</P>
+                      </Block>
+                      <Block BlockType="Switch" Name="Switch1" SID="452">
+                        <P Name="Position">[560, 150, 610, 190]</P>
+                        <P Name="ZOrder">265</P>
+                        <P Name="Criteria">u2 ~= 0</P>
+                        <P Name="InputSameDT">off</P>
+                        <P Name="SaturateOnIntegerOverflow">off</P>
+                      </Block>
+                      <Block BlockType="Switch" Name="Switch2" SID="455">
+                        <P Name="Position">[735, 120, 785, 160]</P>
+                        <P Name="ZOrder">268</P>
+                        <P Name="Criteria">u2 ~= 0</P>
+                        <P Name="InputSameDT">off</P>
+                        <P Name="SaturateOnIntegerOverflow">off</P>
+                      </Block>
+                      <Block BlockType="Outport" Name="NextState" SID="432">
+                        <P Name="Position">[900, 133, 930, 147]</P>
+                        <P Name="ZOrder">222</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Line>
+                        <P Name="ZOrder">1</P>
+                        <P Name="Src">423#out:1</P>
+                        <P Name="Dst">428#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">2</P>
+                        <P Name="Src">443#out:1</P>
+                        <P Name="Dst">444#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">3</P>
+                        <P Name="Src">445#out:1</P>
+                        <P Name="Dst">446#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">4</P>
+                        <P Name="Src">427#out:1</P>
+                        <P Name="Dst">450#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">5</P>
+                        <P Name="Src">451#out:1</P>
+                        <P Name="Dst">450#in:2</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">6</P>
+                        <P Name="Src">450#out:1</P>
+                        <P Name="Dst">452#in:2</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">7</P>
+                        <P Name="Src">453#out:1</P>
+                        <P Name="Points">[15, 0; 0, -30]</P>
+                        <P Name="Dst">452#in:3</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">8</P>
+                        <P Name="Src">454#out:1</P>
+                        <P Name="Points">[27, 0; 0, 20]</P>
+                        <P Name="Dst">452#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">9</P>
+                        <P Name="Src">456#out:1</P>
+                        <P Name="Dst">457#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">10</P>
+                        <P Name="Src">458#out:1</P>
+                        <P Name="Dst">455#in:2</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">11</P>
+                        <P Name="Src">459#out:1</P>
+                        <P Name="Points">[14, 0; 0, 30]</P>
+                        <P Name="Dst">455#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">12</P>
+                        <P Name="Src">452#out:1</P>
+                        <P Name="Points">[91, 0; 0, -15]</P>
+                        <P Name="Dst">455#in:3</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">13</P>
+                        <P Name="Src">455#out:1</P>
+                        <P Name="Dst">430#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">14</P>
+                        <P Name="Src">430#out:1</P>
+                        <P Name="Dst">432#in:1</P>
+                      </Line>
+                      <Annotation SID="433">
+                        <P Name="Name">// TRANSITION</P>
+                        <P Name="Position">[424, 72, 508, 86]</P>
+                        <P Name="InternalMargins">[0, 0, 0, 0]</P>
+                        <P Name="FixedHeight">off</P>
+                        <P Name="FixedWidth">off</P>
+                        <P Name="ForegroundColor">green</P>
+                        <P Name="ZOrder">-1</P>
+                        <P Name="FontSize">12</P>
+                      </Annotation>
+                    </System>
+                  </Block>
+                  <Block BlockType="Outport" Name="STATE" SID="549">
+                    <P Name="Position">[1015, 573, 1045, 587]</P>
+                    <P Name="ZOrder">287</P>
+                    <P Name="IconDisplay">Port number</P>
+                  </Block>
+                  <Line>
+                    <P Name="ZOrder">1</P>
+                    <P Name="Src">436#out:1</P>
+                    <P Name="Dst">434#in:1</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">2</P>
+                    <P Name="Src">447#out:1</P>
+                    <P Name="Dst">422#in:1</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">3</P>
+                    <P Name="Src">527#out:1</P>
+                    <P Name="Dst">528#in:3</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">4</P>
+                    <P Name="Src">526#out:1</P>
+                    <P Name="Dst">528#in:2</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">5</P>
+                    <P Name="Src">528#out:1</P>
+                    <P Name="Points">[45, 0; 0, -190]</P>
+                    <P Name="Dst">435#in:4</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">6</P>
+                    <P Name="Src">525#out:1</P>
+                    <P Name="Dst">528#in:1</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">7</P>
+                    <P Name="Src">487#out:1</P>
+                    <P Name="Points">[45, 0; 0, -100]</P>
+                    <P Name="Dst">435#in:3</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">8</P>
+                    <P Name="Src">435#out:1</P>
+                    <P Name="Dst">549#in:1</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">9</P>
+                    <P Name="Src">422#out:1</P>
+                    <P Name="Points">[45, 0; 0, 85]</P>
+                    <P Name="Dst">435#in:1</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">10</P>
+                    <P Name="Src">461#out:1</P>
+                    <P Name="Dst">435#in:2</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">11</P>
+                    <P Name="Src">434#out:2</P>
+                    <P Name="Points">[225, 0]</P>
+                    <P Name="Dst">461#ifaction</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">12</P>
+                    <P Name="Src">484#out:1</P>
+                    <P Name="Dst">461#in:1</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">13</P>
+                    <P Name="Src">434#out:3</P>
+                    <P Name="Points">[225, 0]</P>
+                    <P Name="Dst">487#ifaction</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">14</P>
+                    <P Name="Src">434#out:4</P>
+                    <P Name="Points">[225, 0]</P>
+                    <P Name="Dst">528#ifaction</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">15</P>
+                    <P Name="Src">520#out:1</P>
+                    <P Name="Dst">487#in:5</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">16</P>
+                    <P Name="Src">485#out:1</P>
+                    <P Name="Dst">461#in:2</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">17</P>
+                    <P Name="Src">486#out:1</P>
+                    <P Name="Dst">461#in:3</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">18</P>
+                    <P Name="Src">434#out:1</P>
+                    <P Name="Points">[225, 0]</P>
+                    <P Name="Dst">422#ifaction</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">19</P>
+                    <P Name="Src">449#out:1</P>
+                    <P Name="Dst">422#in:3</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">20</P>
+                    <P Name="Src">448#out:1</P>
+                    <P Name="Dst">422#in:2</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">21</P>
+                    <P Name="Src">460#out:1</P>
+                    <P Name="Dst">422#in:4</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">22</P>
+                    <P Name="Src">516#out:1</P>
+                    <P Name="Dst">487#in:1</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">23</P>
+                    <P Name="Src">518#out:1</P>
+                    <P Name="Dst">487#in:3</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">24</P>
+                    <P Name="Src">517#out:1</P>
+                    <P Name="Dst">487#in:2</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">25</P>
+                    <P Name="Src">519#out:1</P>
+                    <P Name="Dst">487#in:4</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">26</P>
+                    <P Name="Src">550#out:1</P>
+                    <P Name="Dst">556#in:1</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">27</P>
+                    <P Name="Src">552#out:1</P>
+                    <P Name="Dst">558#in:1</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">28</P>
+                    <P Name="Src">551#out:1</P>
+                    <P Name="Dst">557#in:1</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">29</P>
+                    <P Name="Src">555#out:1</P>
+                    <P Name="Dst">560#in:1</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">30</P>
+                    <P Name="Src">554#out:1</P>
+                    <P Name="Dst">561#in:1</P>
+                  </Line>
+                </System>
+              </Block>
+              <Block BlockType="From" Name="From33" SID="562">
+                <P Name="Position">[615, 260, 680, 280]</P>
+                <P Name="ZOrder">288</P>
+                <P Name="GotoTag">state</P>
+              </Block>
+              <Block BlockType="From" Name="From34" SID="563">
+                <P Name="Position">[615, 215, 680, 235]</P>
+                <P Name="ZOrder">289</P>
+                <P Name="GotoTag">good</P>
+              </Block>
+              <Block BlockType="From" Name="From35" SID="564">
+                <P Name="Position">[615, 170, 680, 190]</P>
+                <P Name="ZOrder">290</P>
+                <P Name="GotoTag">supported</P>
+              </Block>
+              <Block BlockType="From" Name="From36" SID="565">
+                <P Name="Position">[615, 80, 680, 100]</P>
+                <P Name="ZOrder">291</P>
+                <P Name="GotoTag">stby</P>
+              </Block>
+              <Block BlockType="From" Name="From37" SID="566">
+                <P Name="Position">[615, 125, 680, 145]</P>
+                <P Name="ZOrder">292</P>
+                <P Name="GotoTag">apfail</P>
+              </Block>
+              <Block BlockType="Goto" Name="Goto" SID="10">
+                <P Name="Position">[405, 65, 470, 85]</P>
+                <P Name="ZOrder">9</P>
+                <P Name="GotoTag">stby</P>
+              </Block>
+              <Block BlockType="Goto" Name="Goto1" SID="12">
+                <P Name="Position">[405, 110, 470, 130]</P>
+                <P Name="ZOrder">11</P>
+                <P Name="GotoTag">apfail</P>
+              </Block>
+              <Block BlockType="Goto" Name="Goto2" SID="13">
+                <P Name="Position">[405, 155, 470, 175]</P>
+                <P Name="ZOrder">12</P>
+                <P Name="GotoTag">supported</P>
+              </Block>
+              <Block BlockType="Goto" Name="Goto4" SID="158">
+                <P Name="Position">[405, 265, 470, 285]</P>
+                <P Name="ZOrder">132</P>
+                <P Name="GotoTag">state</P>
+              </Block>
+              <Block BlockType="Goto" Name="Goto5" SID="262">
+                <P Name="Position">[405, 315, 470, 335]</P>
+                <P Name="ZOrder">135</P>
+                <P Name="GotoTag">good</P>
+              </Block>
+              <Block BlockType="SubSystem" Name="Output" SID="699">
+                <P Name="Ports">[1, 3]</P>
+                <P Name="Position">[905, 129, 1005, 231]</P>
+                <P Name="ZOrder">317</P>
+                <P Name="RequestExecContextInheritance">off</P>
+                <P Name="Variant">off</P>
+                <System>
+                  <P Name="Location">[-1670, 451, -230, 1328]</P>
+                  <P Name="Open">off</P>
+                  <P Name="TiledPaperMargins">[0.500000, 0.500000, 0.500000, 0.500000]</P>
+                  <P Name="ZoomFactor">125</P>
+                  <Block BlockType="Inport" Name="Newstate" SID="701">
+                    <P Name="Position">[20, 503, 50, 517]</P>
+                    <P Name="ZOrder">318</P>
+                    <P Name="IconDisplay">Port number</P>
+                  </Block>
+                  <Block BlockType="Demux" Name="Demux" SID="69">
+                    <P Name="Ports">[1, 3]</P>
+                    <P Name="Position">[685, 516, 690, 644]</P>
+                    <P Name="ZOrder">61</P>
+                    <P Name="ShowName">off</P>
+                    <P Name="Outputs">3</P>
+                    <P Name="DisplayOption">bar</P>
+                    <Port>
+                      <P Name="PortNumber">1</P>
+                      <P Name="Name">MODE</P>
+                      <P Name="RTWStorageClass">Auto</P>
+                      <P Name="DataLoggingNameMode">SignalName</P>
+                    </Port>
+                    <Port>
+                      <P Name="PortNumber">2</P>
+                      <P Name="Name">REQUEST</P>
+                      <P Name="RTWStorageClass">Auto</P>
+                      <P Name="DataLoggingNameMode">SignalName</P>
+                    </Port>
+                    <Port>
+                      <P Name="PortNumber">3</P>
+                      <P Name="Name">PULL</P>
+                      <P Name="RTWStorageClass">Auto</P>
+                      <P Name="DataLoggingNameMode">SignalName</P>
+                    </Port>
+                  </Block>
+                  <Block BlockType="If" Name="If" SID="583">
+                    <P Name="Ports">[1, 4]</P>
+                    <P Name="Position">[95, 20, 210, 995]</P>
+                    <P Name="ZOrder">293</P>
+                    <P Name="BackgroundColor">green</P>
+                    <P Name="IfExpression">u1==0.0</P>
+                    <P Name="ElseIfExpressions">u1==1.0, u1==2.0, u1==3.0</P>
+                    <P Name="ShowElse">off</P>
+                  </Block>
+                  <Block BlockType="SubSystem" Name="Maneuver" SID="584">
+                    <P Name="Ports">[0, 1, 0, 0, 0, 0, 0, 1]</P>
+                    <P Name="Position">[395, 659, 485, 851]</P>
+                    <P Name="ZOrder">305</P>
+                    <P Name="BackgroundColor">green</P>
+                    <P Name="RequestExecContextInheritance">off</P>
+                    <P Name="Variant">off</P>
+                    <System>
+                      <P Name="Location">[-8, -8, 1688, 1018]</P>
+                      <P Name="Open">off</P>
+                      <P Name="TiledPaperMargins">[0.500000, 0.500000, 0.500000, 0.500000]</P>
+                      <P Name="ZoomFactor">370</P>
+                      <Block BlockType="ActionPort" Name="Action Port" SID="590">
+                        <P Name="Position">[275, 15, 334, 43]</P>
+                        <P Name="ZOrder">223</P>
+                        <P Name="ActionType">elseif</P>
+                      </Block>
+                      <Block BlockType="Constant" Name="Constant10" SID="684">
+                        <P Name="Position">[130, 150, 160, 180]</P>
+                        <P Name="ZOrder">289</P>
+                        <P Name="BackgroundColor">red</P>
+                        <P Name="Value">0</P>
+                        <P Name="OutDataTypeStr">boolean</P>
+                      </Block>
+                      <Block BlockType="Constant" Name="Constant11" SID="685">
+                        <P Name="Position">[175, 190, 205, 220]</P>
+                        <P Name="ZOrder">290</P>
+                        <P Name="OutDataTypeStr">boolean</P>
+                      </Block>
+                      <Block BlockType="Constant" Name="Constant9" SID="686">
+                        <P Name="Position">[175, 110, 205, 140]</P>
+                        <P Name="ZOrder">287</P>
+                        <P Name="OutDataTypeStr">boolean</P>
+                      </Block>
+                      <Block BlockType="Mux" Name="Mux2" SID="687">
+                        <P Name="Ports">[3, 1]</P>
+                        <P Name="Position">[235, 103, 240, 227]</P>
+                        <P Name="ZOrder">288</P>
+                        <P Name="ShowName">off</P>
+                        <P Name="Inputs">3</P>
+                        <P Name="DisplayOption">bar</P>
+                      </Block>
+                      <Block BlockType="Outport" Name="Output" SID="608">
+                        <P Name="Position">[450, 158, 480, 172]</P>
+                        <P Name="ZOrder">222</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Line>
+                        <P Name="ZOrder">1</P>
+                        <P Name="Src">687#out:1</P>
+                        <P Name="Dst">608#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">2</P>
+                        <P Name="Src">684#out:1</P>
+                        <P Name="Dst">687#in:2</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">3</P>
+                        <P Name="Src">685#out:1</P>
+                        <P Name="Dst">687#in:3</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">4</P>
+                        <P Name="Src">686#out:1</P>
+                        <P Name="Dst">687#in:1</P>
+                      </Line>
+                      <Annotation SID="609">
+                        <P Name="Name">// Maneuver</P>
+                        <P Name="Position">[274, 62, 339, 76]</P>
+                        <P Name="InternalMargins">[0, 0, 0, 0]</P>
+                        <P Name="FixedHeight">off</P>
+                        <P Name="FixedWidth">off</P>
+                        <P Name="ForegroundColor">green</P>
+                        <P Name="ZOrder">-1</P>
+                        <P Name="FontSize">12</P>
+                      </Annotation>
+                      <Annotation SID="688">
+                        <P Name="Name">PULL</P>
+                        <P Name="Position">[255, 144, 281, 156]</P>
+                        <P Name="InternalMargins">[0, 0, 0, 0]</P>
+                        <P Name="FixedHeight">off</P>
+                        <P Name="FixedWidth">off</P>
+                        <P Name="ZOrder">-2</P>
+                      </Annotation>
+                    </System>
+                  </Block>
+                  <Block BlockType="Merge" Name="Merge" SID="610">
+                    <P Name="Ports">[4, 1]</P>
+                    <P Name="Position">[585, 263, 635, 892]</P>
+                    <P Name="ZOrder">295</P>
+                    <P Name="BackgroundColor">green</P>
+                    <P Name="Inputs">4</P>
+                  </Block>
+                  <Block BlockType="SubSystem" Name="Nominal" SID="611">
+                    <P Name="Ports">[0, 1, 0, 0, 0, 0, 0, 1]</P>
+                    <P Name="Position">[395, 405, 485, 595]</P>
+                    <P Name="ZOrder">301</P>
+                    <P Name="BackgroundColor">green</P>
+                    <P Name="RequestExecContextInheritance">off</P>
+                    <P Name="Variant">off</P>
+                    <System>
+                      <P Name="Location">[-1670, 451, -230, 1328]</P>
+                      <P Name="Open">off</P>
+                      <P Name="TiledPaperMargins">[0.500000, 0.500000, 0.500000, 0.500000]</P>
+                      <P Name="ZoomFactor">174</P>
+                      <Block BlockType="ActionPort" Name="Action Port" SID="615">
+                        <P Name="Position">[340, 25, 399, 53]</P>
+                        <P Name="ZOrder">223</P>
+                        <P Name="ActionType">elseif</P>
+                      </Block>
+                      <Block BlockType="Constant" Name="Constant3" SID="21">
+                        <P Name="Position">[190, 105, 220, 135]</P>
+                        <P Name="ZOrder">273</P>
+                        <P Name="OutDataTypeStr">boolean</P>
+                      </Block>
+                      <Block BlockType="Constant" Name="Constant4" SID="22">
+                        <P Name="Position">[145, 145, 175, 175]</P>
+                        <P Name="ZOrder">275</P>
+                        <P Name="OutDataTypeStr">boolean</P>
+                      </Block>
+                      <Block BlockType="Constant" Name="Constant5" SID="23">
+                        <P Name="Position">[190, 185, 220, 215]</P>
+                        <P Name="ZOrder">276</P>
+                        <P Name="Value">0</P>
+                        <P Name="OutDataTypeStr">boolean</P>
+                      </Block>
+                      <Block BlockType="Mux" Name="Mux1" SID="24">
+                        <P Name="Ports">[3, 1]</P>
+                        <P Name="Position">[250, 98, 255, 222]</P>
+                        <P Name="ZOrder">274</P>
+                        <P Name="ShowName">off</P>
+                        <P Name="Inputs">3</P>
+                        <P Name="DisplayOption">bar</P>
+                      </Block>
+                      <Block BlockType="Outport" Name="Output" SID="683">
+                        <P Name="Position">[490, 153, 520, 167]</P>
+                        <P Name="ZOrder">277</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Line>
+                        <P Name="ZOrder">1</P>
+                        <P Name="Src">23#out:1</P>
+                        <P Name="Dst">24#in:3</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">2</P>
+                        <P Name="Src">22#out:1</P>
+                        <P Name="Dst">24#in:2</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">3</P>
+                        <P Name="Src">21#out:1</P>
+                        <P Name="Dst">24#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">4</P>
+                        <P Name="Src">24#out:1</P>
+                        <P Name="Dst">683#in:1</P>
+                      </Line>
+                      <Annotation SID="629">
+                        <P Name="Name">// Nominal</P>
+                        <P Name="Position">[344, 72, 399, 86]</P>
+                        <P Name="InternalMargins">[0, 0, 0, 0]</P>
+                        <P Name="FixedHeight">off</P>
+                        <P Name="FixedWidth">off</P>
+                        <P Name="ForegroundColor">green</P>
+                        <P Name="ZOrder">-1</P>
+                        <P Name="FontSize">12</P>
+                      </Annotation>
+                      <Annotation SID="29">
+                        <P Name="Name">OPS</P>
+                        <P Name="Position">[268, 142, 291, 154]</P>
+                        <P Name="InternalMargins">[0, 0, 0, 0]</P>
+                        <P Name="FixedHeight">off</P>
+                        <P Name="FixedWidth">off</P>
+                        <P Name="ZOrder">-2</P>
+                      </Annotation>
+                    </System>
+                  </Block>
+                  <Block BlockType="SubSystem" Name="Standby" SID="689">
+                    <P Name="Ports">[0, 1, 0, 0, 0, 0, 0, 1]</P>
+                    <P Name="Position">[395, 899, 485, 1091]</P>
+                    <P Name="ZOrder">316</P>
+                    <P Name="BackgroundColor">green</P>
+                    <P Name="RequestExecContextInheritance">off</P>
+                    <P Name="Variant">off</P>
+                    <System>
+                      <P Name="Location">[-8, -8, 1688, 1018]</P>
+                      <P Name="Open">off</P>
+                      <P Name="TiledPaperMargins">[0.500000, 0.500000, 0.500000, 0.500000]</P>
+                      <P Name="ZoomFactor">370</P>
+                      <Block BlockType="ActionPort" Name="Action Port" SID="690">
+                        <P Name="Position">[275, 15, 334, 43]</P>
+                        <P Name="ZOrder">223</P>
+                        <P Name="ActionType">elseif</P>
+                      </Block>
+                      <Block BlockType="Constant" Name="Constant1" SID="698">
+                        <P Name="Position">[130, 150, 160, 180]</P>
+                        <P Name="ZOrder">291</P>
+                        <P Name="Value">0</P>
+                        <P Name="OutDataTypeStr">boolean</P>
+                      </Block>
+                      <Block BlockType="Constant" Name="Constant11" SID="692">
+                        <P Name="Position">[175, 190, 205, 220]</P>
+                        <P Name="ZOrder">290</P>
+                        <P Name="Value">0</P>
+                        <P Name="OutDataTypeStr">boolean</P>
+                      </Block>
+                      <Block BlockType="Constant" Name="Constant9" SID="693">
+                        <P Name="Position">[175, 110, 205, 140]</P>
+                        <P Name="ZOrder">287</P>
+                        <P Name="OutDataTypeStr">boolean</P>
+                      </Block>
+                      <Block BlockType="Mux" Name="Mux2" SID="694">
+                        <P Name="Ports">[3, 1]</P>
+                        <P Name="Position">[235, 103, 240, 227]</P>
+                        <P Name="ZOrder">288</P>
+                        <P Name="ShowName">off</P>
+                        <P Name="Inputs">3</P>
+                        <P Name="DisplayOption">bar</P>
+                      </Block>
+                      <Block BlockType="Outport" Name="Output" SID="695">
+                        <P Name="Position">[450, 158, 480, 172]</P>
+                        <P Name="ZOrder">222</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Line>
+                        <P Name="ZOrder">1</P>
+                        <P Name="Src">693#out:1</P>
+                        <P Name="Dst">694#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">2</P>
+                        <P Name="Src">692#out:1</P>
+                        <P Name="Dst">694#in:3</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">3</P>
+                        <P Name="Src">698#out:1</P>
+                        <P Name="Dst">694#in:2</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">4</P>
+                        <P Name="Src">694#out:1</P>
+                        <P Name="Dst">695#in:1</P>
+                      </Line>
+                      <Annotation SID="697">
+                        <P Name="Name">PULL</P>
+                        <P Name="Position">[255, 144, 281, 156]</P>
+                        <P Name="InternalMargins">[0, 0, 0, 0]</P>
+                        <P Name="FixedHeight">off</P>
+                        <P Name="FixedWidth">off</P>
+                        <P Name="ZOrder">-1</P>
+                      </Annotation>
+                      <Annotation SID="696">
+                        <P Name="Name">// Standby</P>
+                        <P Name="Position">[278, 62, 334, 76]</P>
+                        <P Name="InternalMargins">[0, 0, 0, 0]</P>
+                        <P Name="FixedHeight">off</P>
+                        <P Name="FixedWidth">off</P>
+                        <P Name="ForegroundColor">green</P>
+                        <P Name="ZOrder">-2</P>
+                        <P Name="FontSize">12</P>
+                      </Annotation>
+                    </System>
+                  </Block>
+                  <Block BlockType="SubSystem" Name="Transition" SID="650">
+                    <P Name="Ports">[0, 1, 0, 0, 0, 0, 0, 1]</P>
+                    <P Name="Position">[395, 165, 485, 355]</P>
+                    <P Name="ZOrder">294</P>
+                    <P Name="BackgroundColor">green</P>
+                    <P Name="RequestExecContextInheritance">off</P>
+                    <P Name="Variant">off</P>
+                    <System>
+                      <P Name="Location">[-1670, 451, -230, 1328]</P>
+                      <P Name="Open">off</P>
+                      <P Name="TiledPaperMargins">[0.500000, 0.500000, 0.500000, 0.500000]</P>
+                      <P Name="ZoomFactor">137</P>
+                      <Block BlockType="ActionPort" Name="Action Port" SID="655">
+                        <P Name="Position">[340, 25, 399, 53]</P>
+                        <P Name="ZOrder">223</P>
+                        <P Name="ActionType">then</P>
+                      </Block>
+                      <Block BlockType="Constant" Name="Constant16" SID="673">
+                        <P Name="Position">[260, 135, 290, 165]</P>
+                        <P Name="ZOrder">273</P>
+                        <P Name="Value">0</P>
+                        <P Name="OutDataTypeStr">boolean</P>
+                      </Block>
+                      <Block BlockType="Constant" Name="Constant17" SID="674">
+                        <P Name="Position">[215, 175, 245, 205]</P>
+                        <P Name="ZOrder">275</P>
+                        <P Name="OutDataTypeStr">boolean</P>
+                      </Block>
+                      <Block BlockType="Constant" Name="Constant18" SID="675">
+                        <P Name="Position">[260, 215, 290, 245]</P>
+                        <P Name="ZOrder">276</P>
+                        <P Name="Value">0</P>
+                        <P Name="OutDataTypeStr">boolean</P>
+                      </Block>
+                      <Block BlockType="Mux" Name="Mux4" SID="676">
+                        <P Name="Ports">[3, 1]</P>
+                        <P Name="Position">[320, 128, 325, 252]</P>
+                        <P Name="ZOrder">274</P>
+                        <P Name="ShowName">off</P>
+                        <P Name="Inputs">3</P>
+                        <P Name="DisplayOption">bar</P>
+                      </Block>
+                      <Block BlockType="Outport" Name="Output" SID="670">
+                        <P Name="Position">[515, 183, 545, 197]</P>
+                        <P Name="ZOrder">222</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Line>
+                        <P Name="ZOrder">1</P>
+                        <P Name="Src">676#out:1</P>
+                        <P Name="Dst">670#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">2</P>
+                        <P Name="Src">674#out:1</P>
+                        <P Name="Dst">676#in:2</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">3</P>
+                        <P Name="Src">673#out:1</P>
+                        <P Name="Dst">676#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">4</P>
+                        <P Name="Src">675#out:1</P>
+                        <P Name="Dst">676#in:3</P>
+                      </Line>
+                      <Annotation SID="671">
+                        <P Name="Name">// TRANSITION</P>
+                        <P Name="Position">[329, 72, 413, 86]</P>
+                        <P Name="InternalMargins">[0, 0, 0, 0]</P>
+                        <P Name="FixedHeight">off</P>
+                        <P Name="FixedWidth">off</P>
+                        <P Name="ForegroundColor">green</P>
+                        <P Name="ZOrder">-1</P>
+                        <P Name="FontSize">12</P>
+                      </Annotation>
+                      <Annotation SID="677">
+                        <P Name="Name">TRANSITION</P>
+                        <P Name="Position">[338, 172, 400, 184]</P>
+                        <P Name="InternalMargins">[0, 0, 0, 0]</P>
+                        <P Name="FixedHeight">off</P>
+                        <P Name="FixedWidth">off</P>
+                        <P Name="ZOrder">-2</P>
+                      </Annotation>
+                    </System>
+                  </Block>
+                  <Block BlockType="Outport" Name="MODE" SID="702">
+                    <P Name="Position">[810, 533, 840, 547]</P>
+                    <P Name="ZOrder">319</P>
+                    <P Name="IconDisplay">Port number</P>
+                  </Block>
+                  <Block BlockType="Outport" Name="REQUEST" SID="703">
+                    <P Name="Position">[785, 573, 815, 587]</P>
+                    <P Name="ZOrder">320</P>
+                    <P Name="Port">2</P>
+                    <P Name="IconDisplay">Port number</P>
+                  </Block>
+                  <Block BlockType="Outport" Name="PULL" SID="704">
+                    <P Name="Position">[755, 613, 785, 627]</P>
+                    <P Name="ZOrder">321</P>
+                    <P Name="Port">3</P>
+                    <P Name="IconDisplay">Port number</P>
+                  </Block>
+                  <Line>
+                    <P Name="Name">REQUEST</P>
+                    <P Name="ZOrder">1</P>
+                    <P Name="Labels">[0, 0]</P>
+                    <P Name="Src">69#out:2</P>
+                    <P Name="Dst">703#in:1</P>
+                  </Line>
+                  <Line>
+                    <P Name="Name">MODE</P>
+                    <P Name="ZOrder">2</P>
+                    <P Name="Labels">[0, 0]</P>
+                    <P Name="Src">69#out:1</P>
+                    <P Name="Dst">702#in:1</P>
+                  </Line>
+                  <Line>
+                    <P Name="Name">PULL</P>
+                    <P Name="ZOrder">3</P>
+                    <P Name="Labels">[0, 0]</P>
+                    <P Name="Src">69#out:3</P>
+                    <P Name="Dst">704#in:1</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">4</P>
+                    <P Name="Src">610#out:1</P>
+                    <P Name="Dst">69#in:1</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">5</P>
+                    <P Name="Src">611#out:1</P>
+                    <P Name="Dst">610#in:2</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">6</P>
+                    <P Name="Src">584#out:1</P>
+                    <P Name="Points">[45, 0; 0, -100]</P>
+                    <P Name="Dst">610#in:3</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">7</P>
+                    <P Name="Src">583#out:2</P>
+                    <P Name="Points">[225, 0]</P>
+                    <P Name="Dst">611#ifaction</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">8</P>
+                    <P Name="Src">650#out:1</P>
+                    <P Name="Points">[45, 0; 0, 85]</P>
+                    <P Name="Dst">610#in:1</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">9</P>
+                    <P Name="Src">583#out:3</P>
+                    <P Name="Points">[225, 0]</P>
+                    <P Name="Dst">584#ifaction</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">10</P>
+                    <P Name="Src">689#out:1</P>
+                    <P Name="Points">[45, 0; 0, -185]</P>
+                    <P Name="Dst">610#in:4</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">11</P>
+                    <P Name="Src">583#out:1</P>
+                    <P Name="Points">[225, 0]</P>
+                    <P Name="Dst">650#ifaction</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">12</P>
+                    <P Name="Src">701#out:1</P>
+                    <P Name="Dst">583#in:1</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">13</P>
+                    <P Name="Src">583#out:4</P>
+                    <P Name="Points">[225, 0]</P>
+                    <P Name="Dst">689#ifaction</P>
+                  </Line>
+                </System>
+              </Block>
+              <Block BlockType="Scope" Name="Scope" SID="881">
+                <P Name="Ports">[1]</P>
+                <P Name="Position">[755, 354, 785, 386]</P>
+                <P Name="ZOrder">319</P>
+                <P Name="ScopeSpecificationString">Simulink.scopes.TimeScopeBlockCfg(&apos;CurrentConfiguration&apos;, extmgr.ConfigurationSet(extmgr.Configuration(&apos;Core&apos;,&apos;General UI&apos;,true),extmgr.Configuration(&apos;Core&apos;,&apos;Source UI&apos;,true),extmgr.Configuration(&apos;Sources&apos;,&apos;WiredSimulink&apos;,true,&apos;DataLoggingVariableName&apos;,&apos;ScopeData1&apos;),extmgr.Configuration(&apos;Visuals&apos;,&apos;Time Domain&apos;,true,&apos;SerializedDisplays&apos;,{struct(&apos;MinYLimReal&apos;,&apos;-1.00000&apos;,&apos;MaxYLimReal&apos;,&apos;1.00000&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;1.00000&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[1 1 0.0666666666666667;0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;0.392156862745098 0.831372549019608 0.0745098039215686;0.717647058823529 0.274509803921569 1;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863],&apos;Title&apos;,&apos;%&lt;SignalLabel&gt;&apos;,&apos;LinePropertiesCache&apos;,{{}},&apos;UserDefinedChannelNames&apos;,{{}},&apos;NumLines&apos;,1,&apos;LineNames&apos;,{{&apos;Actions&apos;}},&apos;ShowContent&apos;,true,&apos;Placement&apos;,1)},&apos;DisplayPropertyDefaults&apos;,struct(&apos;MinYLimReal&apos;,&apos;-1.00000&apos;,&apos;MaxYLimReal&apos;,&apos;1.00000&apos;,&apos;YLabelReal&apos;,&apos;&apos;,&apos;MinYLimMag&apos;,&apos;0.00000&apos;,&apos;MaxYLimMag&apos;,&apos;1.00000&apos;,&apos;LegendVisibility&apos;,&apos;off&apos;,&apos;XGrid&apos;,true,&apos;YGrid&apos;,true,&apos;PlotMagPhase&apos;,false,&apos;AxesColor&apos;,[0 0 0],&apos;AxesTickColor&apos;,[0.686274509803922 0.686274509803922 0.686274509803922],&apos;ColorOrder&apos;,[0.0745098039215686 0.623529411764706 1;1 0.411764705882353 0.16078431372549;1 1 0.0666666666666667;0.717647058823529 0.274509803921569 1;0.392156862745098 0.831372549019608 0.0745098039215686;0.0588235294117647 1 1;1 0.0745098039215686 0.650980392156863])),extmgr.Configuration(&apos;Tools&apos;,&apos;Plot Navigation&apos;,true),extmgr.Configuration(&apos;Tools&apos;,&apos;Measurements&apos;,true,&apos;Version&apos;,&apos;2016a&apos;)),&apos;Version&apos;,&apos;2016a&apos;,&apos;Position&apos;,[439 241 560 420])</P>
+              </Block>
+              <Block BlockType="Outport" Name="MODE" SID="109">
+                <P Name="Position">[1040, 138, 1070, 152]</P>
+                <P Name="ZOrder">97</P>
+                <P Name="IconDisplay">Port number</P>
+              </Block>
+              <Block BlockType="Outport" Name="REQUEST" SID="110">
+                <P Name="Position">[1075, 173, 1105, 187]</P>
+                <P Name="ZOrder">98</P>
+                <P Name="Port">2</P>
+                <P Name="IconDisplay">Port number</P>
+              </Block>
+              <Block BlockType="Outport" Name="PULL" SID="111">
+                <P Name="Position">[1115, 208, 1145, 222]</P>
+                <P Name="ZOrder">99</P>
+                <P Name="Port">3</P>
+                <P Name="IconDisplay">Port number</P>
+              </Block>
+              <Block BlockType="Outport" Name="STATE" SID="143">
+                <P Name="Position">[880, 83, 910, 97]</P>
+                <P Name="ZOrder">130</P>
+                <P Name="Port">4</P>
+                <P Name="IconDisplay">Port number</P>
+              </Block>
+              <Line>
+                <P Name="ZOrder">1</P>
+                <P Name="Src">97#out:1</P>
+                <P Name="Dst">10#in:1</P>
+              </Line>
+              <Line>
+                <P Name="ZOrder">2</P>
+                <P Name="Src">99#out:1</P>
+                <P Name="Dst">13#in:1</P>
+              </Line>
+              <Line>
+                <P Name="ZOrder">3</P>
+                <P Name="Src">98#out:1</P>
+                <P Name="Dst">12#in:1</P>
+              </Line>
+              <Line>
+                <P Name="ZOrder">4</P>
+                <P Name="Src">157#out:1</P>
+                <P Name="Dst">158#in:1</P>
+              </Line>
+              <Line>
+                <P Name="ZOrder">5</P>
+                <P Name="Src">261#out:1</P>
+                <P Name="Dst">262#in:1</P>
+              </Line>
+              <Line>
+                <P Name="ZOrder">6</P>
+                <P Name="Src">548#out:1</P>
+                <P Name="Points">[13, 0]</P>
+                <Branch>
+                  <P Name="ZOrder">23</P>
+                  <P Name="Points">[0, 230; -127, 0; 0, -40]</P>
+                  <P Name="Dst">881#in:1</P>
+                </Branch>
+                <Branch>
+                  <P Name="ZOrder">22</P>
+                  <P Name="Points">[7, 0]</P>
+                  <Branch>
+                    <P Name="ZOrder">8</P>
+                    <P Name="Dst">699#in:1</P>
+                  </Branch>
+                  <Branch>
+                    <P Name="ZOrder">7</P>
+                    <P Name="Points">[0, -90]</P>
+                    <P Name="Dst">143#in:1</P>
+                  </Branch>
+                </Branch>
+              </Line>
+              <Line>
+                <P Name="ZOrder">9</P>
+                <P Name="Src">566#out:1</P>
+                <P Name="Dst">548#in:2</P>
+              </Line>
+              <Line>
+                <P Name="ZOrder">10</P>
+                <P Name="Src">562#out:1</P>
+                <P Name="Dst">548#in:5</P>
+              </Line>
+              <Line>
+                <P Name="ZOrder">11</P>
+                <P Name="Src">564#out:1</P>
+                <P Name="Dst">548#in:3</P>
+              </Line>
+              <Line>
+                <P Name="ZOrder">12</P>
+                <P Name="Src">563#out:1</P>
+                <P Name="Dst">548#in:4</P>
+              </Line>
+              <Line>
+                <P Name="ZOrder">13</P>
+                <P Name="Src">565#out:1</P>
+                <P Name="Dst">548#in:1</P>
+              </Line>
+              <Line>
+                <P Name="ZOrder">14</P>
+                <P Name="Labels">[1, 1]</P>
+                <P Name="Src">699#out:1</P>
+                <P Name="Dst">109#in:1</P>
+              </Line>
+              <Line>
+                <P Name="ZOrder">15</P>
+                <P Name="Labels">[1, 1]</P>
+                <P Name="Src">699#out:2</P>
+                <P Name="Dst">110#in:1</P>
+              </Line>
+              <Line>
+                <P Name="ZOrder">16</P>
+                <P Name="Labels">[1, 0]</P>
+                <P Name="Src">699#out:3</P>
+                <P Name="Dst">111#in:1</P>
+              </Line>
+              <Annotation SID="5">
+                <P Name="Name">AUTOPILOT</P>
+                <P Name="Position">[450, 12, 508, 24]</P>
+                <P Name="InternalMargins">[0, 0, 0, 0]</P>
+                <P Name="FixedHeight">off</P>
+                <P Name="FixedWidth">off</P>
+                <P Name="ZOrder">-1</P>
+              </Annotation>
+            </System>
+          </Block>
+          <Block BlockType="SubSystem" Name="Sen" SID="160">
+            <P Name="Ports">[4, 2]</P>
+            <P Name="Position">[495, 26, 635, 359]</P>
+            <P Name="ZOrder">99</P>
+            <P Name="RequestExecContextInheritance">off</P>
+            <P Name="Variant">off</P>
+            <System>
+              <P Name="Location">[-1671, 451, -231, 1328]</P>
+              <P Name="Open">off</P>
+              <P Name="TiledPaperMargins">[0.500000, 0.500000, 0.500000, 0.500000]</P>
+              <P Name="ZoomFactor">111</P>
+              <Block BlockType="Inport" Name="mode" SID="162">
+                <P Name="Position">[20, 273, 50, 287]</P>
+                <P Name="ZOrder">86</P>
+                <P Name="IconDisplay">Port number</P>
+              </Block>
+              <Block BlockType="Inport" Name="request" SID="161">
+                <P Name="Position">[20, 228, 50, 242]</P>
+                <P Name="ZOrder">85</P>
+                <P Name="Port">2</P>
+                <P Name="IconDisplay">Port number</P>
+              </Block>
+              <Block BlockType="Inport" Name="limits" SID="164">
+                <P Name="Position">[20, 333, 50, 347]</P>
+                <P Name="ZOrder">88</P>
+                <P Name="Port">3</P>
+                <P Name="IconDisplay">Port number</P>
+              </Block>
+              <Block BlockType="Inport" Name="senstate" SID="165">
+                <P Name="Position">[20, 393, 50, 407]</P>
+                <P Name="ZOrder">133</P>
+                <P Name="Port">4</P>
+                <P Name="IconDisplay">Port number</P>
+              </Block>
+              <Block BlockType="SubSystem" Name="Actions" SID="709">
+                <P Name="Ports">[4, 1]</P>
+                <P Name="Position">[445, 293, 540, 512]</P>
+                <P Name="ZOrder">293</P>
+                <P Name="RequestExecContextInheritance">off</P>
+                <P Name="Variant">off</P>
+                <System>
+                  <P Name="Location">[-1671, 451, -231, 1328]</P>
+                  <P Name="Open">off</P>
+                  <P Name="TiledPaperMargins">[0.500000, 0.500000, 0.500000, 0.500000]</P>
+                  <P Name="ZoomFactor">96</P>
+                  <Block BlockType="Inport" Name="mode" SID="831">
+                    <P Name="Position">[20, 313, 50, 327]</P>
+                    <P Name="ZOrder">304</P>
+                    <P Name="IconDisplay">Port number</P>
+                  </Block>
+                  <Block BlockType="Inport" Name="request" SID="832">
+                    <P Name="Position">[20, 268, 50, 282]</P>
+                    <P Name="ZOrder">303</P>
+                    <P Name="Port">2</P>
+                    <P Name="IconDisplay">Port number</P>
+                  </Block>
+                  <Block BlockType="Inport" Name="limits" SID="833">
+                    <P Name="Position">[20, 373, 50, 387]</P>
+                    <P Name="ZOrder">305</P>
+                    <P Name="Port">3</P>
+                    <P Name="IconDisplay">Port number</P>
+                  </Block>
+                  <Block BlockType="Inport" Name="senstate" SID="834">
+                    <P Name="Position">[20, 433, 50, 447]</P>
+                    <P Name="ZOrder">307</P>
+                    <P Name="Port">4</P>
+                    <P Name="IconDisplay">Port number</P>
+                  </Block>
+                  <Block BlockType="SubSystem" Name="Fault" SID="737">
+                    <P Name="Ports">[3, 1, 0, 0, 0, 0, 0, 1]</P>
+                    <P Name="Position">[725, 659, 815, 851]</P>
+                    <P Name="ZOrder">277</P>
+                    <P Name="BackgroundColor">green</P>
+                    <P Name="RequestExecContextInheritance">off</P>
+                    <P Name="Variant">off</P>
+                    <System>
+                      <P Name="Location">[-8, -8, 1688, 1018]</P>
+                      <P Name="Open">off</P>
+                      <P Name="TiledPaperMargins">[0.500000, 0.500000, 0.500000, 0.500000]</P>
+                      <P Name="ZoomFactor">184</P>
+                      <Block BlockType="Inport" Name="state" SID="738">
+                        <P Name="Position">[20, 18, 50, 32]</P>
+                        <P Name="ZOrder">280</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Block BlockType="Inport" Name="request" SID="739">
+                        <P Name="Position">[20, 58, 50, 72]</P>
+                        <P Name="ZOrder">281</P>
+                        <P Name="Port">2</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Block BlockType="Inport" Name="limits" SID="740">
+                        <P Name="Position">[20, 103, 50, 117]</P>
+                        <P Name="ZOrder">278</P>
+                        <P Name="Port">3</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Block BlockType="ActionPort" Name="Action Port" SID="743">
+                        <P Name="Position">[375, 15, 434, 43]</P>
+                        <P Name="ZOrder">223</P>
+                        <P Name="ActionType">elseif</P>
+                      </Block>
+                      <Block BlockType="Constant" Name="Constant7" SID="745">
+                        <P Name="Position">[475, 120, 505, 150]</P>
+                        <P Name="ZOrder">267</P>
+                        <P Name="Value">1.0</P>
+                      </Block>
+                      <Block BlockType="From" Name="From1" SID="746">
+                        <P Name="Position">[190, 261, 255, 279]</P>
+                        <P Name="ZOrder">283</P>
+                        <P Name="GotoTag">limits</P>
+                      </Block>
+                      <Block BlockType="From" Name="From2" SID="747">
+                        <P Name="Position">[460, 206, 525, 224]</P>
+                        <P Name="ZOrder">266</P>
+                        <P Name="GotoTag">state</P>
+                      </Block>
+                      <Block BlockType="From" Name="From21" SID="748">
+                        <P Name="Position">[150, 146, 215, 164]</P>
+                        <P Name="ZOrder">235</P>
+                        <P Name="GotoTag">request</P>
+                      </Block>
+                      <Block BlockType="Goto" Name="Goto2" SID="753">
+                        <P Name="Position">[95, 100, 160, 120]</P>
+                        <P Name="ZOrder">275</P>
+                        <P Name="GotoTag">limits</P>
+                      </Block>
+                      <Block BlockType="Goto" Name="Goto4" SID="754">
+                        <P Name="Position">[95, 15, 160, 35]</P>
+                        <P Name="ZOrder">279</P>
+                        <P Name="GotoTag">state</P>
+                      </Block>
+                      <Block BlockType="Goto" Name="Goto5" SID="755">
+                        <P Name="Position">[95, 55, 160, 75]</P>
+                        <P Name="ZOrder">282</P>
+                        <P Name="GotoTag">request</P>
+                      </Block>
+                      <Block BlockType="Logic" Name="Logical Operator12" SID="757">
+                        <P Name="Ports">[2, 1]</P>
+                        <P Name="Position">[395, 133, 425, 207]</P>
+                        <P Name="ZOrder">263</P>
+                        <P Name="Operator">OR</P>
+                        <P Name="IconShape">distinctive</P>
+                        <P Name="AllPortsSameDT">off</P>
+                        <P Name="OutDataTypeStr">boolean</P>
+                      </Block>
+                      <Block BlockType="Logic" Name="Logical Operator2" SID="845">
+                        <P Name="Ports">[1, 1]</P>
+                        <P Name="Position">[250, 118, 280, 192]</P>
+                        <P Name="ZOrder">287</P>
+                        <P Name="Operator">NOT</P>
+                        <P Name="IconShape">distinctive</P>
+                        <P Name="AllPortsSameDT">off</P>
+                        <P Name="OutDataTypeStr">boolean</P>
+                      </Block>
+                      <Block BlockType="Logic" Name="Logical Operator3" SID="846">
+                        <P Name="Ports">[1, 1]</P>
+                        <P Name="Position">[295, 233, 325, 307]</P>
+                        <P Name="ZOrder">288</P>
+                        <P Name="Operator">NOT</P>
+                        <P Name="IconShape">distinctive</P>
+                        <P Name="AllPortsSameDT">off</P>
+                        <P Name="OutDataTypeStr">boolean</P>
+                      </Block>
+                      <Block BlockType="SignalConversion" Name="Signal Conversion" SID="758">
+                        <P Name="Position">[680, 149, 720, 191]</P>
+                        <P Name="ZOrder">250</P>
+                        <P Name="OverrideOpt">off</P>
+                      </Block>
+                      <Block BlockType="Switch" Name="Switch1" SID="759">
+                        <P Name="Position">[565, 150, 615, 190]</P>
+                        <P Name="ZOrder">265</P>
+                        <P Name="Criteria">u2 ~= 0</P>
+                        <P Name="InputSameDT">off</P>
+                        <P Name="SaturateOnIntegerOverflow">off</P>
+                      </Block>
+                      <Block BlockType="Outport" Name="NextState" SID="761">
+                        <P Name="Position">[750, 163, 780, 177]</P>
+                        <P Name="ZOrder">222</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Line>
+                        <P Name="ZOrder">1</P>
+                        <P Name="Src">748#out:1</P>
+                        <P Name="Dst">845#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">2</P>
+                        <P Name="Src">757#out:1</P>
+                        <P Name="Dst">759#in:2</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">3</P>
+                        <P Name="Src">747#out:1</P>
+                        <P Name="Points">[15, 0; 0, -30]</P>
+                        <P Name="Dst">759#in:3</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">4</P>
+                        <P Name="Src">745#out:1</P>
+                        <P Name="Points">[27, 0; 0, 20]</P>
+                        <P Name="Dst">759#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">5</P>
+                        <P Name="Src">759#out:1</P>
+                        <P Name="Dst">758#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">6</P>
+                        <P Name="Src">758#out:1</P>
+                        <P Name="Dst">761#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">7</P>
+                        <P Name="Src">740#out:1</P>
+                        <P Name="Dst">753#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">8</P>
+                        <P Name="Src">738#out:1</P>
+                        <P Name="Dst">754#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">9</P>
+                        <P Name="Src">739#out:1</P>
+                        <P Name="Dst">755#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">10</P>
+                        <P Name="Src">845#out:1</P>
+                        <P Name="Dst">757#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">11</P>
+                        <P Name="Src">746#out:1</P>
+                        <P Name="Dst">846#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">12</P>
+                        <P Name="Src">846#out:1</P>
+                        <P Name="Points">[31, 0; 0, -90]</P>
+                        <P Name="Dst">757#in:2</P>
+                      </Line>
+                      <Annotation SID="762">
+                        <P Name="Name">// Fault</P>
+                        <P Name="Position">[387, 62, 425, 76]</P>
+                        <P Name="InternalMargins">[0, 0, 0, 0]</P>
+                        <P Name="FixedHeight">off</P>
+                        <P Name="FixedWidth">off</P>
+                        <P Name="ForegroundColor">green</P>
+                        <P Name="ZOrder">-1</P>
+                        <P Name="FontSize">12</P>
+                      </Annotation>
+                    </System>
+                  </Block>
+                  <Block BlockType="From" Name="From25" SID="715">
+                    <P Name="Position">[295, 370, 360, 390]</P>
+                    <P Name="ZOrder">263</P>
+                    <P Name="GotoTag">senstate</P>
+                  </Block>
+                  <Block BlockType="From" Name="From26" SID="716">
+                    <P Name="Position">[630, 190, 695, 210]</P>
+                    <P Name="ZOrder">264</P>
+                    <P Name="GotoTag">senstate</P>
+                  </Block>
+                  <Block BlockType="From" Name="From28" SID="718">
+                    <P Name="Position">[630, 255, 695, 275]</P>
+                    <P Name="ZOrder">266</P>
+                    <P Name="GotoTag">request</P>
+                  </Block>
+                  <Block BlockType="From" Name="From29" SID="719">
+                    <P Name="Position">[630, 320, 695, 340]</P>
+                    <P Name="ZOrder">271</P>
+                    <P Name="GotoTag">limits</P>
+                  </Block>
+                  <Block BlockType="From" Name="From30" SID="720">
+                    <P Name="Position">[630, 425, 695, 445]</P>
+                    <P Name="ZOrder">274</P>
+                    <P Name="GotoTag">senstate</P>
+                  </Block>
+                  <Block BlockType="From" Name="From31" SID="721">
+                    <P Name="Position">[630, 490, 695, 510]</P>
+                    <P Name="ZOrder">275</P>
+                    <P Name="GotoTag">request</P>
+                  </Block>
+                  <Block BlockType="From" Name="From32" SID="722">
+                    <P Name="Position">[630, 555, 695, 575]</P>
+                    <P Name="ZOrder">276</P>
+                    <P Name="GotoTag">mode</P>
+                  </Block>
+                  <Block BlockType="From" Name="From33" SID="723">
+                    <P Name="Position">[630, 680, 695, 700]</P>
+                    <P Name="ZOrder">278</P>
+                    <P Name="GotoTag">senstate</P>
+                  </Block>
+                  <Block BlockType="From" Name="From34" SID="724">
+                    <P Name="Position">[630, 745, 695, 765]</P>
+                    <P Name="ZOrder">279</P>
+                    <P Name="GotoTag">request</P>
+                  </Block>
+                  <Block BlockType="From" Name="From35" SID="725">
+                    <P Name="Position">[630, 810, 695, 830]</P>
+                    <P Name="ZOrder">280</P>
+                    <P Name="GotoTag">limits</P>
+                  </Block>
+                  <Block BlockType="Goto" Name="Goto" SID="835">
+                    <P Name="Position">[95, 265, 160, 285]</P>
+                    <P Name="ZOrder">300</P>
+                    <P Name="GotoTag">request</P>
+                  </Block>
+                  <Block BlockType="Goto" Name="Goto1" SID="836">
+                    <P Name="Position">[95, 310, 160, 330]</P>
+                    <P Name="ZOrder">301</P>
+                    <P Name="GotoTag">mode</P>
+                  </Block>
+                  <Block BlockType="Goto" Name="Goto3" SID="837">
+                    <P Name="Position">[95, 370, 160, 390]</P>
+                    <P Name="ZOrder">302</P>
+                    <P Name="GotoTag">limits</P>
+                  </Block>
+                  <Block BlockType="Goto" Name="Goto4" SID="838">
+                    <P Name="Position">[95, 430, 160, 450]</P>
+                    <P Name="ZOrder">306</P>
+                    <P Name="GotoTag">senstate</P>
+                  </Block>
+                  <Block BlockType="If" Name="If" SID="736">
+                    <P Name="Ports">[1, 3]</P>
+                    <P Name="Position">[425, 22, 545, 738]</P>
+                    <P Name="ZOrder">260</P>
+                    <P Name="BackgroundColor">green</P>
+                    <P Name="IfExpression">u1==0.0</P>
+                    <P Name="ElseIfExpressions">u1==1.0, u1==2.0</P>
+                    <P Name="ShowElse">off</P>
+                  </Block>
+                  <Block BlockType="Merge" Name="Merge" SID="763">
+                    <P Name="Ports">[3, 1]</P>
+                    <P Name="Position">[915, 267, 965, 733]</P>
+                    <P Name="ZOrder">262</P>
+                    <P Name="BackgroundColor">green</P>
+                    <P Name="Inputs">3</P>
+                  </Block>
+                  <Block BlockType="SubSystem" Name="Nominal" SID="803">
+                    <P Name="Ports">[3, 1, 0, 0, 0, 0, 0, 1]</P>
+                    <P Name="Position">[725, 169, 815, 361]</P>
+                    <P Name="ZOrder">261</P>
+                    <P Name="BackgroundColor">green</P>
+                    <P Name="RequestExecContextInheritance">off</P>
+                    <P Name="Variant">off</P>
+                    <System>
+                      <P Name="Location">[-8, -8, 1688, 1018]</P>
+                      <P Name="Open">off</P>
+                      <P Name="TiledPaperMargins">[0.500000, 0.500000, 0.500000, 0.500000]</P>
+                      <P Name="ZoomFactor">154</P>
+                      <Block BlockType="Inport" Name="state" SID="804">
+                        <P Name="Position">[20, 83, 50, 97]</P>
+                        <P Name="ZOrder">232</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Block BlockType="Inport" Name="request" SID="840">
+                        <P Name="Position">[20, 138, 50, 152]</P>
+                        <P Name="ZOrder">308</P>
+                        <P Name="Port">2</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Block BlockType="Inport" Name="limits" SID="841">
+                        <P Name="Position">[20, 193, 50, 207]</P>
+                        <P Name="ZOrder">309</P>
+                        <P Name="Port">3</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Block BlockType="ActionPort" Name="Action Port" SID="808">
+                        <P Name="Position">[435, 25, 494, 53]</P>
+                        <P Name="ZOrder">223</P>
+                        <P Name="ActionType">then</P>
+                      </Block>
+                      <Block BlockType="Constant" Name="Constant1" SID="809">
+                        <P Name="Position">[670, 80, 700, 110]</P>
+                        <P Name="ZOrder">272</P>
+                        <P Name="Value">2.0</P>
+                      </Block>
+                      <Block BlockType="Constant" Name="Constant7" SID="810">
+                        <P Name="Position">[470, 120, 500, 150]</P>
+                        <P Name="ZOrder">267</P>
+                        <P Name="Value">1.0</P>
+                      </Block>
+                      <Block BlockType="From" Name="From2" SID="812">
+                        <P Name="Position">[455, 206, 520, 224]</P>
+                        <P Name="ZOrder">266</P>
+                        <P Name="GotoTag">state</P>
+                      </Block>
+                      <Block BlockType="From" Name="From21" SID="813">
+                        <P Name="Position">[250, 161, 315, 179]</P>
+                        <P Name="ZOrder">235</P>
+                        <P Name="GotoTag">request</P>
+                      </Block>
+                      <Block BlockType="From" Name="From3" SID="814">
+                        <P Name="Position">[635, 131, 700, 149]</P>
+                        <P Name="ZOrder">271</P>
+                        <P Name="GotoTag">limits</P>
+                      </Block>
+                      <Block BlockType="Goto" Name="Goto" SID="842">
+                        <P Name="Position">[95, 135, 160, 155]</P>
+                        <P Name="ZOrder">306</P>
+                        <P Name="GotoTag">request</P>
+                      </Block>
+                      <Block BlockType="Goto" Name="Goto3" SID="843">
+                        <P Name="Position">[95, 190, 160, 210]</P>
+                        <P Name="ZOrder">307</P>
+                        <P Name="GotoTag">limits</P>
+                      </Block>
+                      <Block BlockType="Goto" Name="Goto9" SID="818">
+                        <P Name="Position">[95, 80, 160, 100]</P>
+                        <P Name="ZOrder">231</P>
+                        <P Name="GotoTag">state</P>
+                      </Block>
+                      <Block BlockType="Logic" Name="Logical Operator12" SID="819">
+                        <P Name="Ports">[1, 1]</P>
+                        <P Name="Position">[380, 133, 410, 207]</P>
+                        <P Name="ZOrder">263</P>
+                        <P Name="Operator">NOT</P>
+                        <P Name="IconShape">distinctive</P>
+                        <P Name="AllPortsSameDT">off</P>
+                        <P Name="OutDataTypeStr">boolean</P>
+                      </Block>
+                      <Block BlockType="SignalConversion" Name="Signal Conversion" SID="820">
+                        <P Name="Position">[825, 119, 865, 161]</P>
+                        <P Name="ZOrder">250</P>
+                        <P Name="OverrideOpt">off</P>
+                      </Block>
+                      <Block BlockType="Switch" Name="Switch1" SID="821">
+                        <P Name="Position">[560, 150, 610, 190]</P>
+                        <P Name="ZOrder">265</P>
+                        <P Name="Criteria">u2 ~= 0</P>
+                        <P Name="InputSameDT">off</P>
+                        <P Name="SaturateOnIntegerOverflow">off</P>
+                      </Block>
+                      <Block BlockType="Switch" Name="Switch2" SID="822">
+                        <P Name="Position">[735, 120, 785, 160]</P>
+                        <P Name="ZOrder">268</P>
+                        <P Name="Criteria">u2 ~= 0</P>
+                        <P Name="InputSameDT">off</P>
+                        <P Name="SaturateOnIntegerOverflow">off</P>
+                      </Block>
+                      <Block BlockType="Outport" Name="NextState" SID="823">
+                        <P Name="Position">[900, 133, 930, 147]</P>
+                        <P Name="ZOrder">222</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Line>
+                        <P Name="ZOrder">1</P>
+                        <P Name="Src">804#out:1</P>
+                        <P Name="Dst">818#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">2</P>
+                        <P Name="Src">813#out:1</P>
+                        <P Name="Dst">819#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">3</P>
+                        <P Name="Src">819#out:1</P>
+                        <P Name="Dst">821#in:2</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">4</P>
+                        <P Name="Src">812#out:1</P>
+                        <P Name="Points">[15, 0; 0, -30]</P>
+                        <P Name="Dst">821#in:3</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">5</P>
+                        <P Name="Src">810#out:1</P>
+                        <P Name="Points">[27, 0; 0, 20]</P>
+                        <P Name="Dst">821#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">6</P>
+                        <P Name="Src">814#out:1</P>
+                        <P Name="Dst">822#in:2</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">7</P>
+                        <P Name="Src">809#out:1</P>
+                        <P Name="Points">[14, 0; 0, 30]</P>
+                        <P Name="Dst">822#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">8</P>
+                        <P Name="Src">821#out:1</P>
+                        <P Name="Points">[91, 0; 0, -15]</P>
+                        <P Name="Dst">822#in:3</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">9</P>
+                        <P Name="Src">822#out:1</P>
+                        <P Name="Dst">820#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">10</P>
+                        <P Name="Src">820#out:1</P>
+                        <P Name="Dst">823#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">11</P>
+                        <P Name="Src">840#out:1</P>
+                        <P Name="Dst">842#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">12</P>
+                        <P Name="Src">841#out:1</P>
+                        <P Name="Dst">843#in:1</P>
+                      </Line>
+                      <Annotation SID="824">
+                        <P Name="Name">// NOMINAL</P>
+                        <P Name="Position">[433, 72, 499, 86]</P>
+                        <P Name="InternalMargins">[0, 0, 0, 0]</P>
+                        <P Name="FixedHeight">off</P>
+                        <P Name="FixedWidth">off</P>
+                        <P Name="ForegroundColor">green</P>
+                        <P Name="ZOrder">-1</P>
+                        <P Name="FontSize">12</P>
+                      </Annotation>
+                    </System>
+                  </Block>
+                  <Block BlockType="SubSystem" Name="Transition" SID="764">
+                    <P Name="Ports">[3, 1, 0, 0, 0, 0, 0, 1]</P>
+                    <P Name="Position">[725, 405, 815, 595]</P>
+                    <P Name="ZOrder">272</P>
+                    <P Name="BackgroundColor">green</P>
+                    <P Name="RequestExecContextInheritance">off</P>
+                    <P Name="Variant">off</P>
+                    <System>
+                      <P Name="Location">[-8, -8, 1688, 1018]</P>
+                      <P Name="Open">off</P>
+                      <P Name="TiledPaperMargins">[0.500000, 0.500000, 0.500000, 0.500000]</P>
+                      <P Name="ZoomFactor">154</P>
+                      <Block BlockType="Inport" Name="state" SID="765">
+                        <P Name="Position">[20, 83, 50, 97]</P>
+                        <P Name="ZOrder">232</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Block BlockType="Inport" Name="request" SID="766">
+                        <P Name="Position">[20, 128, 50, 142]</P>
+                        <P Name="ZOrder">259</P>
+                        <P Name="Port">2</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Block BlockType="Inport" Name="mode" SID="767">
+                        <P Name="Position">[20, 173, 50, 187]</P>
+                        <P Name="ZOrder">270</P>
+                        <P Name="Port">3</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Block BlockType="ActionPort" Name="Action Port" SID="768">
+                        <P Name="Position">[435, 25, 494, 53]</P>
+                        <P Name="ZOrder">223</P>
+                        <P Name="ActionType">elseif</P>
+                      </Block>
+                      <Block BlockType="Constant" Name="Constant7" SID="770">
+                        <P Name="Position">[470, 120, 500, 150]</P>
+                        <P Name="ZOrder">267</P>
+                        <P Name="Value">0.0</P>
+                      </Block>
+                      <Block BlockType="From" Name="From1" SID="844">
+                        <P Name="Position">[295, 171, 360, 189]</P>
+                        <P Name="ZOrder">273</P>
+                        <P Name="GotoTag">mode</P>
+                      </Block>
+                      <Block BlockType="From" Name="From2" SID="771">
+                        <P Name="Position">[455, 206, 520, 224]</P>
+                        <P Name="ZOrder">266</P>
+                        <P Name="GotoTag">state</P>
+                      </Block>
+                      <Block BlockType="From" Name="From21" SID="772">
+                        <P Name="Position">[235, 146, 300, 164]</P>
+                        <P Name="ZOrder">235</P>
+                        <P Name="GotoTag">request</P>
+                      </Block>
+                      <Block BlockType="Goto" Name="Goto" SID="774">
+                        <P Name="Position">[95, 170, 160, 190]</P>
+                        <P Name="ZOrder">269</P>
+                        <P Name="GotoTag">mode</P>
+                      </Block>
+                      <Block BlockType="Goto" Name="Goto5" SID="775">
+                        <P Name="Position">[95, 125, 160, 145]</P>
+                        <P Name="ZOrder">260</P>
+                        <P Name="GotoTag">request</P>
+                      </Block>
+                      <Block BlockType="Goto" Name="Goto9" SID="776">
+                        <P Name="Position">[95, 80, 160, 100]</P>
+                        <P Name="ZOrder">231</P>
+                        <P Name="GotoTag">state</P>
+                      </Block>
+                      <Block BlockType="Logic" Name="Logical Operator12" SID="777">
+                        <P Name="Ports">[2, 1]</P>
+                        <P Name="Position">[385, 133, 415, 207]</P>
+                        <P Name="ZOrder">263</P>
+                        <P Name="IconShape">distinctive</P>
+                        <P Name="AllPortsSameDT">off</P>
+                        <P Name="OutDataTypeStr">boolean</P>
+                      </Block>
+                      <Block BlockType="SignalConversion" Name="Signal Conversion" SID="778">
+                        <P Name="Position">[680, 149, 720, 191]</P>
+                        <P Name="ZOrder">250</P>
+                        <P Name="OverrideOpt">off</P>
+                      </Block>
+                      <Block BlockType="Switch" Name="Switch1" SID="779">
+                        <P Name="Position">[560, 150, 610, 190]</P>
+                        <P Name="ZOrder">265</P>
+                        <P Name="Criteria">u2 ~= 0</P>
+                        <P Name="InputSameDT">off</P>
+                        <P Name="SaturateOnIntegerOverflow">off</P>
+                      </Block>
+                      <Block BlockType="Outport" Name="NextState" SID="781">
+                        <P Name="Position">[785, 163, 815, 177]</P>
+                        <P Name="ZOrder">222</P>
+                        <P Name="IconDisplay">Port number</P>
+                      </Block>
+                      <Line>
+                        <P Name="ZOrder">1</P>
+                        <P Name="Src">778#out:1</P>
+                        <P Name="Dst">781#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">2</P>
+                        <P Name="Src">779#out:1</P>
+                        <P Name="Dst">778#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">3</P>
+                        <P Name="Src">767#out:1</P>
+                        <P Name="Dst">774#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">4</P>
+                        <P Name="Src">770#out:1</P>
+                        <P Name="Points">[27, 0; 0, 20]</P>
+                        <P Name="Dst">779#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">5</P>
+                        <P Name="Src">771#out:1</P>
+                        <P Name="Points">[15, 0; 0, -30]</P>
+                        <P Name="Dst">779#in:3</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">6</P>
+                        <P Name="Src">777#out:1</P>
+                        <P Name="Dst">779#in:2</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">7</P>
+                        <P Name="Src">772#out:1</P>
+                        <P Name="Dst">777#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">8</P>
+                        <P Name="Src">766#out:1</P>
+                        <P Name="Dst">775#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">9</P>
+                        <P Name="Src">765#out:1</P>
+                        <P Name="Dst">776#in:1</P>
+                      </Line>
+                      <Line>
+                        <P Name="ZOrder">10</P>
+                        <P Name="Src">844#out:1</P>
+                        <P Name="Dst">777#in:2</P>
+                      </Line>
+                      <Annotation SID="782">
+                        <P Name="Name">// Transition</P>
+                        <P Name="Position">[435, 72, 498, 86]</P>
+                        <P Name="InternalMargins">[0, 0, 0, 0]</P>
+                        <P Name="FixedHeight">off</P>
+                        <P Name="FixedWidth">off</P>
+                        <P Name="ForegroundColor">green</P>
+                        <P Name="ZOrder">-1</P>
+                        <P Name="FontSize">12</P>
+                      </Annotation>
+                    </System>
+                  </Block>
+                  <Block BlockType="Outport" Name="SENSTATE" SID="825">
+                    <P Name="Position">[1040, 493, 1070, 507]</P>
+                    <P Name="ZOrder">287</P>
+                    <P Name="IconDisplay">Port number</P>
+                  </Block>
+                  <Line>
+                    <P Name="ZOrder">1</P>
+                    <P Name="Src">715#out:1</P>
+                    <P Name="Dst">736#in:1</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">2</P>
+                    <P Name="Src">716#out:1</P>
+                    <P Name="Dst">803#in:1</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">3</P>
+                    <P Name="Src">737#out:1</P>
+                    <P Name="Points">[45, 0; 0, -100]</P>
+                    <P Name="Dst">763#in:3</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">4</P>
+                    <P Name="Src">763#out:1</P>
+                    <P Name="Dst">825#in:1</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">5</P>
+                    <P Name="Src">803#out:1</P>
+                    <P Name="Points">[45, 0; 0, 80]</P>
+                    <P Name="Dst">763#in:1</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">6</P>
+                    <P Name="Src">764#out:1</P>
+                    <P Name="Dst">763#in:2</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">7</P>
+                    <P Name="Src">736#out:2</P>
+                    <P Name="Points">[220, 0]</P>
+                    <P Name="Dst">764#ifaction</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">8</P>
+                    <P Name="Src">720#out:1</P>
+                    <P Name="Dst">764#in:1</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">9</P>
+                    <P Name="Src">736#out:3</P>
+                    <P Name="Points">[220, 0]</P>
+                    <P Name="Dst">737#ifaction</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">10</P>
+                    <P Name="Src">721#out:1</P>
+                    <P Name="Dst">764#in:2</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">11</P>
+                    <P Name="Src">722#out:1</P>
+                    <P Name="Dst">764#in:3</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">12</P>
+                    <P Name="Src">736#out:1</P>
+                    <P Name="Points">[220, 0]</P>
+                    <P Name="Dst">803#ifaction</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">13</P>
+                    <P Name="Src">718#out:1</P>
+                    <P Name="Dst">803#in:2</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">14</P>
+                    <P Name="Src">719#out:1</P>
+                    <P Name="Dst">803#in:3</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">15</P>
+                    <P Name="Src">723#out:1</P>
+                    <P Name="Dst">737#in:1</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">16</P>
+                    <P Name="Src">725#out:1</P>
+                    <P Name="Dst">737#in:3</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">17</P>
+                    <P Name="Src">724#out:1</P>
+                    <P Name="Dst">737#in:2</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">18</P>
+                    <P Name="Src">832#out:1</P>
+                    <P Name="Dst">835#in:1</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">19</P>
+                    <P Name="Src">831#out:1</P>
+                    <P Name="Dst">836#in:1</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">20</P>
+                    <P Name="Src">833#out:1</P>
+                    <P Name="Dst">837#in:1</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">21</P>
+                    <P Name="Src">834#out:1</P>
+                    <P Name="Dst">838#in:1</P>
+                  </Line>
+                </System>
+              </Block>
+              <Block BlockType="From" Name="From1" SID="839">
+                <P Name="Position">[330, 420, 395, 440]</P>
+                <P Name="ZOrder">299</P>
+                <P Name="GotoTag">limits</P>
+              </Block>
+              <Block BlockType="From" Name="From33" SID="826">
+                <P Name="Position">[330, 475, 395, 495]</P>
+                <P Name="ZOrder">294</P>
+                <P Name="GotoTag">senstate</P>
+              </Block>
+              <Block BlockType="From" Name="From36" SID="829">
+                <P Name="Position">[330, 310, 395, 330]</P>
+                <P Name="ZOrder">297</P>
+                <P Name="GotoTag">mode</P>
+              </Block>
+              <Block BlockType="From" Name="From37" SID="830">
+                <P Name="Position">[330, 365, 395, 385]</P>
+                <P Name="ZOrder">298</P>
+                <P Name="GotoTag">request</P>
+              </Block>
+              <Block BlockType="Goto" Name="Goto" SID="210">
+                <P Name="Position">[95, 225, 160, 245]</P>
+                <P Name="ZOrder">9</P>
+                <P Name="GotoTag">request</P>
+              </Block>
+              <Block BlockType="Goto" Name="Goto1" SID="211">
+                <P Name="Position">[95, 270, 160, 290]</P>
+                <P Name="ZOrder">11</P>
+                <P Name="GotoTag">mode</P>
+              </Block>
+              <Block BlockType="Goto" Name="Goto3" SID="213">
+                <P Name="Position">[95, 330, 160, 350]</P>
+                <P Name="ZOrder">13</P>
+                <P Name="GotoTag">limits</P>
+              </Block>
+              <Block BlockType="Goto" Name="Goto4" SID="214">
+                <P Name="Position">[95, 390, 160, 410]</P>
+                <P Name="ZOrder">132</P>
+                <P Name="GotoTag">senstate</P>
+              </Block>
+              <Block BlockType="SubSystem" Name="Output" SID="706">
+                <P Name="Ports">[1, 1]</P>
+                <P Name="Position">[620, 375, 710, 435]</P>
+                <P Name="ZOrder">187</P>
+                <P Name="RequestExecContextInheritance">off</P>
+                <P Name="Variant">off</P>
+                <System>
+                  <P Name="Location">[-8, -8, 1688, 1018]</P>
+                  <P Name="Open">off</P>
+                  <P Name="TiledPaperMargins">[0.500000, 0.500000, 0.500000, 0.500000]</P>
+                  <P Name="ZoomFactor">325</P>
+                  <Block BlockType="Inport" Name="Newstate" SID="707">
+                    <P Name="Position">[25, 20, 55, 35]</P>
+                    <P Name="ZOrder">186</P>
+                    <P Name="BlockRotation">270</P>
+                    <P Name="BlockMirror">on</P>
+                    <P Name="IconDisplay">Port number</P>
+                  </Block>
+                  <Block BlockType="Constant" Name="Constant12" SID="339">
+                    <P Name="Position">[160, 215, 190, 245]</P>
+                    <P Name="ZOrder">185</P>
+                    <P Name="OutDataTypeStr">boolean</P>
+                  </Block>
+                  <Block BlockType="Constant" Name="Constant6" SID="333">
+                    <P Name="Position">[80, 165, 110, 195]</P>
+                    <P Name="ZOrder">179</P>
+                    <P Name="Value">2</P>
+                  </Block>
+                  <Block BlockType="Constant" Name="Constant9" SID="334">
+                    <P Name="Position">[200, 95, 230, 125]</P>
+                    <P Name="ZOrder">180</P>
+                    <P Name="Value">0</P>
+                    <P Name="OutDataTypeStr">boolean</P>
+                  </Block>
+                  <Block BlockType="RelationalOperator" Name="Relational Operator5" SID="332">
+                    <P Name="Ports">[2, 1]</P>
+                    <P Name="Position">[150, 147, 180, 178]</P>
+                    <P Name="ZOrder">178</P>
+                    <P Name="Operator">==</P>
+                    <P Name="InputSameDT">off</P>
+                    <P Name="OutDataTypeStr">boolean</P>
+                  </Block>
+                  <Block BlockType="Switch" Name="Switch2" SID="331">
+                    <P Name="Position">[305, 145, 355, 185]</P>
+                    <P Name="ZOrder">177</P>
+                    <P Name="Criteria">u2 ~= 0</P>
+                    <P Name="InputSameDT">off</P>
+                    <P Name="SaturateOnIntegerOverflow">off</P>
+                  </Block>
+                  <Block BlockType="Outport" Name="Good" SID="708">
+                    <P Name="Position">[430, 158, 460, 172]</P>
+                    <P Name="ZOrder">187</P>
+                    <P Name="IconDisplay">Port number</P>
+                  </Block>
+                  <Line>
+                    <P Name="ZOrder">1</P>
+                    <P Name="Src">333#out:1</P>
+                    <P Name="Points">[10, 0; 0, -10]</P>
+                    <P Name="Dst">332#in:2</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">2</P>
+                    <P Name="Src">332#out:1</P>
+                    <P Name="Dst">331#in:2</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">3</P>
+                    <P Name="Src">334#out:1</P>
+                    <P Name="Points">[17, 0; 0, 40]</P>
+                    <P Name="Dst">331#in:1</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">4</P>
+                    <P Name="Src">339#out:1</P>
+                    <P Name="Points">[82, 0; 0, -50]</P>
+                    <P Name="Dst">331#in:3</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">5</P>
+                    <P Name="Src">331#out:1</P>
+                    <P Name="Dst">708#in:1</P>
+                  </Line>
+                  <Line>
+                    <P Name="ZOrder">6</P>
+                    <P Name="Src">707#out:1</P>
+                    <P Name="Points">[0, 115]</P>
+                    <P Name="Dst">332#in:1</P>
+                  </Line>
+                </System>
+              </Block>
+              <Block BlockType="Outport" Name="good" SID="340">
+                <P Name="Position">[765, 398, 795, 412]</P>
+                <P Name="ZOrder">186</P>
+                <P Name="IconDisplay">Port number</P>
+              </Block>
+              <Block BlockType="Outport" Name="SENSTATE" SID="251">
+                <P Name="Position">[620, 303, 650, 317]</P>
+                <P Name="ZOrder">130</P>
+                <P Name="Port">2</P>
+                <P Name="IconDisplay">Port number</P>
+              </Block>
+              <Line>
+                <P Name="ZOrder">1</P>
+                <P Name="Src">161#out:1</P>
+                <P Name="Dst">210#in:1</P>
+              </Line>
+              <Line>
+                <P Name="ZOrder">2</P>
+                <P Name="Src">162#out:1</P>
+                <P Name="Dst">211#in:1</P>
+              </Line>
+              <Line>
+                <P Name="ZOrder">3</P>
+                <P Name="Src">164#out:1</P>
+                <P Name="Dst">213#in:1</P>
+              </Line>
+              <Line>
+                <P Name="ZOrder">4</P>
+                <P Name="Src">165#out:1</P>
+                <P Name="Dst">214#in:1</P>
+              </Line>
+              <Line>
+                <P Name="ZOrder">5</P>
+                <P Name="Src">706#out:1</P>
+                <P Name="Dst">340#in:1</P>
+              </Line>
+              <Line>
+                <P Name="ZOrder">6</P>
+                <P Name="Src">830#out:1</P>
+                <P Name="Dst">709#in:2</P>
+              </Line>
+              <Line>
+                <P Name="ZOrder">7</P>
+                <P Name="Src">829#out:1</P>
+                <P Name="Dst">709#in:1</P>
+              </Line>
+              <Line>
+                <P Name="ZOrder">8</P>
+                <P Name="Src">709#out:1</P>
+                <P Name="Points">[31, 0]</P>
+                <Branch>
+                  <P Name="ZOrder">9</P>
+                  <P Name="Dst">706#in:1</P>
+                </Branch>
+                <Branch>
+                  <P Name="ZOrder">10</P>
+                  <P Name="Points">[0, -95]</P>
+                  <P Name="Dst">251#in:1</P>
+                </Branch>
+              </Line>
+              <Line>
+                <P Name="ZOrder">11</P>
+                <P Name="Src">826#out:1</P>
+                <P Name="Dst">709#in:4</P>
+              </Line>
+              <Line>
+                <P Name="ZOrder">12</P>
+                <P Name="Src">839#out:1</P>
+                <P Name="Dst">709#in:3</P>
+              </Line>
+              <Annotation SID="254">
+                <P Name="Name">SENSOR</P>
+                <P Name="Position">[312, 182, 356, 194]</P>
+                <P Name="InternalMargins">[0, 0, 0, 0]</P>
+                <P Name="FixedHeight">off</P>
+                <P Name="FixedWidth">off</P>
+                <P Name="ZOrder">-1</P>
+              </Annotation>
+            </System>
+          </Block>
+          <Block BlockType="UnitDelay" Name="Unit Delay" SID="159">
+            <P Name="Position">[235, 398, 270, 432]</P>
+            <P Name="ZOrder">98</P>
+            <P Name="BlockMirror">on</P>
+            <P Name="InputProcessing">Elements as channels (sample based)</P>
+            <P Name="SampleTime">-1</P>
+          </Block>
+          <Block BlockType="UnitDelay" Name="Unit Delay1" SID="263">
+            <P Name="Position">[550, 388, 585, 422]</P>
+            <P Name="ZOrder">100</P>
+            <P Name="BlockMirror">on</P>
+            <P Name="InputProcessing">Elements as channels (sample based)</P>
+            <P Name="SampleTime">-1</P>
+          </Block>
+          <Block BlockType="UnitDelay" Name="Unit Delay2" SID="330">
+            <P Name="Position">[375, 498, 410, 532]</P>
+            <P Name="ZOrder">102</P>
+            <P Name="BlockMirror">on</P>
+            <P Name="InitialCondition">1</P>
+            <P Name="InputProcessing">Elements as channels (sample based)</P>
+            <P Name="SampleTime">-1</P>
+          </Block>
+          <Block BlockType="Outport" Name="pullup" SID="862">
+            <P Name="Position">[385, 228, 415, 242]</P>
+            <P Name="ZOrder">107</P>
+            <P Name="IconDisplay">Port number</P>
+          </Block>
+          <Block BlockType="Outport" Name="STATE" SID="884">
+            <P Name="Position">[410, 313, 440, 327]</P>
+            <P Name="ZOrder">109</P>
+            <P Name="Port">2</P>
+            <P Name="IconDisplay">Port number</P>
+          </Block>
+          <Block BlockType="Outport" Name="good" SID="894">
+            <P Name="Position">[705, 123, 735, 137]</P>
+            <P Name="ZOrder">323</P>
+            <P Name="Port">3</P>
+            <P Name="IconDisplay">Port number</P>
+          </Block>
+          <Block BlockType="Outport" Name="SENSTATE" SID="903">
+            <P Name="Position">[680, 338, 710, 352]</P>
+            <P Name="ZOrder">324</P>
+            <P Name="Port">4</P>
+            <P Name="IconDisplay">Port number</P>
+          </Block>
+          <Block BlockType="Outport" Name="MODE" SID="904">
+            <P Name="Position">[405, 98, 435, 112]</P>
+            <P Name="ZOrder">325</P>
+            <P Name="Port">5</P>
+            <P Name="IconDisplay">Port number</P>
+          </Block>
+          <Block BlockType="Outport" Name="REQUEST" SID="905">
+            <P Name="Position">[395, 163, 425, 177]</P>
+            <P Name="ZOrder">326</P>
+            <P Name="Port">6</P>
+            <P Name="IconDisplay">Port number</P>
+          </Block>
+          <Line>
+            <P Name="ZOrder">1</P>
+            <P Name="Src">96#out:1</P>
+            <P Name="Points">[52, 0]</P>
+            <Branch>
+              <P Name="ZOrder">70</P>
+              <P Name="Points">[0, 40]</P>
+              <P Name="Dst">904#in:1</P>
+            </Branch>
+            <Branch>
+              <P Name="ZOrder">69</P>
+              <P Name="Dst">160#in:1</P>
+            </Branch>
+          </Line>
+          <Line>
+            <P Name="ZOrder">2</P>
+            <P Name="Src">96#out:4</P>
+            <P Name="Points">[41, 0]</P>
+            <Branch>
+              <P Name="ZOrder">15</P>
+              <P Name="Dst">884#in:1</P>
+            </Branch>
+            <Branch>
+              <P Name="ZOrder">14</P>
+              <P Name="Points">[0, 95]</P>
+              <P Name="Dst">159#in:1</P>
+            </Branch>
+          </Line>
+          <Line>
+            <P Name="ZOrder">4</P>
+            <P Name="Src">96#out:2</P>
+            <P Name="Points">[44, 0]</P>
+            <Branch>
+              <P Name="ZOrder">68</P>
+              <P Name="Points">[0, 20]</P>
+              <P Name="Dst">905#in:1</P>
+            </Branch>
+            <Branch>
+              <P Name="ZOrder">67</P>
+              <P Name="Dst">160#in:2</P>
+            </Branch>
+          </Line>
+          <Line>
+            <P Name="ZOrder">5</P>
+            <P Name="Src">263#out:1</P>
+            <P Name="Points">[-78, 0; 0, -85]</P>
+            <P Name="Dst">160#in:4</P>
+          </Line>
+          <Line>
+            <P Name="ZOrder">6</P>
+            <P Name="Src">330#out:1</P>
+            <P Name="Points">[-272, 0; 0, -260]</P>
+            <P Name="Dst">96#in:4</P>
+          </Line>
+          <Line>
+            <P Name="ZOrder">7</P>
+            <P Name="Src">160#out:2</P>
+            <P Name="Points">[9, 0; 0, 70]</P>
+            <Branch>
+              <P Name="ZOrder">65</P>
+              <P Name="Dst">903#in:1</P>
+            </Branch>
+            <Branch>
+              <P Name="ZOrder">64</P>
+              <P Name="Points">[0, 60]</P>
+              <P Name="Dst">263#in:1</P>
+            </Branch>
+          </Line>
+          <Line>
+            <P Name="ZOrder">8</P>
+            <P Name="Src">160#out:1</P>
+            <P Name="Points">[28, 0]</P>
+            <Branch>
+              <P Name="ZOrder">63</P>
+              <P Name="Points">[0, 20]</P>
+              <P Name="Dst">894#in:1</P>
+            </Branch>
+            <Branch>
+              <P Name="ZOrder">62</P>
+              <P Name="Points">[65, 0; 0, 405]</P>
+              <P Name="Dst">330#in:1</P>
+            </Branch>
+          </Line>
+          <Line>
+            <P Name="ZOrder">9</P>
+            <P Name="Src">96#out:3</P>
+            <P Name="Dst">862#in:1</P>
+          </Line>
+          <Line>
+            <P Name="ZOrder">10</P>
+            <P Name="Src">858#out:1</P>
+            <P Name="Dst">96#in:1</P>
+          </Line>
+          <Line>
+            <P Name="ZOrder">11</P>
+            <P Name="Src">859#out:1</P>
+            <P Name="Dst">96#in:2</P>
+          </Line>
+          <Line>
+            <P Name="ZOrder">12</P>
+            <P Name="Src">860#out:1</P>
+            <P Name="Dst">96#in:3</P>
+          </Line>
+          <Line>
+            <P Name="ZOrder">13</P>
+            <P Name="Src">861#out:1</P>
+            <P Name="Dst">160#in:3</P>
+          </Line>
+          <Line>
+            <P Name="ZOrder">61</P>
+            <P Name="Src">159#out:1</P>
+            <P Name="Points">[-146, 0; 0, -95]</P>
+            <P Name="Dst">96#in:5</P>
+          </Line>
+          <Annotation SID="412">
+            <P Name="Name">51</P>
+            <P Name="Position">[564, 311, 592, 337]</P>
+            <P Name="InternalMargins">[0, 0, 0, 0]</P>
+            <P Name="FixedHeight">off</P>
+            <P Name="FixedWidth">off</P>
+            <P Name="ForegroundColor">green</P>
+            <P Name="ZOrder">-1</P>
+            <P Name="FontSize">24</P>
+            <P Name="FontWeight">bold</P>
+          </Annotation>
+        </System>
+      </Block>
+      <Block BlockType="Outport" Name="pullup" SID="417">
+        <P Name="Position">[450, 148, 480, 162]</P>
+        <P Name="ZOrder">115</P>
+        <P Name="IconDisplay">Port number</P>
+      </Block>
+      <Block BlockType="Outport" Name="state" SID="886">
+        <P Name="Position">[450, 178, 480, 192]</P>
+        <P Name="ZOrder">135</P>
+        <P Name="Port">2</P>
+        <P Name="IconDisplay">Port number</P>
+      </Block>
+      <Block BlockType="Outport" Name="good" SID="895">
+        <P Name="Position">[450, 208, 480, 222]</P>
+        <P Name="ZOrder">137</P>
+        <P Name="Port">3</P>
+        <P Name="IconDisplay">Port number</P>
+      </Block>
+      <Block BlockType="Outport" Name="SENSTATE" SID="906">
+        <P Name="Position">[450, 238, 480, 252]</P>
+        <P Name="ZOrder">146</P>
+        <P Name="Port">4</P>
+        <P Name="IconDisplay">Port number</P>
+      </Block>
+      <Block BlockType="Outport" Name="MODE" SID="907">
+        <P Name="Position">[450, 268, 480, 282]</P>
+        <P Name="ZOrder">147</P>
+        <P Name="Port">5</P>
+        <P Name="IconDisplay">Port number</P>
+      </Block>
+      <Block BlockType="Outport" Name="REQUEST" SID="908">
+        <P Name="Position">[450, 298, 480, 312]</P>
+        <P Name="ZOrder">148</P>
+        <P Name="Port">6</P>
+        <P Name="IconDisplay">Port number</P>
+      </Block>
+      <Line>
+        <P Name="ZOrder">5</P>
+        <P Name="Src">857#out:1</P>
+        <P Name="Dst">417#in:1</P>
+      </Line>
+      <Line>
+        <P Name="ZOrder">27</P>
+        <P Name="Src">857#out:2</P>
+        <P Name="Dst">886#in:1</P>
+      </Line>
+      <Line>
+        <P Name="ZOrder">41</P>
+        <P Name="Src">857#out:3</P>
+        <P Name="Dst">895#in:1</P>
+      </Line>
+      <Line>
+        <P Name="ZOrder">85</P>
+        <P Name="Src">857#out:4</P>
+        <P Name="Dst">906#in:1</P>
+      </Line>
+      <Line>
+        <P Name="ZOrder">86</P>
+        <P Name="Src">857#out:5</P>
+        <P Name="Dst">907#in:1</P>
+      </Line>
+      <Line>
+        <P Name="ZOrder">87</P>
+        <P Name="Src">857#out:6</P>
+        <P Name="Dst">908#in:1</P>
+      </Line>
+      <Line>
+        <P Name="ZOrder">97</P>
+        <P Name="Src">875#out:1</P>
+        <P Name="Points">[5, 0; 0, -10]</P>
+        <P Name="Dst">911#in:1</P>
+      </Line>
+      <Line>
+        <P Name="ZOrder">98</P>
+        <P Name="Src">911#out:1</P>
+        <P Name="Points">[29, 0; 0, 25]</P>
+        <P Name="Dst">857#in:1</P>
+      </Line>
+      <Line>
+        <P Name="ZOrder">99</P>
+        <P Name="Src">876#out:1</P>
+        <P Name="Dst">912#in:1</P>
+      </Line>
+      <Line>
+        <P Name="ZOrder">100</P>
+        <P Name="Src">912#out:1</P>
+        <P Name="Points">[25, 0; 0, 15]</P>
+        <P Name="Dst">857#in:2</P>
+      </Line>
+      <Line>
+        <P Name="ZOrder">101</P>
+        <P Name="Src">913#out:1</P>
+        <P Name="Dst">857#in:3</P>
+      </Line>
+      <Line>
+        <P Name="ZOrder">103</P>
+        <P Name="Src">877#out:1</P>
+        <P Name="Points">[32, 0; 0, 15]</P>
+        <P Name="Dst">913#in:1</P>
+      </Line>
+      <Line>
+        <P Name="ZOrder">104</P>
+        <P Name="Src">878#out:1</P>
+        <P Name="Points">[24, 0; 0, 40]</P>
+        <P Name="Dst">914#in:1</P>
+      </Line>
+      <Line>
+        <P Name="ZOrder">105</P>
+        <P Name="Src">914#out:1</P>
+        <P Name="Points">[3, 0; 0, -25]</P>
+        <P Name="Dst">857#in:4</P>
+      </Line>
+      <Annotation SID="863">
+        <P Name="Name">Cyber-Physical V&amp;V Challenge Problems
+LM Aeronautics Quantum Information Science Research Team 2015
+Copyright © 2015 Lockheed Martin Corporation</P>
+        <P Name="Position">[149, 79, 452, 111]</P>
+        <P Name="InternalMargins">[0, 0, 0, 0]</P>
+        <P Name="FixedHeight">off</P>
+        <P Name="FixedWidth">off</P>
+        <P Name="DropShadow">on</P>
+        <P Name="ZOrder">-1</P>
+      </Annotation>
+    </System>
+  </Model>
+</ModelInformation>

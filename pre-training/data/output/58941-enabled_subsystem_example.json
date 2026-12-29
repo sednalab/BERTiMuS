@@ -1,0 +1,5 @@
+{"graph0": [{"BlockType": "Inport", "Name": "In1", "SID": 6}, {"BlockType": "Inport", "Name": "In2", "SID": 59}, {"BlockType": "Inport", "Name": "In3", "SID": 60}, {"BlockType": "Inport", "Name": "In4", "SID": 61}]}
+{"graph1": [{"BlockType": "Inport", "Name": "In1", "SID": 63}, {"BlockType": "Inport", "Name": "In2", "SID": 64}]}
+{"graph2": [{"BlockType": "Inport", "Name": "In1", "SID": 66}, {"BlockType": "EnablePort", "Name": "Enable", "SID": 67}, {"BlockType": "Gain", "Name": "Gain", "SID": 68, "property": {"SaturateOnIntegerOverflow": "off"}}, {"BlockType": "Outport", "Name": "Out1", "SID": 69}]}
+{"graph3": [{"BlockType": "Inport", "Name": "In1", "SID": 17}, {"BlockType": "Inport", "Name": "In2", "SID": 56}]}
+{"graph4": [{"BlockType": "Inport", "Name": "In1", "SID": 53}, {"BlockType": "EnablePort", "Name": "Enable", "SID": 55}, {"BlockType": "Gain", "Name": "Gain", "SID": 51, "property": {"SaturateOnIntegerOverflow": "off"}}, {"BlockType": "Outport", "Name": "Out1", "SID": 54}]}

@@ -1,0 +1,7 @@
+{"graph0": [{"BlockType": "Reference", "Name": "BUS", "SID": 16}]}
+{"graph1": [{"BlockType": "Reference", "Name": "B10", "SID": 30}]}
+{"graph2": [{"BlockType": "Reference", "Name": "B7", "SID": 27}]}
+{"graph3": [{"BlockType": "Reference", "Name": "B1", "SID": 1}]}
+{"graph4": [{"BlockType": "Reference", "Name": "B4", "SID": 14}]}
+{"graph5": [{"BlockType": "Inport", "Name": "Grid", "SID": 216}, {"BlockType": "Inport", "Name": "load", "SID": 217}, {"BlockType": "Reference", "Name": "B", "SID": 174}]}
+{"graph6": [{"BlockType": "Inport", "Name": "Vabc", "SID": 259}, {"BlockType": "Inport", "Name": "Vabc", "SID": 260}, {"BlockType": "Reference", "Name": "Discrete&#xA;Virtual", "SID": 261}, {"BlockType": "Reference", "Name": "Fuzzy", "SID": 262}, {"BlockType": "Reference", "Name": "RMS", "SID": 263}]}

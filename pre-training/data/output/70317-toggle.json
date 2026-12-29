@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "Inport", "Name": "x", "SID": 1}, {"BlockType": "Logic", "Name": "LO", "SID": 4, "property": {"Operator": "XOR", "OutDataTypeStr": "boolean"}}, {"BlockType": "UnitDelay", "Name": "UD", "SID": 2, "property": {"SampleTime": "-1"}}, {"BlockType": "Outport", "Name": "y", "SID": 3}]}

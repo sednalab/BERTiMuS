@@ -1,0 +1,4 @@
+{"graph0": [{"BlockType": "Reference", "Name": "0.4kV", "SID": 58}, {"BlockType": "Reference", "Name": "0.4kV", "SID": 59}]}
+{"graph2": [{"BlockType": "Inport", "Name": "f"}, {"BlockType": "Inport", "Name": "i"}, {"BlockType": "Demux", "Name": ""}, {"BlockType": "S-Function", "Name": ""}, {"BlockType": "Terminator", "Name": ""}, {"BlockType": "Outport", "Name": "v"}]}
+{"graph3": [{"BlockType": "Inport", "Name": "f"}, {"BlockType": "Inport", "Name": "i"}, {"BlockType": "Demux", "Name": ""}, {"BlockType": "S-Function", "Name": ""}, {"BlockType": "Terminator", "Name": ""}, {"BlockType": "Outport", "Name": "v"}]}
+{"graph4": [{"BlockType": "Inport", "Name": "f"}, {"BlockType": "Inport", "Name": "i"}, {"BlockType": "Demux", "Name": ""}, {"BlockType": "S-Function", "Name": ""}, {"BlockType": "Terminator", "Name": ""}, {"BlockType": "Outport", "Name": "v"}]}

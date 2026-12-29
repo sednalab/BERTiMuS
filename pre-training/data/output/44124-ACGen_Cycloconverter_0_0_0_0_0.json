@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "Scope", "Name": "Diodes", "SID": 358}, {"BlockType": "From", "Name": "From3", "SID": 301}, {"BlockType": "Reference", "Name": "Ground", "SID": 302}, {"BlockType": "Reference", "Name": "Multimeter", "SID": 357}]}

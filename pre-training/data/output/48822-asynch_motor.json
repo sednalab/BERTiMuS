@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "Reference", "Name": "Band-Limited", "SID": 243}, {"BlockType": "Reference", "Name": "Band-Limited", "SID": 244}, {"BlockType": "Reference", "Name": "Band-Limited", "SID": 253}, {"BlockType": "Gain", "Name": "Gain2", "SID": 249}, {"BlockType": "Gain", "Name": "Gain3", "SID": 250}, {"BlockType": "Integrator", "Name": "Integrator", "SID": 229}]}

@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "Inport", "Name": "In1", "SID": 19}, {"BlockType": "TransferFcn", "Name": "Fonction", "SID": 4}, {"BlockType": "Integrator", "Name": "Integrateur", "SID": 3}, {"BlockType": "TransportDelay", "Name": "Retard", "SID": 5}, {"BlockType": "Outport", "Name": "Out1", "SID": 18}]}

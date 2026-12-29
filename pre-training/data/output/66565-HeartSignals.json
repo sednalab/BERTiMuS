@@ -1,0 +1,9 @@
+{"graph0": [{"BlockType": "Scope", "Name": "ECG", "SID": 47}]}
+{"graph1": [{"BlockType": "Inport", "Name": "Raw_ECG", "SID": 16}]}
+{"graph2": [{"BlockType": "Inport", "Name": "u"}, {"BlockType": "Demux", "Name": ""}, {"BlockType": "S-Function", "Name": ""}, {"BlockType": "Terminator", "Name": ""}, {"BlockType": "Outport", "Name": "y"}]}
+{"graph3": [{"BlockType": "Inport", "Name": "x"}, {"BlockType": "Demux", "Name": ""}, {"BlockType": "S-Function", "Name": ""}, {"BlockType": "Terminator", "Name": ""}, {"BlockType": "Outport", "Name": "y"}]}
+{"graph4": [{"BlockType": "Inport", "Name": "Filtered", "SID": 30}, {"BlockType": "Abs", "Name": "Abs", "SID": 20, "property": {"SaturateOnIntegerOverflow": "off"}}, {"BlockType": "Constant", "Name": "Constant", "SID": 29, "property": {"Value": "60000/5", "OutDataTypeStr": "int16"}}]}
+{"graph5": [{"BlockType": "Inport", "Name": "u"}, {"BlockType": "Demux", "Name": ""}, {"BlockType": "S-Function", "Name": ""}, {"BlockType": "Terminator", "Name": ""}, {"BlockType": "Outport", "Name": "y"}]}
+{"graph6": [{"BlockType": "Inport", "Name": "x"}, {"BlockType": "Demux", "Name": ""}, {"BlockType": "S-Function", "Name": ""}, {"BlockType": "Terminator", "Name": ""}, {"BlockType": "Outport", "Name": "y"}]}
+{"graph7": [{"BlockType": "Inport", "Name": "datum"}, {"BlockType": "Demux", "Name": ""}, {"BlockType": "S-Function", "Name": ""}, {"BlockType": "Terminator", "Name": ""}, {"BlockType": "Outport", "Name": "pk"}]}
+{"graph8": [{"BlockType": "Inport", "Name": "pk"}, {"BlockType": "Demux", "Name": ""}, {"BlockType": "S-Function", "Name": ""}, {"BlockType": "Terminator", "Name": ""}, {"BlockType": "Outport", "Name": "QRSDelay"}]}

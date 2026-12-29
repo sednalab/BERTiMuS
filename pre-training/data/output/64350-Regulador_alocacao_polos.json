@@ -1,0 +1,2 @@
+{"graph0": [{"BlockType": "Scope", "Name": "A\u00e7\u00e3o&#xA;de&#xA;Controle", "SID": 17}]}
+{"graph1": [{"BlockType": "Inport", "Name": "x", "SID": 15}, {"BlockType": "Gain", "Name": "-K*x1", "SID": 1, "property": {"Gain": "-K", "SaturateOnIntegerOverflow": "off"}}, {"BlockType": "Outport", "Name": "u", "SID": 16}]}

@@ -1,0 +1,4 @@
+{"graph1": [{"BlockType": "Inport", "Name": "In1", "SID": 26}, {"BlockType": "Constant", "Name": "Constant", "SID": 27}, {"BlockType": "Product", "Name": "Divide", "SID": 28, "property": {"SaturateOnIntegerOverflow": "off"}}, {"BlockType": "Gain", "Name": "Gain", "SID": 29, "property": {"Gain": "5/1023", "SaturateOnIntegerOverflow": "off"}}, {"BlockType": "Outport", "Name": "Out1", "SID": 30}]}
+{"graph2": [{"BlockType": "Demux", "Name": "Demux"}, {"BlockType": "FromWorkspace", "Name": "FromWs"}, {"BlockType": "Outport", "Name": "Signal"}]}
+{"graph3": [{"BlockType": "Demux", "Name": "Demux"}, {"BlockType": "FromWorkspace", "Name": "FromWs"}, {"BlockType": "Outport", "Name": "Signal"}]}
+{"graph4": [{"BlockType": "Demux", "Name": "Demux"}, {"BlockType": "FromWorkspace", "Name": "FromWs"}, {"BlockType": "Outport", "Name": "Signal"}]}

@@ -1,0 +1,13 @@
+{"graph1": [{"BlockType": "BusCreator", "Name": "Bus&#xA;Creator", "SID": 2}, {"BlockType": "Gain", "Name": "Gain1", "SID": 3, "property": {"SaturateOnIntegerOverflow": "off"}}, {"BlockType": "Step", "Name": "Generator", "SID": 4}, {"BlockType": "Reference", "Name": "Mechanical", "SID": 5}, {"BlockType": "Step", "Name": "Parking_Brake_Input", "SID": 6}, {"BlockType": "Gain", "Name": "Scalar2Vector", "SID": 7, "property": {"Gain": "[1 1 1]", "SaturateOnIntegerOverflow": "off"}}]}
+{"graph2": [{"BlockType": "Demux", "Name": "Demux"}, {"BlockType": "FromWorkspace", "Name": "FromWs"}, {"BlockType": "Outport", "Name": "Signal"}]}
+{"graph3": [{"BlockType": "Demux", "Name": "Demux"}, {"BlockType": "FromWorkspace", "Name": "FromWs"}, {"BlockType": "Outport", "Name": "Signal"}]}
+{"graph4": [{"BlockType": "Reference", "Name": "Commands", "SID": 20}]}
+{"graph5": [{"BlockType": "Mux", "Name": "Mux1", "SID": 22}]}
+{"graph6": [{"BlockType": "Demux", "Name": "Demux"}, {"BlockType": "FromWorkspace", "Name": "FromWs"}, {"BlockType": "Outport", "Name": "Wind"}, {"BlockType": "Outport", "Name": "Wind"}]}
+{"graph7": [{"BlockType": "Mux", "Name": "Mux1", "SID": 25}]}
+{"graph8": [{"BlockType": "Demux", "Name": "Demux"}, {"BlockType": "FromWorkspace", "Name": "FromWs"}, {"BlockType": "Outport", "Name": "Wind"}, {"BlockType": "Outport", "Name": "Wind"}]}
+{"graph9": [{"BlockType": "Mux", "Name": "Mux1", "SID": 28}]}
+{"graph10": [{"BlockType": "Demux", "Name": "Demux"}, {"BlockType": "FromWorkspace", "Name": "FromWs"}, {"BlockType": "Outport", "Name": "Wind"}, {"BlockType": "Outport", "Name": "Wind"}]}
+{"graph11": [{"BlockType": "Demux", "Name": "Demux"}, {"BlockType": "FromWorkspace", "Name": "FromWs"}, {"BlockType": "Outport", "Name": "Wind"}, {"BlockType": "Outport", "Name": "Wind"}]}
+{"graph12": [{"BlockType": "Mux", "Name": "Mux1", "SID": 31}]}
+{"graph13": [{"BlockType": "Demux", "Name": "Demux"}, {"BlockType": "FromWorkspace", "Name": "FromWs"}, {"BlockType": "Outport", "Name": "Wind"}, {"BlockType": "Outport", "Name": "Wind"}]}

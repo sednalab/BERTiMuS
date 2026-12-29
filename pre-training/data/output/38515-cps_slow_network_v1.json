@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "Inport", "Name": "mpsoc", "SID": 1302}, {"BlockType": "Inport", "Name": "stereo", "SID": 1306}, {"BlockType": "BusCreator", "Name": "Bus", "SID": 30}, {"BlockType": "BusSelector", "Name": "Bus", "SID": 25}, {"BlockType": "Outport", "Name": "base", "SID": 1315}, {"BlockType": "Outport", "Name": "video", "SID": 1312}]}

@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "Scope", "Name": "Scope", "SID": 2}, {"BlockType": "Sin", "Name": "Sine", "SID": 3, "property": {"SampleTime": "0"}}, {"BlockType": "Reference", "Name": "Soft", "SID": 14}]}

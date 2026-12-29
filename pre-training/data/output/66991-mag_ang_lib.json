@@ -1,0 +1,1 @@
+{"graph1": [{"BlockType": "Inport", "Name": "u", "SID": 2}, {"BlockType": "ComplexToMagnitudeAngle", "Name": "Complex", "SID": 3}, {"BlockType": "Mux", "Name": "mag_ang", "SID": 4}, {"BlockType": "Outport", "Name": "y", "SID": 5}]}

@@ -1,0 +1,4 @@
+{"graph0": [{"BlockType": "Reference", "Name": "Angle", "SID": 14}]}
+{"graph1": [{"BlockType": "Reference", "Name": "Box", "SID": 12}, {"BlockType": "Reference", "Name": "Transform&#xA;Box", "SID": 13}, {"BlockType": "PMIOPort", "Name": "B", "SID": 54}]}
+{"graph2": [{"BlockType": "Reference", "Name": "Solid", "SID": 7}, {"BlockType": "Reference", "Name": "Transform&#xA;Ramp", "SID": 8}, {"BlockType": "Reference", "Name": "Transform&#xA;Upper", "SID": 10}, {"BlockType": "PMIOPort", "Name": "F", "SID": 51}, {"BlockType": "PMIOPort", "Name": "B", "SID": 52}]}
+{"graph3": [{"BlockType": "Goto", "Name": "Goto", "SID": 62, "property": {"GotoTag": "Box_Vel"}}, {"BlockType": "Reference", "Name": "PS-Simulink&#xA;Converter", "SID": 63}, {"BlockType": "PMIOPort", "Name": "S", "SID": 65}]}

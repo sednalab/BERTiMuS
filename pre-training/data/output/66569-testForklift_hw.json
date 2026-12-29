@@ -1,0 +1,2 @@
+{"graph0": [{"BlockType": "Reference", "Name": "ForkliftMotor", "SID": 1292}, {"BlockType": "Scope", "Name": "Scope", "SID": 1294}]}
+{"graph1": [{"BlockType": "Demux", "Name": ""}, {"BlockType": "Ground", "Name": ""}, {"BlockType": "S-Function", "Name": ""}, {"BlockType": "Terminator", "Name": ""}, {"BlockType": "Outport", "Name": "FLAng"}]}

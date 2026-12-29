@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "Fcn", "Name": "(x1^2+x2^1)^0.5", "SID": 152}, {"BlockType": "Fcn", "Name": "(x3^2+x4^2)^0.5", "SID": 70}, {"BlockType": "Clock", "Name": "Clock", "SID": 162}, {"BlockType": "TimeScope", "Name": "Flux", "SID": 161}]}

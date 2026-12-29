@@ -1,0 +1,4 @@
+{"graph0": [{"BlockType": "Constant", "Name": "Choice", "SID": 98, "property": {"Value": "0"}}, {"BlockType": "Clock", "Name": "Clock", "SID": 77}, {"BlockType": "Integrator", "Name": "Integrator", "SID": 1}, {"BlockType": "Integrator", "Name": "Integrator1", "SID": 2}]}
+{"graph1": [{"BlockType": "Inport", "Name": "t"}, {"BlockType": "Inport", "Name": "choice"}, {"BlockType": "Inport", "Name": "X"}, {"BlockType": "Demux", "Name": ""}, {"BlockType": "S-Function", "Name": ""}, {"BlockType": "Terminator", "Name": ""}]}
+{"graph2": [{"BlockType": "Demux", "Name": ""}, {"BlockType": "Ground", "Name": ""}, {"BlockType": "S-Function", "Name": ""}, {"BlockType": "Terminator", "Name": ""}, {"BlockType": "Outport", "Name": "X0"}, {"BlockType": "Outport", "Name": "V0"}]}
+{"graph3": [{"BlockType": "Inport", "Name": "X"}, {"BlockType": "Demux", "Name": ""}, {"BlockType": "S-Function", "Name": ""}, {"BlockType": "Terminator", "Name": ""}, {"BlockType": "Outport", "Name": "Acc"}]}

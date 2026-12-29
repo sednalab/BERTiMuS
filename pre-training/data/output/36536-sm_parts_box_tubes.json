@@ -1,0 +1,2 @@
+{"graph0": [{"BlockType": "Reference", "Name": "Box", "SID": 12}, {"BlockType": "Reference", "Name": "Box", "SID": 17}, {"BlockType": "Reference", "Name": "Box", "SID": 13}]}
+{"graph1": [{"BlockType": "Reference", "Name": "Mechanism&#xA;Configuration", "SID": 6}, {"BlockType": "Reference", "Name": "Solver&#xA;Configuration", "SID": 1}, {"BlockType": "PMIOPort", "Name": "C", "SID": 16}]}

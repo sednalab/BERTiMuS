@@ -1,0 +1,2 @@
+{"graph0": [{"BlockType": "Reference", "Name": "6-DOF&#xA;Joint", "SID": 51}, {"BlockType": "Reference", "Name": "Ball", "SID": 82}, {"BlockType": "Reference", "Name": "Mechanism&#xA;Configuration", "SID": 48}, {"BlockType": "Reference", "Name": "Rigid&#xA;Transform", "SID": 105}, {"BlockType": "Reference", "Name": "Ring", "SID": 104}]}
+{"graph1": [{"BlockType": "Inport", "Name": "Bus", "SID": 101}, {"BlockType": "BusSelector", "Name": "Bus&#xA;Selector", "SID": 90}, {"BlockType": "Scope", "Name": "Results", "SID": 91}]}

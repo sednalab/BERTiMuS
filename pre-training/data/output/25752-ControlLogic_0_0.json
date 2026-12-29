@@ -1,0 +1,2 @@
+{"graph0": [{"BlockType": "Inport", "Name": "In1", "SID": 1}, {"BlockType": "Inport", "Name": "In2", "SID": 2}]}
+{"graph1": [{"BlockType": "Inport", "Name": "wind_speed"}, {"BlockType": "Inport", "Name": "turbine_speed"}, {"BlockType": "Demux", "Name": ""}, {"BlockType": "S-Function", "Name": ""}, {"BlockType": "Terminator", "Name": ""}, {"BlockType": "Outport", "Name": "pitch_brake"}, {"BlockType": "Outport", "Name": "parking_brake"}, {"BlockType": "Outport", "Name": "generator_trip"}, {"BlockType": "Outport", "Name": "turbine_state"}]}

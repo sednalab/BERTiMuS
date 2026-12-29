@@ -1,0 +1,2 @@
+{"graph0": [{"BlockType": "Scope", "Name": "Angle", "SID": 32}, {"BlockType": "Reference", "Name": "From", "SID": 2}, {"BlockType": "Reference", "Name": "Results", "SID": 7}]}
+{"graph1": [{"BlockType": "Inport", "Name": "img", "SID": 23}, {"BlockType": "Inport", "Name": "x", "SID": 24}, {"BlockType": "Inport", "Name": "y", "SID": 25}, {"BlockType": "DataTypeConversion", "Name": "Data", "SID": 26}, {"BlockType": "DataTypeConversion", "Name": "Data", "SID": 27}, {"BlockType": "Reference", "Name": "Draw", "SID": 29}]}

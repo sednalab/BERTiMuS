@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "Constant", "Name": "Coe.Absorci\u00f3n", "SID": 2}, {"BlockType": "Constant", "Name": "Coef.Reflectividad", "SID": 3}, {"BlockType": "Display", "Name": "F", "SID": 37}, {"BlockType": "Display", "Name": "FSR[THz]", "SID": 36}, {"BlockType": "Display", "Name": "FWHM", "SID": 38}]}

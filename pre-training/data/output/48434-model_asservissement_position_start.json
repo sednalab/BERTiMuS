@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "Clock", "Name": "Clock", "SID": 44}, {"BlockType": "Gain", "Name": "Gain2", "SID": 18}, {"BlockType": "Gain", "Name": "Gain3", "SID": 24}, {"BlockType": "Integrator", "Name": "Integrator", "SID": 19}, {"BlockType": "Scope", "Name": "Scope", "SID": 10}]}

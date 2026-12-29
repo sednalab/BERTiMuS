@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "Abs", "Name": "Abs", "SID": 74, "property": {"SaturateOnIntegerOverflow": "off"}}, {"BlockType": "Sum", "Name": "Add", "SID": 79, "property": {"Inputs": "|++", "SaturateOnIntegerOverflow": "off"}}, {"BlockType": "Reference", "Name": "Battery", "SID": 2}, {"BlockType": "Reference", "Name": "Bistable", "SID": 12}]}

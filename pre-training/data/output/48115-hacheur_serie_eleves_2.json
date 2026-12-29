@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "DiscretePulseGenerator", "Name": "&#xA;Signal", "SID": 105}, {"BlockType": "Reference", "Name": "Calcul", "SID": 147}]}

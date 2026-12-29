@@ -1,0 +1,5 @@
+{"graph1": [{"BlockType": "S-Function", "Name": "DigitalInput", "SID": 3}]}
+{"graph2": [{"BlockType": "S-Function", "Name": "Encoder", "SID": 4}, {"BlockType": "ZeroOrderHold", "Name": "Zero-Order&#xA;Hold", "SID": 5}, {"BlockType": "Outport", "Name": "Out1", "SID": 7}]}
+{"graph3": [{"BlockType": "S-Function", "Name": "I2C_send", "SID": 24}]}
+{"graph4": [{"BlockType": "Inport", "Name": "calibration_matrix", "SID": 16}, {"BlockType": "Reshape", "Name": "Reshape", "SID": 17}, {"BlockType": "S-Function", "Name": "WriteCalibration", "SID": 18}]}
+{"graph5": [{"BlockType": "S-Function", "Name": "ReadCalibration", "SID": 21}, {"BlockType": "Reshape", "Name": "Reshape1", "SID": 22}, {"BlockType": "Outport", "Name": "matrix", "SID": 26}]}

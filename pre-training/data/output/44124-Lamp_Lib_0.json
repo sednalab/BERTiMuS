@@ -1,0 +1,8 @@
+{"graph1": [{"BlockType": "Inport", "Name": "Ctrl", "SID": 67}, {"BlockType": "Reference", "Name": "Initial", "SID": 69}]}
+{"graph2": [{"BlockType": "Reference", "Name": "Lamp&#xA;1", "SID": 2}]}
+{"graph3": [{"BlockType": "Inport", "Name": "Ctrl", "SID": 48}, {"BlockType": "BusSelector", "Name": "Bus&#xA;Selector1", "SID": 49}, {"BlockType": "Constant", "Name": "Constant", "SID": 55, "property": {"Value": "APN_Param.Lamp.P"}}, {"BlockType": "Constant", "Name": "Constant1", "SID": 56, "property": {"Value": "APN_Param.Lamp.Q"}}]}
+{"graph4": [{"BlockType": "Inport", "Name": "In", "SID": 61}, {"BlockType": "Gain", "Name": "Gain", "SID": 62, "property": {"Gain": "1/b", "SaturateOnIntegerOverflow": "off"}}, {"BlockType": "Integrator", "Name": "Integrator", "SID": 63}, {"BlockType": "Sum", "Name": "Sum", "SID": 64, "property": {"Inputs": "|+-"}}, {"BlockType": "Outport", "Name": "Out", "SID": 65}]}
+{"graph5": [{"BlockType": "Reference", "Name": "Detailed", "SID": 22}]}
+{"graph6": [{"BlockType": "BusSelector", "Name": "Bus&#xA;Selector", "SID": 8}]}
+{"graph7": [{"BlockType": "Inport", "Name": "Ctrl"}, {"BlockType": "Reference", "Name": "Initial"}]}
+{"graph8": [{"BlockType": "Inport", "Name": "Ctrl", "SID": 40}, {"BlockType": "BusSelector", "Name": "Bus&#xA;Selector1", "SID": 41}, {"BlockType": "Gain", "Name": "Gain", "SID": 42, "property": {"Gain": "1000", "SaturateOnIntegerOverflow": "off"}}, {"BlockType": "Gain", "Name": "Gain1", "SID": 43, "property": {"Gain": "-15e-4", "SaturateOnIntegerOverflow": "off"}}, {"BlockType": "Mux", "Name": "Mux", "SID": 44}, {"BlockType": "TransferFcn", "Name": "Transfer", "SID": 45}, {"BlockType": "Outport", "Name": "PQ", "SID": 46}]}

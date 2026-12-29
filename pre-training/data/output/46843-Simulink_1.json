@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "Gain", "Name": "0.2I", "SID": 1}, {"BlockType": "Sin", "Name": "E(t)", "SID": 2}, {"BlockType": "Integrator", "Name": "I", "SID": 3}, {"BlockType": "Scope", "Name": "Scope", "SID": 4}, {"BlockType": "Sum", "Name": "Sum1", "SID": 5}]}

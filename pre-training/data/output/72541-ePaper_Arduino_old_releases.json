@@ -1,0 +1,2 @@
+{"graph0": [{"BlockType": "Constant", "Name": "Constant", "SID": 2, "property": {"Value": "uint8(&apos;Hello Buddy!  Good Day!&apos;)"}}, {"BlockType": "Constant", "Name": "Constant1", "SID": 10, "property": {"Value": "0"}}]}
+{"graph1": [{"BlockType": "EnablePort", "Name": "Enable", "SID": 5}, {"BlockType": "Constant", "Name": "Constant", "SID": 7, "property": {"Value": "uint8(&apos;Hello Buddy!  Good Day!&apos;)"}}]}

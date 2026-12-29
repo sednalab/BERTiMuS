@@ -1,0 +1,2 @@
+{"graph0": [{"BlockType": "StateSpace", "Name": "Plant", "SID": 1}]}
+{"graph1": [{"BlockType": "FromWorkspace", "Name": "From&#xA;Workspace", "SID": 3}, {"BlockType": "FromWorkspace", "Name": "From&#xA;Workspace2", "SID": 4}, {"BlockType": "Mux", "Name": "Mux", "SID": 7}, {"BlockType": "Outport", "Name": "Lateral", "SID": 5}]}

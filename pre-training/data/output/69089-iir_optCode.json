@@ -1,0 +1,2 @@
+{"graph0": [{"BlockType": "Inport", "Name": "u", "SID": 1}]}
+{"graph1": [{"BlockType": "Inport", "Name": "u", "SID": 4}, {"BlockType": "Sum", "Name": "Sum", "SID": 5, "property": {"Inputs": "|++", "SaturateOnIntegerOverflow": "off"}}, {"BlockType": "UnitDelay", "Name": "Unit", "SID": 6, "property": {"SampleTime": "-1"}}, {"BlockType": "Gain", "Name": "a1", "SID": 7, "property": {"Gain": "a1"}}, {"BlockType": "Gain", "Name": "b0", "SID": 8, "property": {"Gain": "b0"}}, {"BlockType": "Outport", "Name": "y", "SID": 9}]}

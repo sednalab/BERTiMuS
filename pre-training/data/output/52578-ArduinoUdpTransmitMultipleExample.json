@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "Constant", "Name": "Constant", "SID": 12, "property": {"Value": "[-127 127]", "OutDataTypeStr": "int8"}}, {"BlockType": "Constant", "Name": "Constant1", "SID": 28, "property": {"Value": "[-32767 32767]", "OutDataTypeStr": "int16"}}, {"BlockType": "Reference", "Name": "UDP", "SID": 22}, {"BlockType": "Reference", "Name": "UDP", "SID": 27}]}

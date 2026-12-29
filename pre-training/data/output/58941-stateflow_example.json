@@ -1,0 +1,8 @@
+{"graph0": [{"BlockType": "Constant", "Name": "Constant", "SID": 5, "property": {"OutDataTypeStr": "int16"}}, {"BlockType": "DataTypeConversion", "Name": "DataTypeConv", "SID": 3}, {"BlockType": "Scope", "Name": "Scope", "SID": 36}, {"BlockType": "Step", "Name": "Step", "SID": 4}]}
+{"graph1": [{"BlockType": "Inport", "Name": "enable", "SID": 39}, {"BlockType": "Inport", "Name": "half_cycle_length", "SID": 38}]}
+{"graph2": [{"BlockType": "Inport", "Name": "half_cycle_length", "SID": 22}, {"BlockType": "Inport", "Name": "enable", "SID": 23}]}
+{"graph3": [{"BlockType": "Inport", "Name": "half_cycle_length"}, {"BlockType": "Inport", "Name": "enable"}, {"BlockType": "Demux", "Name": ""}, {"BlockType": "S-Function", "Name": ""}, {"BlockType": "Terminator", "Name": ""}, {"BlockType": "Outport", "Name": "ext_clk"}]}
+{"graph4": [{"BlockType": "Inport", "Name": "half_cycle_length", "SID": 52}, {"BlockType": "Inport", "Name": "enable", "SID": 53}]}
+{"graph5": [{"BlockType": "Inport", "Name": "half_cycle_length"}, {"BlockType": "Inport", "Name": "enable"}, {"BlockType": "Demux", "Name": ""}, {"BlockType": "S-Function", "Name": ""}, {"BlockType": "Terminator", "Name": ""}, {"BlockType": "Outport", "Name": "ext_clk"}, {"BlockType": "Outport", "Name": "StateNumber"}]}
+{"graph6": [{"BlockType": "Inport", "Name": "half_cycle_length", "SID": 7}, {"BlockType": "Inport", "Name": "enable", "SID": 8}]}
+{"graph7": [{"BlockType": "Inport", "Name": "half_cycle_length"}, {"BlockType": "Inport", "Name": "enable"}, {"BlockType": "Demux", "Name": ""}, {"BlockType": "S-Function", "Name": ""}, {"BlockType": "Terminator", "Name": ""}, {"BlockType": "Outport", "Name": "ext_clk"}]}

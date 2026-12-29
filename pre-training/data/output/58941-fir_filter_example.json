@@ -1,0 +1,6 @@
+{"graph1": [{"BlockType": "DataTypeConversion", "Name": "Input", "SID": 10}, {"BlockType": "Reference", "Name": "Repeating", "SID": 1}]}
+{"graph2": [{"BlockType": "Inport", "Name": "In", "SID": 46}]}
+{"graph3": [{"BlockType": "Inport", "Name": "In", "SID": 65}]}
+{"graph4": [{"BlockType": "Inport", "Name": "In", "SID": 104}]}
+{"graph5": [{"BlockType": "Inport", "Name": "In", "SID": 19}]}
+{"graph6": [{"BlockType": "Inport", "Name": "In", "SID": 84}, {"BlockType": "Inport", "Name": "Coeff", "SID": 92}, {"BlockType": "Inport", "Name": "Coeff", "SID": 93}, {"BlockType": "Inport", "Name": "Coeff", "SID": 94}, {"BlockType": "Reference", "Name": "Compare&#xA;To", "SID": 95}]}

@@ -1,0 +1,2 @@
+{"graph0": [{"BlockType": "Reference", "Name": "AC", "SID": 3}]}
+{"graph1": [{"BlockType": "Demux", "Name": "Demux"}, {"BlockType": "FromWorkspace", "Name": "FromWs"}, {"BlockType": "Outport", "Name": "Signal"}]}

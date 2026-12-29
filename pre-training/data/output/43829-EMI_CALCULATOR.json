@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "Constant", "Name": "(RATE", "SID": 12}, {"BlockType": "Product", "Name": "Divide1", "SID": 13}, {"BlockType": "Product", "Name": "Divide2", "SID": 14}, {"BlockType": "Display", "Name": "EMI", "SID": 3}, {"BlockType": "Display", "Name": "EMI", "SID": 15}, {"BlockType": "Constant", "Name": "LOAN", "SID": 5}]}

@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "Sum", "Name": "Add", "SID": 28}, {"BlockType": "Sum", "Name": "Add1", "SID": 30}, {"BlockType": "Sum", "Name": "Add2", "SID": 32}, {"BlockType": "Reference", "Name": "Band-Limited&#xA;White", "SID": 27}, {"BlockType": "Reference", "Name": "Band-Limited&#xA;White", "SID": 31}, {"BlockType": "Reference", "Name": "Band-Limited&#xA;White", "SID": 33}]}

@@ -1,0 +1,2 @@
+{"graph0": [{"BlockType": "Constant", "Name": "Constant5", "SID": 37, "property": {"Value": "0"}}, {"BlockType": "ManualSwitch", "Name": "Manual", "SID": 91}]}
+{"graph1": [{"BlockType": "Inport", "Name": "Motor", "SID": 190}, {"BlockType": "Gain", "Name": "Gain", "SID": 191, "property": {"Gain": "-255", "SaturateOnIntegerOverflow": "off"}}, {"BlockType": "Reference", "Name": "M3M4DCMotors", "SID": 192}]}

@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "DataTypeConversion", "Name": "FLOOR_12bit", "SID": 4}, {"BlockType": "DataTypeConversion", "Name": "NEAREST_12bit", "SID": 5}, {"BlockType": "DataTypeConversion", "Name": "NEAREST_16bit", "SID": 6}, {"BlockType": "DataTypeConversion", "Name": "NEAREST_20bit", "SID": 7}, {"BlockType": "Reference", "Name": "Sine", "SID": 1}]}

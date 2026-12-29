@@ -1,0 +1,2 @@
+{"graph0": [{"BlockType": "Constant", "Name": "Constant", "SID": 21, "property": {"Value": "2.62e-6"}}, {"BlockType": "Reference", "Name": "Current", "SID": 4}]}
+{"graph1": [{"BlockType": "Inport", "Name": "C", "SID": 7}, {"BlockType": "Product", "Name": "1/C", "SID": 8}, {"BlockType": "Reference", "Name": "Controlled", "SID": 9}]}

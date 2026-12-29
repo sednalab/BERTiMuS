@@ -1,0 +1,2 @@
+{"graph0": [{"BlockType": "Reference", "Name": "ADC", "SID": 3}, {"BlockType": "Reference", "Name": "CCU40", "SID": 1}, {"BlockType": "Reference", "Name": "GPIO", "SID": 19}, {"BlockType": "Reference", "Name": "Hardware", "SID": 7}]}
+{"graph1": [{"BlockType": "TriggerPort", "Name": "function", "SID": 10}, {"BlockType": "Reference", "Name": "ADC", "SID": 12}, {"BlockType": "Reference", "Name": "CCU4", "SID": 17}, {"BlockType": "DataTypeConversion", "Name": "uint16", "SID": 15}]}

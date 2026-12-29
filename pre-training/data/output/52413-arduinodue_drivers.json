@@ -1,0 +1,1 @@
+{"graph1": [{"BlockType": "S-Function", "Name": "Encoder", "SID": 4}, {"BlockType": "ZeroOrderHold", "Name": "Zero-Order&#xA;Hold", "SID": 5}, {"BlockType": "Outport", "Name": "Out1", "SID": 7}]}

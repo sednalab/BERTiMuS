@@ -1,0 +1,5 @@
+{"graph0": [{"BlockType": "Constant", "Name": "Altitude", "SID": 257, "property": {"Value": "236", "OutDataTypeStr": "single"}}]}
+{"graph1": [{"BlockType": "Inport", "Name": "alt_R"}, {"BlockType": "Demux", "Name": ""}, {"BlockType": "S-Function", "Name": ""}]}
+{"graph2": [{"BlockType": "TriggerPort", "Name": "f"}, {"BlockType": "Reference", "Name": "I2C"}, {"BlockType": "Outport", "Name": "datar"}]}
+{"graph3": [{"BlockType": "TriggerPort", "Name": "f"}, {"BlockType": "DataTypeConversion", "Name": "Data"}, {"BlockType": "Reference", "Name": "I2C"}, {"BlockType": "Outport", "Name": "datar"}]}
+{"graph4": [{"BlockType": "Inport", "Name": "dataw"}, {"BlockType": "TriggerPort", "Name": "f"}, {"BlockType": "Reference", "Name": "Ecriture"}]}

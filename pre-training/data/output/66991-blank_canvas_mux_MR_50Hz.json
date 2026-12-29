@@ -1,0 +1,6 @@
+{"graph0": [{"BlockType": "Inport", "Name": "inputs", "SID": 65201}, {"BlockType": "Inport", "Name": "conn_in", "SID": 65683}]}
+{"graph1": [{"BlockType": "Inport", "Name": "Inputs", "SID": 65685}, {"BlockType": "Demux", "Name": "conn_input", "SID": 65686}]}
+{"graph2": [{"BlockType": "Mux", "Name": "conn_output", "SID": 65693}, {"BlockType": "Outport", "Name": "outputs", "SID": 65694}]}
+{"graph3": [{"BlockType": "Mux", "Name": "current_output", "SID": 65216}, {"BlockType": "Outport", "Name": "Imeas", "SID": 65198}]}
+{"graph4": [{"BlockType": "Inport", "Name": "Inputs", "SID": 65202}, {"BlockType": "Demux", "Name": "input_demux", "SID": 65203}]}
+{"graph5": [{"BlockType": "Mux", "Name": "voltage_output", "SID": 65215}, {"BlockType": "Outport", "Name": "Vmeas", "SID": 65197}]}

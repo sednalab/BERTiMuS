@@ -1,0 +1,5 @@
+{"graph0": [{"BlockType": "Reference", "Name": "IMU", "SID": 25}]}
+{"graph1": [{"BlockType": "Inport", "Name": "acceleration"}, {"BlockType": "Demux", "Name": ""}, {"BlockType": "S-Function", "Name": ""}, {"BlockType": "Terminator", "Name": ""}, {"BlockType": "Outport", "Name": "pitch"}]}
+{"graph2": [{"BlockType": "Inport", "Name": "Act", "SID": 4}, {"BlockType": "Reference", "Name": "Base", "SID": 5}]}
+{"graph3": [{"BlockType": "Inport", "Name": "error", "SID": 7}]}
+{"graph4": [{"BlockType": "Inport", "Name": "error", "SID": 9}, {"BlockType": "Constant", "Name": "Constant3", "SID": 10, "property": {"Value": "0"}}, {"BlockType": "DigitalClock", "Name": "Digital", "SID": 11}, {"BlockType": "Switch", "Name": "Switch1", "SID": 12}, {"BlockType": "Outport", "Name": "delayed_error", "SID": 13}]}

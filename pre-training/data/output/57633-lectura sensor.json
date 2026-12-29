@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "Reference", "Name": "Analog", "SID": 1}, {"BlockType": "Constant", "Name": "Constant", "SID": 6}, {"BlockType": "Display", "Name": "Display", "SID": 3}, {"BlockType": "Product", "Name": "Divide", "SID": 5}, {"BlockType": "Gain", "Name": "Gain", "SID": 4}, {"BlockType": "Scope", "Name": "Scope", "SID": 2}]}

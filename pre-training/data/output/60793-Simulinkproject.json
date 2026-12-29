@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "TimeScope", "Name": "Digital", "SID": 6}, {"BlockType": "Reference", "Name": "From", "SID": 1}, {"BlockType": "Reference", "Name": "Idealized", "SID": 5}, {"BlockType": "TimeScope", "Name": "Input", "SID": 2}, {"BlockType": "Reference", "Name": "To", "SID": 3}, {"BlockType": "Reference", "Name": "To", "SID": 4}]}

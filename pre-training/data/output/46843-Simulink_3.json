@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "Fcn", "Name": "1-x^2", "SID": 1}, {"BlockType": "Product", "Name": "Product", "SID": 2}, {"BlockType": "Sum", "Name": "Sum", "SID": 3}, {"BlockType": "Reference", "Name": "XY", "SID": 4}, {"BlockType": "Gain", "Name": "mu", "SID": 5}, {"BlockType": "Integrator", "Name": "x", "SID": 6}, {"BlockType": "Integrator", "Name": "x&apos;", "SID": 7}]}

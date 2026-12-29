@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "Reference", "Name": "Analog", "SID": 1}, {"BlockType": "S-Function", "Name": "S-Function", "SID": 9}, {"BlockType": "Scope", "Name": "Scope_ForExternalMode", "SID": 2}]}

@@ -1,0 +1,1 @@
+{"graph1": [{"BlockType": "Inport", "Name": "data"}, {"BlockType": "Inport", "Name": "tare"}, {"BlockType": "Demux", "Name": ""}, {"BlockType": "S-Function", "Name": ""}, {"BlockType": "Terminator", "Name": ""}, {"BlockType": "Outport", "Name": "wt"}, {"BlockType": "Outport", "Name": "reset"}, {"BlockType": "Outport", "Name": "tare_wt"}]}

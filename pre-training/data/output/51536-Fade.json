@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "Reference", "Name": "PWM1", "SID": 8}, {"BlockType": "Scope", "Name": "Scope", "SID": 3}, {"BlockType": "Sin", "Name": "Sine", "SID": 4, "property": {"Amplitude": "255", "SampleTime": "0"}}]}

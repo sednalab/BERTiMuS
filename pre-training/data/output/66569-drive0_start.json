@@ -1,0 +1,1 @@
+{"graph0": [{"BlockType": "Constant", "Name": "Constant5", "SID": 37, "property": {"Value": "0"}}, {"BlockType": "ManualSwitch", "Name": "Manual", "SID": 91}, {"BlockType": "Constant", "Name": "Rear", "SID": 207, "property": {"Value": "0.8"}}, {"BlockType": "Scope", "Name": "Scope", "SID": 188}]}

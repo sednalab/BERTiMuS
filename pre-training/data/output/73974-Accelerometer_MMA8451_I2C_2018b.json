@@ -1,0 +1,4 @@
+{"graph0": [{"BlockType": "Scope", "Name": "Acceleration(x,y,z)", "SID": 14}]}
+{"graph2": [{"BlockType": "Gain", "Name": "Gain", "SID": 2, "property": {"Gain": "0.158", "SaturateOnIntegerOverflow": "off"}}, {"BlockType": "Reference", "Name": "I2C", "SID": 3}, {"BlockType": "Outport", "Name": "acceleration", "SID": 4}]}
+{"graph3": [{"BlockType": "Gain", "Name": "Gain", "SID": 6, "property": {"Gain": "0.158", "SaturateOnIntegerOverflow": "off"}}, {"BlockType": "Reference", "Name": "I2C", "SID": 7}, {"BlockType": "Outport", "Name": "acceleration", "SID": 8}]}
+{"graph4": [{"BlockType": "Gain", "Name": "Gain", "SID": 10, "property": {"Gain": "0.158", "SaturateOnIntegerOverflow": "off"}}, {"BlockType": "Reference", "Name": "I2C", "SID": 11}, {"BlockType": "Outport", "Name": "acceleration", "SID": 12}]}

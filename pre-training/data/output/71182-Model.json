@@ -1,0 +1,2 @@
+{"graph0": [{"BlockType": "Clock", "Name": "Clock", "SID": 16}, {"BlockType": "Reference", "Name": "Controller", "SID": 2}, {"BlockType": "TransferFcn", "Name": "Plant", "SID": 1}]}
+{"graph1": [{"BlockType": "Step", "Name": "Step", "SID": 5}, {"BlockType": "Step", "Name": "Step1", "SID": 6}, {"BlockType": "Step", "Name": "Step2", "SID": 8}, {"BlockType": "Sum", "Name": "Sum1", "SID": 7, "property": {"Inputs": "+++", "SaturateOnIntegerOverflow": "off"}}, {"BlockType": "Outport", "Name": "Out1", "SID": 10}]}

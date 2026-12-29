@@ -1,0 +1,5 @@
+{"graph0": [{"BlockType": "S-Function", "Name": "Analog", "SID": 1}]}
+{"graph1": [{"BlockType": "Inport", "Name": "In1"}, {"BlockType": "Sum", "Name": "Add", "property": {"SaturateOnIntegerOverflow": "off"}}, {"BlockType": "Constant", "Name": "Constant", "property": {"Value": "90", "OutDataTypeStr": "uint8"}}, {"BlockType": "DataTypeConversion", "Name": "Data"}, {"BlockType": "S-Function", "Name": "Servo"}]}
+{"graph2": [{"BlockType": "Inport", "Name": "In1"}, {"BlockType": "DataTypeConversion", "Name": "Data"}, {"BlockType": "S-Function", "Name": "Digital"}]}
+{"graph3": [{"BlockType": "Inport", "Name": "In1"}, {"BlockType": "DataTypeConversion", "Name": "Data"}, {"BlockType": "S-Function", "Name": "PWM"}]}
+{"graph4": [{"BlockType": "Inport", "Name": "In1"}, {"BlockType": "DataTypeConversion", "Name": "Data"}, {"BlockType": "S-Function", "Name": "Servo"}]}

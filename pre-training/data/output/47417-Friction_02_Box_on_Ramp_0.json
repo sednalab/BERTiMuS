@@ -1,0 +1,6 @@
+{"graph0": [{"BlockType": "Reference", "Name": "Angle", "SID": 14}]}
+{"graph1": [{"BlockType": "Reference", "Name": "Box", "SID": 12}, {"BlockType": "PMIOPort", "Name": "B", "SID": 54}]}
+{"graph2": [{"BlockType": "Reference", "Name": "Solid", "SID": 7}, {"BlockType": "Reference", "Name": "Transform&#xA;Contact", "SID": 10}, {"BlockType": "Reference", "Name": "Transform&#xA;Ramp", "SID": 8}, {"BlockType": "PMIOPort", "Name": "F", "SID": 51}, {"BlockType": "PMIOPort", "Name": "B", "SID": 52}]}
+{"graph3": [{"BlockType": "Goto", "Name": "Goto", "SID": 81, "property": {"GotoTag": "Box_Vel"}}, {"BlockType": "Reference", "Name": "PS-Simulink&#xA;Converter", "SID": 82}, {"BlockType": "PMIOPort", "Name": "S", "SID": 83}]}
+{"graph4": [{"BlockType": "Inport", "Name": "S", "SID": 89}, {"BlockType": "BusSelector", "Name": "Bus&#xA;Selector", "SID": 86}, {"BlockType": "Goto", "Name": "Goto", "SID": 87, "property": {"GotoTag": "FnC2"}}]}
+{"graph5": [{"BlockType": "Inport", "Name": "S", "SID": 91}, {"BlockType": "BusSelector", "Name": "Bus&#xA;Selector", "SID": 92}, {"BlockType": "Goto", "Name": "Goto", "SID": 93, "property": {"GotoTag": "FnC1"}}]}

@@ -1,0 +1,5 @@
+{"graph0": [{"BlockType": "Reference", "Name": "C1", "SID": 186}]}
+{"graph1": [{"BlockType": "Inport", "Name": "In1", "SID": 116}, {"BlockType": "Reference", "Name": "Current", "SID": 18}]}
+{"graph2": [{"BlockType": "Logic", "Name": "NOT", "SID": 129, "property": {"Operator": "NOT", "OutDataTypeStr": "boolean"}}, {"BlockType": "DiscretePulseGenerator", "Name": "Pulse&#xA;Generator", "SID": 179}, {"BlockType": "Outport", "Name": "To", "SID": 141}, {"BlockType": "Outport", "Name": "To", "SID": 142}]}
+{"graph3": [{"BlockType": "Reference", "Name": "C", "SID": 181}]}
+{"graph4": [{"BlockType": "Inport", "Name": "In1", "SID": 163}, {"BlockType": "Inport", "Name": "In2", "SID": 164}, {"BlockType": "Product", "Name": "Product", "SID": 51, "property": {"SaturateOnIntegerOverflow": "off"}}, {"BlockType": "Outport", "Name": "Out1", "SID": 165}]}

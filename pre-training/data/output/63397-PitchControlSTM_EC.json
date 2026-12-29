@@ -1,0 +1,4 @@
+{"graph3": [{"BlockType": "Constant", "Name": "Constant1", "SID": 87, "property": {"OutDataTypeStr": "boolean"}}]}
+{"graph4": [{"BlockType": "EnablePort", "Name": "Enable", "SID": 102}, {"BlockType": "Reference", "Name": "I2C", "SID": 103}, {"BlockType": "Outport", "Name": "Raw", "SID": 105}]}
+{"graph5": [{"BlockType": "EnablePort", "Name": "Enable", "SID": 109}, {"BlockType": "Constant", "Name": "Constant", "SID": 110, "property": {"Value": "hex2dec(&apos;57&apos;)", "OutDataTypeStr": "uint16"}}, {"BlockType": "Reference", "Name": "I2C", "SID": 113}]}
+{"graph6": [{"BlockType": "Inport", "Name": "acceleration"}, {"BlockType": "Demux", "Name": ""}, {"BlockType": "S-Function", "Name": ""}, {"BlockType": "Terminator", "Name": ""}, {"BlockType": "Outport", "Name": "pitch"}]}
