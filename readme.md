@@ -3,7 +3,14 @@
 >
 > **Paper:** Jingfan Zhang, Delaram Ghobari, Mehrdad Sabetzadeh, Shiva Nejati. "Simulink Mutation Testing Using CodeBERT". ACM/IEEE International Conference on Automation of Software Test (AST 2025): 24–28.
 >
-> **Large files:** three items are too large for the repository itself: the trained model (`experiments/data/saved_model/pytorch_model.bin`) and the Simulink models used for pre-training (`pre-training/data/raw_data` and `pre-training/data/processed_data`). The complete original package, with these three items, is `BERTiMuS.zip` in the [v1.0 release](https://github.com/sednalab/BERTiMuS/releases/tag/v1.0) (1.07 GB).
+> **Large files:** the package is complete. Three items are stored as archives, because GitHub does not accept files above 100 MB. To unpack them, run from the top folder of the repository:
+>
+> ```bash
+> (cd pre-training/data && for f in raw_data_*.zip processed_data.zip; do unzip -q "$f"; done)
+> (cd experiments/data/saved_model && cat pytorch_model.bin.part* > pytorch_model.bin)
+> ```
+>
+> `raw_data_1.zip` to `raw_data_5.zip` hold the Simulink models used for pre-training, `processed_data.zip` the XML files extracted from them, and `pytorch_model.bin.part0` to `part5` the trained model (SHA-256 `f748102d0271f672bf10a57831c0a6943ee156cc331cedb2e37fd4c6c7e22629`).
 
 ## Simulink Mutation Testing using Large Language Models
 
