@@ -11,6 +11,8 @@
 > ```
 >
 > `raw_data_1.zip` to `raw_data_5.zip` hold the Simulink models used for pre-training, `processed_data.zip` the XML files extracted from them, and `pytorch_model.bin.part0` to `part5` the trained model (SHA-256 `f748102d0271f672bf10a57831c0a6943ee156cc331cedb2e37fd4c6c7e22629`).
+>
+> **Google Drive link below:** it leads to an earlier version of this package (SimuBERT, May 2024). Its models and data are all included here. The 64 small files that differ, mostly result tables and scripts, are kept in the branch [`earlier-version`](https://github.com/sednalab/BERTiMuS/tree/earlier-version).
 
 ## Simulink Mutation Testing using Large Language Models
 
